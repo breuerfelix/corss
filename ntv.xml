@@ -1,0 +1,519 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+    <rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:spotify="http://www.spotify.com/ns/rss" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+        <channel>
+        	<atom:link href="" rel="self" type="application/rss+xml" />
+        	<title>n-tv.de - Startseite</title>
+        	<link>https://www.n-tv.de/</link>
+            <language>de-de</language>
+            <copyright>n-tv Nachrichtenfernsehen GmbH. RSS Meldungen dürfen nur unverändert wiedergegeben und ausschließlich online verwendet werden. Die eingeräumten Nutzungsrechte beinhalten ausdrücklich nicht das Recht zur Weitergabe an Dritte. Insbesondere ist es nicht gestattet, die Daten auf öffentlichen Screens oder zum Download anzubieten - weder kostenlos noch kostenpflichtig.</copyright>
+            <description>n-tv.de, Nachrichten seriös, schnell und kompetent. Artikel und Videos aus Politik, Wirtschaft, Börse, Sport und aller Welt.</description>
+            <lastBuildDate>Sat, 05 Dec 2026 20:33:29 +0100</lastBuildDate>
+            <ttl>5</ttl>
+            <image>
+                <url>https://www.n-tv.de/stat/rss/head_logo.png</url>
+                <title>n-tv.de - Startseite</title>
+                <link>https://www.n-tv.de/</link>
+            </image>
+           
+            <item>
+                <title>Auf Satzungszoff folgt Triumph: Brantner und Banaszak führen Grüne zwei weitere Jahre</title>
+                <description>Auf ihrem Parteitag in Berlin wählen die Grünen Franziska Brantner für zwei weitere Jahre als Bundesparteivorsitzende mit 80,26 Prozent der Stimmen. Ihr Co-Vorsitzender Felix Banaszak erhält 81,77 Prozent.</description>
+                <link>https://www.n-tv.de/politik/Brantner-und-Banaszak-fuehren-Gruene-zwei-weitere-Jahre-id31613273.html</link>
+                <guid>https://www.n-tv.de/politik/Brantner-und-Banaszak-fuehren-Gruene-zwei-weitere-Jahre-id31613273.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 05 Dec 2026 19:38:20 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31614397/1796501433/Img_4_3/250/637837387.jpg" width="250" height="188" align="left" />Auf ihrem Parteitag in Berlin wählen die Grünen Franziska Brantner für zwei weitere Jahre als Bundesparteivorsitzende mit 80,26 Prozent der Stimmen. Ihr Co-Vorsitzender Felix Banaszak erhält 81,77 Prozent.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31614397/1796501433/Img_4_3/250/637837387.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Spitze unterliegt Grüner Jugend: Grüne wollen Superreichen ans Geld und der Bürokratie an den Kragen</title>
+                <description>Die Grünen verabschieden auf dem Parteitag ihren neuen Wirtschaftskurs. Nicht aber, ohne sich vorher intensiv um Reichensteuer und Rentenkonzept zu streiten. Unerwartetes Lob für die Partei kommt von Handwerkspräsident Dittrich.</description>
+                <link>https://www.n-tv.de/politik/Gruene-wollen-Superreichen-ans-Geld-und-der-Buerokratie-an-den-Kragen-id31613741.html</link>
+                <guid>https://www.n-tv.de/politik/Gruene-wollen-Superreichen-ans-Geld-und-der-Buerokratie-an-den-Kragen-id31613741.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 05 Dec 2026 17:34:01 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31613742/1796477080/Img_4_3/250/637715890.jpg" width="250" height="188" align="left" />Die Grünen verabschieden auf dem Parteitag ihren neuen Wirtschaftskurs. Nicht aber, ohne sich vorher intensiv um Reichensteuer und Rentenkonzept zu streiten. Unerwartetes Lob für die Partei kommt von Handwerkspräsident Dittrich.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31613742/1796477080/Img_4_3/250/637715890.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>CDU Sachsen-Anhalt und AfD: In der Frage aller Fragen macht der neue Chef eine klare Ansage</title>
+                <description>Der Parteitag der CDU Sachsen-Anhalt ist Ende und Neuanfang zugleich. Der glücklose Ministerpräsident Schulze verabschiedet sich, der Bundestagsabgeordnete Müller wird neuer Vorsitzender. Der macht einen überraschenden Vorschlag.</description>
+                <link>https://www.n-tv.de/politik/In-der-Frage-aller-Fragen-macht-der-neue-Chef-eine-klare-Ansage-id31613977.html</link>
+                <guid>https://www.n-tv.de/politik/In-der-Frage-aller-Fragen-macht-der-neue-Chef-eine-klare-Ansage-id31613977.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 05 Dec 2026 15:37:00 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31613986/1796484365/Img_4_3/250/637736371.jpg" width="250" height="188" align="left" />Der Parteitag der CDU Sachsen-Anhalt ist Ende und Neuanfang zugleich. Der glücklose Ministerpräsident Schulze verabschiedet sich, der Bundestagsabgeordnete Müller wird neuer Vorsitzender. Der macht einen überraschenden Vorschlag.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31613986/1796484365/Img_4_3/250/637736371.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Rumoren in Sachsen-Anhalt: Parteitag wehrt Abwahl-Antrag gegen Merz ab</title>
+                <description>Auf dem Parteitag der CDU Sachsen-Anhalt lehnen die Delegierten einen Antrag gegen den Parteichef und Bundeskanzler Merz ab. Doch die Episode zeigt: In dem Bundesland hat er keine Fans mehr.</description>
+                <link>https://www.n-tv.de/politik/Parteitag-wehrt-Abwahl-Antrag-gegen-Merz-ab-id31614103.html</link>
+                <guid>https://www.n-tv.de/politik/Parteitag-wehrt-Abwahl-Antrag-gegen-Merz-ab-id31614103.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 05 Dec 2026 18:02:47 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31614285/1796495237/Img_4_3/250/635112835.jpg" width="250" height="188" align="left" />Auf dem Parteitag der CDU Sachsen-Anhalt lehnen die Delegierten einen Antrag gegen den Parteichef und Bundeskanzler Merz ab. Doch die Episode zeigt: In dem Bundesland hat er keine Fans mehr.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31614285/1796495237/Img_4_3/250/635112835.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>&quot;Katastrophale Risiken&quot;: MI6-Chefin entwirft bedrohliches KI-Szenario</title>
+                <description>Der britische Auslandsgeheimdienst warnt vor einer Verschärfung der Bedrohungslage durch den Einsatz von Künstlicher Intelligenz. Man bereite sich auf entsprechende Szenarien mit chemischen oder biologischen Waffen vor, so die MI6-Chefin. Sie fordert neue Instrumente, um die KI zu überwachen.</description>
+                <link>https://www.n-tv.de/politik/MI6-Chefin-entwirft-bedrohliches-KI-Szenario-id31613953.html</link>
+                <guid>https://www.n-tv.de/politik/MI6-Chefin-entwirft-bedrohliches-KI-Szenario-id31613953.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 05 Dec 2026 15:30:16 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31613980/1796483447/Img_4_3/250/2026-12-05T104229Z_88697638_RC21HIAYZ5NH_RTRMADP_3_BRITAIN-SECURITY-MI6.jpg" width="250" height="188" align="left" />Der britische Auslandsgeheimdienst warnt vor einer Verschärfung der Bedrohungslage durch den Einsatz von Künstlicher Intelligenz. Man bereite sich auf entsprechende Szenarien mit chemischen oder biologischen Waffen vor, so die MI6-Chefin. Sie fordert neue Instrumente, um die KI zu überwachen.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31613980/1796483447/Img_4_3/250/2026-12-05T104229Z_88697638_RC21HIAYZ5NH_RTRMADP_3_BRITAIN-SECURITY-MI6.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>35-Stunden-Woche aufgeweicht: Mercedes-Benz will alle deutschen Werke erhalten - Mitarbeiter müssen mehr arbeiten</title>
+                <description>Nach monatelangem Streit um die Arbeitskosten schließen Mercedes-Benz und die Arbeitnehmerseite einen Kompromiss: Der Autobauer will alle Werke in Deutschland erhalten - dafür sollen die Beschäftigten mehr arbeiten.</description>
+                <link>https://www.n-tv.de/wirtschaft/Mercedes-Benz-will-alle-deutschen-Werke-erhalten-Mitarbeiter-muessen-mehr-arbeiten-id31614256.html</link>
+                <guid>https://www.n-tv.de/wirtschaft/Mercedes-Benz-will-alle-deutschen-Werke-erhalten-Mitarbeiter-muessen-mehr-arbeiten-id31614256.html</guid>
+                <category>Wirtschaft</category>
+                <pubDate>Sat, 05 Dec 2026 18:17:37 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31614239/1796493173/Img_4_3/250/636211027.jpg" width="250" height="188" align="left" />Nach monatelangem Streit um die Arbeitskosten schließen Mercedes-Benz und die Arbeitnehmerseite einen Kompromiss: Der Autobauer will alle Werke in Deutschland erhalten - dafür sollen die Beschäftigten mehr arbeiten.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31614239/1796493173/Img_4_3/250/636211027.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Zukunft auf der Warteliste: Warum VW und Co. mit der Nachfrage nach E-Autos kämpfen</title>
+                <description>Die hohen Spritpreise machen das Tanken teuer und treiben die Nachfrage nach elektrischen Fahrzeugen. Bei deutschen Herstellern führt das teils zu langen Wartezeiten. Verpassen sie gerade den Absprung ins elektrische Zeitalter?</description>
+                <link>https://www.n-tv.de/wirtschaft/Warum-VW-und-Co-mit-der-Nachfrage-nach-E-Autos-kaempfen-id31603966.html</link>
+                <guid>https://www.n-tv.de/wirtschaft/Warum-VW-und-Co-mit-der-Nachfrage-nach-E-Autos-kaempfen-id31603966.html</guid>
+                <category>Wirtschaft</category>
+                <pubDate>Sat, 05 Dec 2026 13:55:46 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31603938/1796228948/Img_4_3/250/552439286.jpg" width="250" height="188" align="left" />Die hohen Spritpreise machen das Tanken teuer und treiben die Nachfrage nach elektrischen Fahrzeugen. Bei deutschen Herstellern führt das teils zu langen Wartezeiten. Verpassen sie gerade den Absprung ins elektrische Zeitalter?]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31603938/1796228948/Img_4_3/250/552439286.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Nach horrenden Verlusten: Einst geleerte russische Panzerlager füllen sich wieder</title>
+                <description>In den Jahren 2023 und 2024 verliert Russland im Krieg gegen die Ukraine oft Dutzende Kampfpanzer und Schützenpanzer pro Tag. Viele Lagerstätten leeren sich entsprechend rasant. Danach werden wegen der Gefahr durch Drohnen viel weniger Fahrzeuge an der Front eingesetzt - und Depots sind wieder voller.</description>
+                <link>https://www.n-tv.de/politik/Einst-geleerte-russische-Panzerlager-fuellen-sich-wieder-id31613605.html</link>
+                <guid>https://www.n-tv.de/politik/Einst-geleerte-russische-Panzerlager-fuellen-sich-wieder-id31613605.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 05 Dec 2026 14:08:29 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31613586/1796473706/Img_4_3/250/Panzerlager.jpg" width="250" height="188" align="left" />In den Jahren 2023 und 2024 verliert Russland im Krieg gegen die Ukraine oft Dutzende Kampfpanzer und Schützenpanzer pro Tag. Viele Lagerstätten leeren sich entsprechend rasant. Danach werden wegen der Gefahr durch Drohnen viel weniger Fahrzeuge an der Front eingesetzt - und Depots sind wieder voller.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31613586/1796473706/Img_4_3/250/Panzerlager.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Putins Gesetze erschweren Hilfe: Russland bekommt tödliche HIV-Epidemie nicht in den Griff</title>
+                <description>Während HIV in Europa weitgehend unter Kontrolle ist, sterben in Russland jedes Jahr Tausende Menschen an den Folgen einer Infektion. Das Land verzeichnet mit Abstand die meisten HIV-Fälle in Europa. Während die Regierung vermeintliche Erfolge feiert, sehen Experten gravierende Versäumnisse bei der Prävention und eine Politik, die die Epidemie weiter anheizt.</description>
+                <link>https://www.n-tv.de/politik/Russland-bekommt-toedliche-HIV-Epidemie-nicht-in-den-Griff-id31607734.html</link>
+                <guid>https://www.n-tv.de/politik/Russland-bekommt-toedliche-HIV-Epidemie-nicht-in-den-Griff-id31607734.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 05 Dec 2026 11:08:24 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31607888/1796311352/Img_4_3/250/imago0107201904h.jpg" width="250" height="188" align="left" />Während HIV in Europa weitgehend unter Kontrolle ist, sterben in Russland jedes Jahr Tausende Menschen an den Folgen einer Infektion. Das Land verzeichnet mit Abstand die meisten HIV-Fälle in Europa. Während die Regierung vermeintliche Erfolge feiert, sehen Experten gravierende Versäumnisse bei der Prävention und eine Politik, die die Epidemie weiter anheizt.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31607888/1796311352/Img_4_3/250/imago0107201904h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Universität prüft Vorgang: Bericht: Experte erhebt Plagiatsvorwürfe gegen BSW-Politikerin Wittig</title>
+                <description>Der Jurist Jochen Zenthöfer wirft der BSW-Politikerin Claudia Wittig vor, bei ihrer Promotion plagiiert zu haben. Der Experte will über 50 fragwürdige Stellen ausgemacht haben. Die Partei spricht von einem &quot;infamen&quot; Vorgang.</description>
+                <link>https://www.n-tv.de/politik/Bericht-Experte-erhebt-Plagiatsvorwuerfe-gegen-BSW-Politikerin-Wittig-id31614314.html</link>
+                <guid>https://www.n-tv.de/politik/Bericht-Experte-erhebt-Plagiatsvorwuerfe-gegen-BSW-Politikerin-Wittig-id31614314.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 05 Dec 2026 19:04:52 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31614301/1796496274/Img_4_3/250/635980288.jpg" width="250" height="188" align="left" />Der Jurist Jochen Zenthöfer wirft der BSW-Politikerin Claudia Wittig vor, bei ihrer Promotion plagiiert zu haben. Der Experte will über 50 fragwürdige Stellen ausgemacht haben. Die Partei spricht von einem "infamen" Vorgang.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31614301/1796496274/Img_4_3/250/635980288.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Machtdemonstration Pekings?: Habeck wurde in China mit &quot;unheimlichem&quot; Foto neben seinem Bett eingeschüchtert</title>
+                <description>Wenn westliche Politiker nach China reisen, sind ihre Sicherheitsvorkehrungen besonders hoch. Spionage soll allgegenwärtig sein. Davon berichtet auch Robert Habeck. Peking ließ sich für ihn zudem wohl etwas Besonderes einfallen.</description>
+                <link>https://www.n-tv.de/politik/Habeck-Unheimliches-Foto-neben-seinem-Bett-in-China-id31613208.html</link>
+                <guid>https://www.n-tv.de/politik/Habeck-Unheimliches-Foto-neben-seinem-Bett-in-China-id31613208.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 05 Dec 2026 10:57:52 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31613227/1796463308/Img_4_3/250/624006640.jpg" width="250" height="188" align="left" />Wenn westliche Politiker nach China reisen, sind ihre Sicherheitsvorkehrungen besonders hoch. Spionage soll allgegenwärtig sein. Davon berichtet auch Robert Habeck. Peking ließ sich für ihn zudem wohl etwas Besonderes einfallen.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31613227/1796463308/Img_4_3/250/624006640.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Eintracht siegt vor Klopps Augen: Ohne Füllkrug-Treffer, mit Eigentor: Werder patzt in Frankfurt</title>
+                <description>Drei Nationalstürmer sind beim Bundesliga-Duell zwischen Eintracht Frankfurt und Werder Bremen im Einsatz. Grund genug für Bundestrainer Jürgen Klopp, dem Spiel ebenfalls beizuwohnen. Doch dann trifft keiner von ihnen. Am Ende siegt die Eintracht auch dank Patzern des Gegners.</description>
+                <link>https://www.n-tv.de/sport/fussball/Ohne-Fuellkrug-Treffer-mit-Eigentor-Werder-patzt-in-Frankfurt-id31614408.html</link>
+                <guid>https://www.n-tv.de/sport/fussball/Ohne-Fuellkrug-Treffer-mit-Eigentor-Werder-patzt-in-Frankfurt-id31614408.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 05 Dec 2026 20:28:45 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31614407/1796502131/Img_4_3/250/imago1086792503h.jpg" width="250" height="188" align="left" />Drei Nationalstürmer sind beim Bundesliga-Duell zwischen Eintracht Frankfurt und Werder Bremen im Einsatz. Grund genug für Bundestrainer Jürgen Klopp, dem Spiel ebenfalls beizuwohnen. Doch dann trifft keiner von ihnen. Am Ende siegt die Eintracht auch dank Patzern des Gegners.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31614407/1796502131/Img_4_3/250/imago1086792503h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Bayer rückt Bayern auf die Pelle: Superstürmer Patrik Schick zerstört Gladbach in 16 Minuten</title>
+                <description>Borussia Mönchengladbach und der herausragende Torwart Daniel Batz träumen von der dicken Überraschung bei Bayer Leverkusen. Doch Superstürmer Patrik Schick zerstört die Hoffnungen spät. RB Leipzig erlebt eine große Enttäuschung.</description>
+                <link>https://www.n-tv.de/sport/fussball/Superstuermer-Patrik-Schick-zerstoert-Gladbach-in-16-Minuten-id31614132.html</link>
+                <guid>https://www.n-tv.de/sport/fussball/Superstuermer-Patrik-Schick-zerstoert-Gladbach-in-16-Minuten-id31614132.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 05 Dec 2026 17:30:29 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31614191/1796491168/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Borussia Mönchengladbach und der herausragende Torwart Daniel Batz träumen von der dicken Überraschung bei Bayer Leverkusen. Doch Superstürmer Patrik Schick zerstört die Hoffnungen spät. RB Leipzig erlebt eine große Enttäuschung.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31614191/1796491168/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Kessler schießt zurück: Köln-Fans brüllen Trainer Wagner ihren Frust lautstark entgegen</title>
+                <description>Unter der Woche blamiert sich der 1. FC Köln gegen Kiel im DFB-Pokal und fährt nun auch in Augsburg eine Niederlage ein. Teile der Fans haben die Faxen dicke und fordern den Rauswurf von Coach Wagner. Geschäftsführer Kessler reagiert mit Durchhalteparolen.</description>
+                <link>https://www.n-tv.de/sport/fussball/Koeln-Fans-bruellen-Trainer-Wagner-ihren-Frust-lautstark-entgegen-id31614355.html</link>
+                <guid>https://www.n-tv.de/sport/fussball/Koeln-Fans-bruellen-Trainer-Wagner-ihren-Frust-lautstark-entgegen-id31614355.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 05 Dec 2026 19:58:07 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31614342/1796498626/Img_4_3/250/637804438.jpg" width="250" height="188" align="left" />Unter der Woche blamiert sich der 1. FC Köln gegen Kiel im DFB-Pokal und fährt nun auch in Augsburg eine Niederlage ein. Teile der Fans haben die Faxen dicke und fordern den Rauswurf von Coach Wagner. Geschäftsführer Kessler reagiert mit Durchhalteparolen.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31614342/1796498626/Img_4_3/250/637804438.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Oktagon Dortmund im Liveblog: &quot;Turkish Bull&quot; geht nach gutem Start die Puste aus</title>
+                <description>In Dortmund ist bereits der Stern einiger deutscher MMA-Kämpfer aufgegangen. Im letzten Jahr erlebte die Westfalenhalle die Geburtsstunde des Neandertalers. Bei Oktagon 99 stehen neue Talente in den Startlöchern, die auf den großen Durchbruch hoffen.</description>
+                <link>https://www.n-tv.de/sport/mma/Turkish-Bull-geht-nach-gutem-Start-die-Puste-aus-id31613665.html</link>
+                <guid>https://www.n-tv.de/sport/mma/Turkish-Bull-geht-nach-gutem-Start-die-Puste-aus-id31613665.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 05 Dec 2026 18:48:35 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31614396/1796501323/Img_4_3/250/35_OKT99WO_Kikinder_low.jpg" width="250" height="188" align="left" />In Dortmund ist bereits der Stern einiger deutscher MMA-Kämpfer aufgegangen. Im letzten Jahr erlebte die Westfalenhalle die Geburtsstunde des Neandertalers. Bei Oktagon 99 stehen neue Talente in den Startlöchern, die auf den großen Durchbruch hoffen.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31614396/1796501323/Img_4_3/250/35_OKT99WO_Kikinder_low.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Fast-Zusammenbruch der Ostfront: &quot;Moskau war die große Wende des Krieges&quot;</title>
+                <description>Ende 1941 scheitern Hitlers Armeen vor Moskau. Der Historiker Christian Hartmann bezeichnet die Winterschlacht um die Metropole als Wendepunkt des Zweiten Weltkrieges. Er meint: Mit der richtigen Strategie hätte die Rote Armee schon damals den Krieg siegreich beenden können.</description>
+                <link>https://www.n-tv.de/politik/Schlacht-um-Moskau-1941-Warum-Hitlers-Ostheer-scheiterte-article22776759.html</link>
+                <guid>https://www.n-tv.de/politik/Schlacht-um-Moskau-1941-Warum-Hitlers-Ostheer-scheiterte-article22776759.html</guid>
+                <category>Politik</category>
+                <pubDate>Sun, 05 Dec 2021 11:27:15 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/2901810/1636481934/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Ende 1941 scheitern Hitlers Armeen vor Moskau. Der Historiker Christian Hartmann bezeichnet die Winterschlacht um die Metropole als Wendepunkt des Zweiten Weltkrieges. Er meint: Mit der richtigen Strategie hätte die Rote Armee schon damals den Krieg siegreich beenden können.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/2901810/1636481934/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>&quot;Lächeln habe ich mir bewahrt&quot;: Der Fall Monica Busetto - 4835 Tage unschuldig im Gefängnis</title>
+                <description>Ein Journalist hat Monica Busettos Leben eine völlig neue Wendung gegeben. Zu 25 Jahren war sie für den Mord an ihrer Nachbarin verurteilt. Obwohl sie ihre Unschuld stets beteuerte, saß sie im Gefängnis - bis Massimiliano Andretta den ultimativen Beweis fand.</description>
+                <link>https://www.n-tv.de/panorama/Der-Fall-Monica-Busetto-4835-Tage-unschuldig-im-Gefaengnis-id31611115.html</link>
+                <guid>https://www.n-tv.de/panorama/Der-Fall-Monica-Busetto-4835-Tage-unschuldig-im-Gefaengnis-id31611115.html</guid>
+                <category>Panorama</category>
+                <pubDate>Sat, 05 Dec 2026 15:01:00 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31611237/1796393143/Img_4_3/250/Monica Busetto Foto UG).jpg" width="250" height="188" align="left" />Ein Journalist hat Monica Busettos Leben eine völlig neue Wendung gegeben. Zu 25 Jahren war sie für den Mord an ihrer Nachbarin verurteilt. Obwohl sie ihre Unschuld stets beteuerte, saß sie im Gefängnis - bis Massimiliano Andretta den ultimativen Beweis fand.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31611237/1796393143/Img_4_3/250/Monica Busetto Foto UG).jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Alle Jahre wieder: Angela Merkels Mann ertrug ihren Adventskranz nicht länger</title>
+                <description>Die Altkanzlerin ist zu Hause für den Adventskranz zuständig. Ihre Vorstellungen und die ihres Mannes gehen dabei allerdings auseinander. In diesem Jahr wurde es Joachim Sauer zu viel.</description>
+                <link>https://www.n-tv.de/leute/Angela-Merkels-Mann-ertrug-ihren-Adventskranz-nicht-laenger-id31613708.html</link>
+                <guid>https://www.n-tv.de/leute/Angela-Merkels-Mann-ertrug-ihren-Adventskranz-nicht-laenger-id31613708.html</guid>
+                <category>Unterhaltung</category>
+                <pubDate>Sat, 05 Dec 2026 13:43:34 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31613723/1796476542/Img_4_3/250/633687121.jpg" width="250" height="188" align="left" />Die Altkanzlerin ist zu Hause für den Adventskranz zuständig. Ihre Vorstellungen und die ihres Mannes gehen dabei allerdings auseinander. In diesem Jahr wurde es Joachim Sauer zu viel.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31613723/1796476542/Img_4_3/250/633687121.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Neue Messungen: Deutsche Behörde gibt Entwarnung nach Atomzwischenfall in Russland</title>
+                <description>Noch immer herrscht Ungewissheit, was genau bei der Explosion auf dem Gelände des größten russischen Atomforschungszentrum passiert ist. Experten aus Deutschland analysieren weitere Messwerte. Grund zur Panik besteht weiterhin nicht.</description>
+                <link>https://www.n-tv.de/panorama/Deutsche-Behoerde-gibt-Entwarnung-nach-Atomzwischenfall-in-Russland-id31613935.html</link>
+                <guid>https://www.n-tv.de/panorama/Deutsche-Behoerde-gibt-Entwarnung-nach-Atomzwischenfall-in-Russland-id31613935.html</guid>
+                <category>Panorama</category>
+                <pubDate>Sat, 05 Dec 2026 15:38:37 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31613998/1796484928/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Noch immer herrscht Ungewissheit, was genau bei der Explosion auf dem Gelände des größten russischen Atomforschungszentrum passiert ist. Experten aus Deutschland analysieren weitere Messwerte. Grund zur Panik besteht weiterhin nicht.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31613998/1796484928/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Knapp gewonnen: Sepp Müller ist neuer CDU-Landeschef in Sachsen-Anhalt</title>
+                <description>Bereits vor der Landtagswahl in Sachsen-Anhalt kritisierte Sepp Müller den bisherigen CDU-Landesvorsitzenden Sven Schulze mehrfach. Nun übernimmt der Bundestagsabgeordnete das Amt und kündigt direkt Veränderungen an.</description>
+                <link>https://www.n-tv.de/politik/Sepp-Mueller-ist-neuer-CDU-Landeschef-in-Sachsen-Anhalt-id31613851.html</link>
+                <guid>https://www.n-tv.de/politik/Sepp-Mueller-ist-neuer-CDU-Landeschef-in-Sachsen-Anhalt-id31613851.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 05 Dec 2026 14:35:11 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31613827/1796479159/Img_4_3/250/637712314.jpg" width="250" height="188" align="left" />Bereits vor der Landtagswahl in Sachsen-Anhalt kritisierte Sepp Müller den bisherigen CDU-Landesvorsitzenden Sven Schulze mehrfach. Nun übernimmt der Bundestagsabgeordnete das Amt und kündigt direkt Veränderungen an.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31613827/1796479159/Img_4_3/250/637712314.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Sensation im Qualifying: Isack Hadjar düpiert die gesamte Formel-1-Elite</title>
+                <description>Nicht Max Verstappen, nicht McLaren - und auch nicht Weltmeister Kimi Antonelli: Stattdessen schnappt sich Isack Hadjar überraschend die Pole Position beim Großen Preis von Abu Dhabi. </description>
+                <link>https://www.n-tv.de/sport/formel1/Isack-Hadjar-duepiert-die-gesamte-Formel-1-Elite-id31614104.html</link>
+                <guid>https://www.n-tv.de/sport/formel1/Isack-Hadjar-duepiert-die-gesamte-Formel-1-Elite-id31614104.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 05 Dec 2026 16:50:00 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31614110/1796487315/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Nicht Max Verstappen, nicht McLaren - und auch nicht Weltmeister Kimi Antonelli: Stattdessen schnappt sich Isack Hadjar überraschend die Pole Position beim Großen Preis von Abu Dhabi. ]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31614110/1796487315/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Teuer, laut und unbeliebt: Überfluten KI-Rechenzentren bald auch Deutschland?</title>
+                <description>Immer wieder hört man Politiker sagen, Deutschland müsse bei der KI aufholen. Konkret bedeutet das auch: Es müssen Rechenzentren gebaut werden. In den USA, wo der Ausbau bereits weit fortgeschritten ist, gibt es Unmut und massive Proteste. Worauf muss sich Deutschland einstellen?</description>
+                <link>https://www.n-tv.de/wirtschaft/Ueberfluten-KI-Rechenzentren-bald-auch-Deutschland-id31602165.html</link>
+                <guid>https://www.n-tv.de/wirtschaft/Ueberfluten-KI-Rechenzentren-bald-auch-Deutschland-id31602165.html</guid>
+                <category>Wirtschaft</category>
+                <pubDate>Sat, 05 Dec 2026 09:23:31 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31603928/1796228663/Img_4_3/250/Screenshot 2026-12-02 172328.jpg" width="250" height="188" align="left" />Immer wieder hört man Politiker sagen, Deutschland müsse bei der KI aufholen. Konkret bedeutet das auch: Es müssen Rechenzentren gebaut werden. In den USA, wo der Ausbau bereits weit fortgeschritten ist, gibt es Unmut und massive Proteste. Worauf muss sich Deutschland einstellen?]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31603928/1796228663/Img_4_3/250/Screenshot 2026-12-02 172328.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Skispringer völlig energielos: Frustrierte DSV-Adler legen &quot;sehr bittere&quot; Bruchlandung hin</title>
+                <description>Der Saisonstart der deutschen Skispringer verläuft enttäuschend. Auch beim Springen im polnischen Wisla kann keiner der DSV-Adler wirklich überzeugen. Für Olympiasieger Raimund läuft es besonders desaströs.</description>
+                <link>https://www.n-tv.de/sport/Wintersport/Frustrierte-DSV-Adler-legen-sehr-bittere-Bruchlandung-hin-id31614295.html</link>
+                <guid>https://www.n-tv.de/sport/Wintersport/Frustrierte-DSV-Adler-legen-sehr-bittere-Bruchlandung-hin-id31614295.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 05 Dec 2026 18:58:29 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31614279/1796494793/Img_4_3/250/637661107.jpg" width="250" height="188" align="left" />Der Saisonstart der deutschen Skispringer verläuft enttäuschend. Auch beim Springen im polnischen Wisla kann keiner der DSV-Adler wirklich überzeugen. Für Olympiasieger Raimund läuft es besonders desaströs.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31614279/1796494793/Img_4_3/250/637661107.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Urteil aus dem Verkehrsrecht: Drängler im Nacken: Gericht erlässt Frau das Fahrverbot</title>
+                <description>Ein drängelnder Hintermann kann die Situation auf der Autobahn gefährlich machen. Doch ist damit zu rechtfertigen, dass man selbst zu dicht auffährt? So argumentierte eine Autofahrerin vor Gericht.</description>
+                <link>https://www.n-tv.de/ratgeber/Draengler-im-Nacken-Gericht-erlaesst-Frau-das-Fahrverbot-id31609934.html</link>
+                <guid>https://www.n-tv.de/ratgeber/Draengler-im-Nacken-Gericht-erlaesst-Frau-das-Fahrverbot-id31609934.html</guid>
+                <category>Ratgeber</category>
+                <pubDate>Sat, 05 Dec 2026 18:56:32 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31609178/1796375081/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Ein drängelnder Hintermann kann die Situation auf der Autobahn gefährlich machen. Doch ist damit zu rechtfertigen, dass man selbst zu dicht auffährt? So argumentierte eine Autofahrerin vor Gericht.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31609178/1796375081/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>413.000 Euro: TV-Gemälde von Bob Ross in München versteigert</title>
+                <description>Die kitschigen Landschaften des Malers Bob Ross sind für viele bis heute Kult. In München wechselt ein Original nun für einen sechsstelligen Betrag den Besitzer. Der Erlös soll an öffentliche US-Sender gehen.</description>
+                <link>https://www.n-tv.de/panorama/TV-Gemaelde-von-Bob-Ross-in-Muenchen-versteigert-id31614303.html</link>
+                <guid>https://www.n-tv.de/panorama/TV-Gemaelde-von-Bob-Ross-in-Muenchen-versteigert-id31614303.html</guid>
+                <category>Panorama</category>
+                <pubDate>Sat, 05 Dec 2026 19:01:55 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31614288/1796495677/Img_4_3/250/637687834.jpg" width="250" height="188" align="left" />Die kitschigen Landschaften des Malers Bob Ross sind für viele bis heute Kult. In München wechselt ein Original nun für einen sechsstelligen Betrag den Besitzer. Der Erlös soll an öffentliche US-Sender gehen.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31614288/1796495677/Img_4_3/250/637687834.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Polizei fahndet öffentlich: Mann soll seinen vierjährigen Sohn entführt haben</title>
+                <description>Am späten Freitagabend überfallen zwei Maskierte eine junge Frau in ihrer Wohnung in Bayreuth und entführen ihr kleines Kind. Dringend tatverdächtig ist der Vater des Vierjährigen. Die Polizei bittet um Hinweise, die Täter könnten auf der Flucht in Richtung Nordrhein-Westfalen sein.</description>
+                <link>https://www.n-tv.de/panorama/Mann-soll-seinen-vierjaehrigen-Sohn-entfuehrt-haben-id31613007.html</link>
+                <guid>https://www.n-tv.de/panorama/Mann-soll-seinen-vierjaehrigen-Sohn-entfuehrt-haben-id31613007.html</guid>
+                <category>Panorama</category>
+                <pubDate>Sat, 05 Dec 2026 07:53:43 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31612996/1796454650/Img_4_3/250/pp_ofr_dawood_tay_2.jpg" width="250" height="188" align="left" />Am späten Freitagabend überfallen zwei Maskierte eine junge Frau in ihrer Wohnung in Bayreuth und entführen ihr kleines Kind. Dringend tatverdächtig ist der Vater des Vierjährigen. Die Polizei bittet um Hinweise, die Täter könnten auf der Flucht in Richtung Nordrhein-Westfalen sein.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31612996/1796454650/Img_4_3/250/pp_ofr_dawood_tay_2.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Manche hassen, andere lieben es: Sollte Silvesterfeuerwerk verboten werden?</title>
+                <description>Nur an zwei Tagen im Jahr darf jedermann in Deutschland Feuerwerk zünden, bald ist es wieder so weit. Die Kritiker sind laut. Aber was spricht für Feuerwerk und wie könnte ein Kompromiss aussehen?</description>
+                <link>https://www.n-tv.de/panorama/Sollte-Silvesterfeuerwerk-verboten-werden-id31600976.html</link>
+                <guid>https://www.n-tv.de/panorama/Sollte-Silvesterfeuerwerk-verboten-werden-id31600976.html</guid>
+                <category>Panorama</category>
+                <pubDate>Sat, 05 Dec 2026 15:49:11 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31600974/1796192515/Img_4_3/250/imago0381970223h.jpg" width="250" height="188" align="left" />Nur an zwei Tagen im Jahr darf jedermann in Deutschland Feuerwerk zünden, bald ist es wieder so weit. Die Kritiker sind laut. Aber was spricht für Feuerwerk und wie könnte ein Kompromiss aussehen?]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31600974/1796192515/Img_4_3/250/imago0381970223h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Morde, gekonnt inszeniert: Ist Harry Hole bereit für den &quot;Kill Shot&quot;?</title>
+                <description>Wer Jo Nesbos eigensinnigen Ermittler Harry Hole nicht kennt, hat etwas verpasst. Seit Jahrzehnten löst er Fälle, findet Mörder. Diese Aufgabe fällt ihm auch im 14. Roman &quot;Kill Shot&quot; zu. Das Prädikat &quot;hollywoodreif&quot; hat hier jedoch eine doppelte Bedeutung.</description>
+                <link>https://www.n-tv.de/leute/hoerbuecher/Ist-Harry-Hole-bereit-fuer-den-Kill-Shot-id31598701.html</link>
+                <guid>https://www.n-tv.de/leute/hoerbuecher/Ist-Harry-Hole-bereit-fuer-den-Kill-Shot-id31598701.html</guid>
+                <category>Unterhaltung</category>
+                <pubDate>Sat, 05 Dec 2026 12:02:35 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31598859/1796132937/Img_4_3/250/imago0848105813h.jpg" width="250" height="188" align="left" />Wer Jo Nesbos eigensinnigen Ermittler Harry Hole nicht kennt, hat etwas verpasst. Seit Jahrzehnten löst er Fälle, findet Mörder. Diese Aufgabe fällt ihm auch im 14. Roman "Kill Shot" zu. Das Prädikat "hollywoodreif" hat hier jedoch eine doppelte Bedeutung.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31598859/1796132937/Img_4_3/250/imago0848105813h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>2028 sollen E-Flugtaxis starten: &quot;Doppelt so teuer wie Uber - aber statt zwei Stunden Fahrt nur zehn Minuten Flugzeit&quot;</title>
+                <description>Was können Elektroflugzeuge leisten, und wo stoßen sie an Grenzen? Luftfahrtforscher Satya Chakravarthy setzt zunächst auf kurze Strecken über verstopften Städten in Indien. Seine Firma entwickelt dafür ein elektrisches Flugtaxi. Die Vision: wie Uber, nur teurer - dafür um ein Vielfaches schneller.</description>
+                <link>https://www.n-tv.de/wissen/Doppelt-so-teuer-wie-Uber-aber-statt-zwei-Stunden-Fahrt-nur-zehn-Minuten-Flugzeit-id31602804.html</link>
+                <guid>https://www.n-tv.de/wissen/Doppelt-so-teuer-wie-Uber-aber-statt-zwei-Stunden-Fahrt-nur-zehn-Minuten-Flugzeit-id31602804.html</guid>
+                <category>Wissen</category>
+                <pubDate>Sat, 05 Dec 2026 10:06:02 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31603339/1796221917/Img_4_3/250/Screenshot 2026-12-02 152649.jpg" width="250" height="188" align="left" />Was können Elektroflugzeuge leisten, und wo stoßen sie an Grenzen? Luftfahrtforscher Satya Chakravarthy setzt zunächst auf kurze Strecken über verstopften Städten in Indien. Seine Firma entwickelt dafür ein elektrisches Flugtaxi. Die Vision: wie Uber, nur teurer - dafür um ein Vielfaches schneller.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31603339/1796221917/Img_4_3/250/Screenshot 2026-12-02 152649.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Mund war schneller als der Kopf: Hundeprofi Martin Rütter rudert bei Hochzeitsplänen zurück</title>
+                <description>Von seiner öffentlichen Ankündigung, noch in diesem Jahr zu heiraten, wird selbst Martin Rütters Partnerin kalt erwischt. Das Problem des Fernseh-Hundeexperten: Er rede schneller, als er denke. Einen echten Rückzieher will der 56-Jährige allerdings auch nicht machen.</description>
+                <link>https://www.n-tv.de/leute/Hundeprofi-Martin-Ruetter-rudert-bei-Hochzeitsplaenen-zurueck-id31613871.html</link>
+                <guid>https://www.n-tv.de/leute/Hundeprofi-Martin-Ruetter-rudert-bei-Hochzeitsplaenen-zurueck-id31613871.html</guid>
+                <category>Unterhaltung</category>
+                <pubDate>Sat, 05 Dec 2026 14:47:09 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31613894/1796481362/Img_4_3/250/637638409.jpg" width="250" height="188" align="left" />Von seiner öffentlichen Ankündigung, noch in diesem Jahr zu heiraten, wird selbst Martin Rütters Partnerin kalt erwischt. Das Problem des Fernseh-Hundeexperten: Er rede schneller, als er denke. Einen echten Rückzieher will der 56-Jährige allerdings auch nicht machen.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31613894/1796481362/Img_4_3/250/637638409.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>&quot;An Penis durch Raum gezogen&quot;: Ex-Stripper zieht erneut gegen Sean &quot;Diddy&quot; Combs vor Gericht</title>
+                <description>Drogen, Drohungen, sexuelle Gewalt: Erneut erhebt ein ehemaliger Stripper schwere Anschuldigungen gegen den Musiker Sean &quot;Diddy&quot; Combs. Die Klageschrift enthält drastische Szenen. Eine frühere Klage mit ähnlichem Inhalt war vor Gericht gescheitert.</description>
+                <link>https://www.n-tv.de/leute/Ex-Stripper-zieht-erneut-gegen-Sean-Diddy-Combs-vor-Gericht-id31614336.html</link>
+                <guid>https://www.n-tv.de/leute/Ex-Stripper-zieht-erneut-gegen-Sean-Diddy-Combs-vor-Gericht-id31614336.html</guid>
+                <category>Unterhaltung</category>
+                <pubDate>Sat, 05 Dec 2026 19:46:02 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31428135/1792179513/Img_4_3/250/625014406.jpg" width="250" height="188" align="left" />Drogen, Drohungen, sexuelle Gewalt: Erneut erhebt ein ehemaliger Stripper schwere Anschuldigungen gegen den Musiker Sean "Diddy" Combs. Die Klageschrift enthält drastische Szenen. Eine frühere Klage mit ähnlichem Inhalt war vor Gericht gescheitert.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31428135/1792179513/Img_4_3/250/625014406.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Star will auf Tafelberg beten: &quot;Mein Herz ist schwer&quot;: Nicole betrauert Tod von Ralph Siegel</title>
+                <description>Die Nachricht vom Tod Ralph Siegels erreicht Schlagerstar Nicole im Urlaub in Südafrika. Die 62-jährige Sängerin findet emotionale Worte. Und will des Komponisten auf ganz eigene Weise gedenken.</description>
+                <link>https://www.n-tv.de/leute/Mein-Herz-ist-schwer-Nicole-betrauert-Tod-von-Ralph-Siegel-id31613602.html</link>
+                <guid>https://www.n-tv.de/leute/Mein-Herz-ist-schwer-Nicole-betrauert-Tod-von-Ralph-Siegel-id31613602.html</guid>
+                <category>Unterhaltung</category>
+                <pubDate>Sat, 05 Dec 2026 13:32:57 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31613601/1796474146/Img_4_3/250/48378024.jpg" width="250" height="188" align="left" />Die Nachricht vom Tod Ralph Siegels erreicht Schlagerstar Nicole im Urlaub in Südafrika. Die 62-jährige Sängerin findet emotionale Worte. Und will des Komponisten auf ganz eigene Weise gedenken.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31613601/1796474146/Img_4_3/250/48378024.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Erste Folge &quot;Wetten, dass..?&quot;: Heidi Klum wettet gegen Ehemann Tom</title>
+                <description>In ihrer ersten Folge &quot;Wetten, dass..?&quot; stehen die Tokio-Hotel-Brüder auch als Konkurrenten auf der großen Bühne. Heidi Klum begleitet Ehemann Tom zwar zur Show - bei der großen Saalwette drückt sie jedoch ihrem Schwager die Daumen.</description>
+                <link>https://www.n-tv.de/leute/Heidi-Klum-wettet-gegen-Ehemann-Tom-id31614025.html</link>
+                <guid>https://www.n-tv.de/leute/Heidi-Klum-wettet-gegen-Ehemann-Tom-id31614025.html</guid>
+                <category>Unterhaltung</category>
+                <pubDate>Sat, 05 Dec 2026 15:54:56 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31613988/1796483618/Img_4_3/250/622787758.jpg" width="250" height="188" align="left" />In ihrer ersten Folge "Wetten, dass..?" stehen die Tokio-Hotel-Brüder auch als Konkurrenten auf der großen Bühne. Heidi Klum begleitet Ehemann Tom zwar zur Show - bei der großen Saalwette drückt sie jedoch ihrem Schwager die Daumen.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31613988/1796483618/Img_4_3/250/622787758.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Es funkte nach Dreharbeiten: Pamela Anderson schwärmt von ihrer kurzen Romanze mit Liam Neeson</title>
+                <description>Im vergangenen Jahr berichtet Pamela Anderson erstmals über ihre Beziehung mit Liam Neeson. Auch wenn diese nicht von langer Dauer war, schwärmt sie immer noch von dem 74-Jährigen.</description>
+                <link>https://www.n-tv.de/leute/Pamela-Anderson-schwaermt-von-ihrer-kurzen-Romanze-mit-Liam-Neeson-id31613032.html</link>
+                <guid>https://www.n-tv.de/leute/Pamela-Anderson-schwaermt-von-ihrer-kurzen-Romanze-mit-Liam-Neeson-id31613032.html</guid>
+                <category>Unterhaltung</category>
+                <pubDate>Sat, 05 Dec 2026 08:22:58 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31613043/1796458541/Img_4_3/250/imago0827138923h.jpg" width="250" height="188" align="left" />Im vergangenen Jahr berichtet Pamela Anderson erstmals über ihre Beziehung mit Liam Neeson. Auch wenn diese nicht von langer Dauer war, schwärmt sie immer noch von dem 74-Jährigen.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31613043/1796458541/Img_4_3/250/imago0827138923h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Für entspannteres Fahren: Wie funktioniert der Abstandstempomat?</title>
+                <description>Zu den wichtigen Aufgaben des Fahrers gehört es, das Tempo an den Verkehr anzupassen. Das kann - vor allem bei dichtem Verkehr - anstrengend werden. Doch seit rund 30 Jahren gibt es eine Lösung, die entlastet und die Sicherheit erhöht.</description>
+                <link>https://www.n-tv.de/auto/Wie-funktioniert-der-Abstandstempomat-id31537399.html</link>
+                <guid>https://www.n-tv.de/auto/Wie-funktioniert-der-Abstandstempomat-id31537399.html</guid>
+                <category>Auto</category>
+                <pubDate>Sat, 05 Dec 2026 09:19:08 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31537402/1794814913/Img_4_3/250/Bosch_Stauassistent.jpg" width="250" height="188" align="left" />Zu den wichtigen Aufgaben des Fahrers gehört es, das Tempo an den Verkehr anzupassen. Das kann - vor allem bei dichtem Verkehr - anstrengend werden. Doch seit rund 30 Jahren gibt es eine Lösung, die entlastet und die Sicherheit erhöht.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31537402/1794814913/Img_4_3/250/Bosch_Stauassistent.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Nach Beschluss zur AfD: Mehrere Gründungsmitglieder treten aus BSW aus</title>
+                <description>Seit einem Beschluss des BSW Ende November, einer weiteren Zusammenarbeit mit der AfD den Weg zu ebnen, gibt es immer mehr Parteiaustritte. Nun schließen sich namhafte BSW-Mitglieder an und kehren der Partei &quot;schweren Herzens&quot; den Rücken zu.</description>
+                <link>https://www.n-tv.de/politik/Mehrere-Gruendungsmitglieder-treten-aus-BSW-aus-id31613949.html</link>
+                <guid>https://www.n-tv.de/politik/Mehrere-Gruendungsmitglieder-treten-aus-BSW-aus-id31613949.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 05 Dec 2026 15:29:23 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31613933/1796482103/Img_4_3/250/562600148.jpg" width="250" height="188" align="left" />Seit einem Beschluss des BSW Ende November, einer weiteren Zusammenarbeit mit der AfD den Weg zu ebnen, gibt es immer mehr Parteiaustritte. Nun schließen sich namhafte BSW-Mitglieder an und kehren der Partei "schweren Herzens" den Rücken zu.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31613933/1796482103/Img_4_3/250/562600148.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Kallas geißelt Moskaus Terror: EU wertet russische Angriffe als mögliche Kriegsverbrechen</title>
+                <description>Drohnen und Raketen treffen Wohnviertel, Einkaufszentren und Kraftwerke in der Ukraine. Brüssel reagiert mit deutlichen Worten und spricht von &quot;vorsätzlichen Angriffen&quot;, die die Bevölkerung terrorisierten. Chefdiplomatin Kallas deutet schwerwiegende juristische Konsequenzen an.</description>
+                <link>https://www.n-tv.de/politik/EU-wertet-russische-Angriffe-als-moegliche-Kriegsverbrechen-id31613872.html</link>
+                <guid>https://www.n-tv.de/politik/EU-wertet-russische-Angriffe-als-moegliche-Kriegsverbrechen-id31613872.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 05 Dec 2026 15:19:40 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31613870/1796481279/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Drohnen und Raketen treffen Wohnviertel, Einkaufszentren und Kraftwerke in der Ukraine. Brüssel reagiert mit deutlichen Worten und spricht von "vorsätzlichen Angriffen", die die Bevölkerung terrorisierten. Chefdiplomatin Kallas deutet schwerwiegende juristische Konsequenzen an.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31613870/1796481279/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>&quot;Großes für Europa geleistet&quot;: Kanadischer Premierminister Carney erhält Karlspreis</title>
+                <description>Während Russland, China und die USA versuchen, als Großmächte die Welt zu dominieren, verbündet sich Kanada mit der EU. Dafür wird der kanadische Premierminister Mark Carney nun geehrt.</description>
+                <link>https://www.n-tv.de/politik/Kanadischer-Premierminister-Carney-erhaelt-Karlspreis-id31613511.html</link>
+                <guid>https://www.n-tv.de/politik/Kanadischer-Premierminister-Carney-erhaelt-Karlspreis-id31613511.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 05 Dec 2026 12:46:24 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31613512/1796471183/Img_4_3/250/637457239.jpg" width="250" height="188" align="left" />Während Russland, China und die USA versuchen, als Großmächte die Welt zu dominieren, verbündet sich Kanada mit der EU. Dafür wird der kanadische Premierminister Mark Carney nun geehrt.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31613512/1796471183/Img_4_3/250/637457239.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Preise dürften deutlich steigen: Füllstände der Gasspeicher rutschen unter 50 Prozent</title>
+                <description>Die deutschen Gasspeicher sind deutlich leerer als im vergangenen Jahr und auch schwächer gefüllt als die der meisten EU-Länder. Die Gefahr eines Gasmangels in Deutschland sieht das Bundeswirtschaftsministerium dennoch nicht, allerdings dürfte sich die Situation auf die Preise auswirken.</description>
+                <link>https://www.n-tv.de/wirtschaft/Fuellstaende-der-Gasspeicher-rutschen-unter-50-Prozent-id31613376.html</link>
+                <guid>https://www.n-tv.de/wirtschaft/Fuellstaende-der-Gasspeicher-rutschen-unter-50-Prozent-id31613376.html</guid>
+                <category>Wirtschaft</category>
+                <pubDate>Sat, 05 Dec 2026 11:35:30 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31613389/1796467937/Img_4_3/250/420349315.jpg" width="250" height="188" align="left" />Die deutschen Gasspeicher sind deutlich leerer als im vergangenen Jahr und auch schwächer gefüllt als die der meisten EU-Länder. Die Gefahr eines Gasmangels in Deutschland sieht das Bundeswirtschaftsministerium dennoch nicht, allerdings dürfte sich die Situation auf die Preise auswirken.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31613389/1796467937/Img_4_3/250/420349315.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Seltene &quot;sexuelle Begegnungen&quot;: Jensen Huang sagte 138 Mal &quot;Ich kann mich nicht erinnern&quot;</title>
+                <description>Nicht nur öffentlich, auch hinter verschlossenen Türen wird der Nvidia-Chef ins Kreuzverhör genommen. Das Protokoll offenbart nun massive Gedächtnislücken von Jensen Huang, zumindest nach dessen Aussagen. An Treffen mit einer mutmaßlichen chinesischen Spionin erinnert er sich demnach besser.</description>
+                <link>https://www.n-tv.de/wirtschaft/Jensen-Huang-sagte-138-Mal-Ich-kann-mich-nicht-erinnern-id31613234.html</link>
+                <guid>https://www.n-tv.de/wirtschaft/Jensen-Huang-sagte-138-Mal-Ich-kann-mich-nicht-erinnern-id31613234.html</guid>
+                <category>Wirtschaft</category>
+                <pubDate>Sat, 05 Dec 2026 11:31:43 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31613312/1796466489/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Nicht nur öffentlich, auch hinter verschlossenen Türen wird der Nvidia-Chef ins Kreuzverhör genommen. Das Protokoll offenbart nun massive Gedächtnislücken von Jensen Huang, zumindest nach dessen Aussagen. An Treffen mit einer mutmaßlichen chinesischen Spionin erinnert er sich demnach besser.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31613312/1796466489/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>&quot;Tektonische&quot; Machtverschiebung: Chip-Riese TSMC investiert 100 Milliarden Dollar in USA</title>
+                <description>Die USA wollen ihre Abhängigkeit von ausländischen Chips reduzieren. Bei einer Werkserweiterung des weltgrößten Chip-Auftragsfertigers kommt US-Präsident Donald Trump regelrecht ins Schwärmen, lobt sich selbst - und träumt bereits von der nächsten Fabrik in den USA.</description>
+                <link>https://www.n-tv.de/wirtschaft/Chip-Riese-TSMC-investiert-100-Milliarden-Dollar-in-USA-id31613121.html</link>
+                <guid>https://www.n-tv.de/wirtschaft/Chip-Riese-TSMC-investiert-100-Milliarden-Dollar-in-USA-id31613121.html</guid>
+                <category>Wirtschaft</category>
+                <pubDate>Sat, 05 Dec 2026 09:45:42 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31613161/1796461375/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Die USA wollen ihre Abhängigkeit von ausländischen Chips reduzieren. Bei einer Werkserweiterung des weltgrößten Chip-Auftragsfertigers kommt US-Präsident Donald Trump regelrecht ins Schwärmen, lobt sich selbst - und träumt bereits von der nächsten Fabrik in den USA.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31613161/1796461375/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Bei besonderem Wiedersehen: Florian Wirtz vergibt große Chance, danach wird&apos;s richtig bitter</title>
+                <description>Xabi Alonso trifft mit dem FC Chelsea auf den Verein, mit dem er einst die Champions League holt. Gegen den FC Liverpool und seinen Ex-Spieler Florian Wirtz läuft es für Alonsos zuletzt kritisiertes Team überraschend gut.</description>
+                <link>https://www.n-tv.de/sport/fussball/Florian-Wirtz-vergibt-grosse-Chance-danach-wird-s-richtig-bitter-id31614069.html</link>
+                <guid>https://www.n-tv.de/sport/fussball/Florian-Wirtz-vergibt-grosse-Chance-danach-wird-s-richtig-bitter-id31614069.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 05 Dec 2026 16:24:00 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31614068/1796485421/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Xabi Alonso trifft mit dem FC Chelsea auf den Verein, mit dem er einst die Champions League holt. Gegen den FC Liverpool und seinen Ex-Spieler Florian Wirtz läuft es für Alonsos zuletzt kritisiertes Team überraschend gut.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31614068/1796485421/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Heikler Vorfall in Trafford: Aufgebrachte Fans verhindern Abfahrt von Manchester United</title>
+                <description>Manchester United steht in der Premier League auf einem Abstiegsplatz. Die Fans machen vor dem geplanten Spiel gegen Coventry ihrem Ärger mit Protesten Luft.</description>
+                <link>https://www.n-tv.de/sport/fussball/Aufgebrachte-Fans-verhindern-Abfahrt-von-Manchester-United-id31614057.html</link>
+                <guid>https://www.n-tv.de/sport/fussball/Aufgebrachte-Fans-verhindern-Abfahrt-von-Manchester-United-id31614057.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 05 Dec 2026 16:35:00 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31614051/1796484948/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Manchester United steht in der Premier League auf einem Abstiegsplatz. Die Fans machen vor dem geplanten Spiel gegen Coventry ihrem Ärger mit Protesten Luft.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31614051/1796484948/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Rot für Karlsruher-Arzt: Bochum wandelt Pokal-Wut in Torreigen um und schickt Nürnberg in die Krise</title>
+                <description>Mit viel Ärger und Unverständnis fliegt der VfL Bochum unter der Woche aus dem DFB-Pokal. Gegen Aufstiegsaspirant Nürnberg wandelt sich in der 2. Fußball-Bundesliga die Wut in Jubel. Kaiserslautern wehrt sich zu zehnt gegen Fürths Ausgleich und Kiel schubst Karlsruhe auf Platz 18.</description>
+                <link>https://www.n-tv.de/sport/fussball/Bochum-wandelt-Pokal-Wut-in-Torreigen-um-und-schickt-Nuernberg-in-die-Krise-id31613899.html</link>
+                <guid>https://www.n-tv.de/sport/fussball/Bochum-wandelt-Pokal-Wut-in-Torreigen-um-und-schickt-Nuernberg-in-die-Krise-id31613899.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 05 Dec 2026 14:58:07 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31613934/1796482118/Img_4_3/250/637742761.jpg" width="250" height="188" align="left" />Mit viel Ärger und Unverständnis fliegt der VfL Bochum unter der Woche aus dem DFB-Pokal. Gegen Aufstiegsaspirant Nürnberg wandelt sich in der 2. Fußball-Bundesliga die Wut in Jubel. Kaiserslautern wehrt sich zu zehnt gegen Fürths Ausgleich und Kiel schubst Karlsruhe auf Platz 18.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31613934/1796482118/Img_4_3/250/637742761.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Alara nutzt Chance, aber ...: DFB-Torparty, doch Bundestrainer Wück ärgert sich maßlos</title>
+                <description>Eine Nachrückerin trifft dreifach: Alara soll eigentlich gar nicht beim DFB-Team dabei sein, dann spielt sie gegen Peru groß auf und verschafft Bundestrainer Christian Wück damit mehr Alternativen im Mittelfeld. Nicht nur für die WM kann das noch wichtig werden.</description>
+                <link>https://www.n-tv.de/sport/fussball/DFB-Torparty-doch-Bundestrainer-Wueck-aergert-sich-masslos-id31613824.html</link>
+                <guid>https://www.n-tv.de/sport/fussball/DFB-Torparty-doch-Bundestrainer-Wueck-aergert-sich-masslos-id31613824.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 05 Dec 2026 14:31:59 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31613832/1796479244/Img_4_3/250/637660876.jpg" width="250" height="188" align="left" />Eine Nachrückerin trifft dreifach: Alara soll eigentlich gar nicht beim DFB-Team dabei sein, dann spielt sie gegen Peru groß auf und verschafft Bundestrainer Christian Wück damit mehr Alternativen im Mittelfeld. Nicht nur für die WM kann das noch wichtig werden.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31613832/1796479244/Img_4_3/250/637660876.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>&quot;Richtig starke&quot; Biathletin: Trotz verlorener Patronen stürmt Hettich-Walz aufs Podest</title>
+                <description>Verlorenes Magazin, Fehlschuss - aber trotzdem Attacke: Janina Hettich-Walz bleibt beim Biathlon-Weltcup in Hochfilzen ganz cool. In der Verfolgung holt sie den ersten Podestplatz der deutschen Frauen in diesem Winter.</description>
+                <link>https://www.n-tv.de/sport/Trotz-verlorener-Patronen-stuermt-Hettich-Walz-aufs-Podest-id31613702.html</link>
+                <guid>https://www.n-tv.de/sport/Trotz-verlorener-Patronen-stuermt-Hettich-Walz-aufs-Podest-id31613702.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 05 Dec 2026 14:00:08 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31613707/1796476174/Img_4_3/250/637718314.jpg" width="250" height="188" align="left" />Verlorenes Magazin, Fehlschuss - aber trotzdem Attacke: Janina Hettich-Walz bleibt beim Biathlon-Weltcup in Hochfilzen ganz cool. In der Verfolgung holt sie den ersten Podestplatz der deutschen Frauen in diesem Winter.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31613707/1796476174/Img_4_3/250/637718314.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>DFB-Duelle in Frankfurt: Diesen Sturmgipfel lässt sich auch Jürgen Klopp nicht entgehen</title>
+                <description>In Frankfurt treffen die Eintracht-Torjäger Younes Ebnoutalib und Jonathan Burkardt auf Werders Star Niclas Füllkrug. Die Stürmer sind allesamt in Topform - auch Bundestrainer Jürgen Klopp will zuschauen.</description>
+                <link>https://www.n-tv.de/sport/fussball/Diesen-Sturmgipfel-laesst-sich-auch-Juergen-Klopp-nicht-entgehen-id31610939.html</link>
+                <guid>https://www.n-tv.de/sport/fussball/Diesen-Sturmgipfel-laesst-sich-auch-Juergen-Klopp-nicht-entgehen-id31610939.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 05 Dec 2026 10:59:34 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31428184/1792189169/Img_4_3/250/imago1084610174h.jpg" width="250" height="188" align="left" />In Frankfurt treffen die Eintracht-Torjäger Younes Ebnoutalib und Jonathan Burkardt auf Werders Star Niclas Füllkrug. Die Stürmer sind allesamt in Topform - auch Bundestrainer Jürgen Klopp will zuschauen.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31428184/1792189169/Img_4_3/250/imago1084610174h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Ehering im Gitter: Eine der skurrilsten Fußballer-Verletzungen aller Zeiten</title>
+                <description>Es jährt sich wieder einmal eine der unglücklichsten Verletzungsgeschichten im Fußball. Der Schweizer Paulo Diogo bezahlte seinen überschwänglichen Jubel damals teuer. Doch mit seinem Pech ist er nicht alleine.</description>
+                <link>https://www.n-tv.de/sport/fussball/redelings_nachspielzeit/Eine-der-skurrilsten-Fussballer-Verletzungen-aller-Zeiten-id31605413.html</link>
+                <guid>https://www.n-tv.de/sport/fussball/redelings_nachspielzeit/Eine-der-skurrilsten-Fussballer-Verletzungen-aller-Zeiten-id31605413.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 05 Dec 2026 06:45:00 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31605563/1796286479/Img_4_3/250/imago0009708378h.jpg" width="250" height="188" align="left" />Es jährt sich wieder einmal eine der unglücklichsten Verletzungsgeschichten im Fußball. Der Schweizer Paulo Diogo bezahlte seinen überschwänglichen Jubel damals teuer. Doch mit seinem Pech ist er nicht alleine.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31605563/1796286479/Img_4_3/250/imago0009708378h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Erster Titel für James futsch: Gnadenloser Wembanyama zerstört den nächsten Gegner</title>
+                <description>LeBron James gelingen die meisten Punkte dieser Saison - die 76ers verlieren im NBA Cup aber trotzdem und verspielen die erste Titelchance. In Texas liefern Victor Wembanyama und Cooper Flagg eine Show.</description>
+                <link>https://www.n-tv.de/sport/Gnadenloser-Wembanyama-zerstoert-den-naechsten-Gegner-id31613212.html</link>
+                <guid>https://www.n-tv.de/sport/Gnadenloser-Wembanyama-zerstoert-den-naechsten-Gegner-id31613212.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 05 Dec 2026 09:31:20 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31613214/1796462959/Img_4_3/250/image.jpg" width="250" height="188" align="left" />LeBron James gelingen die meisten Punkte dieser Saison - die 76ers verlieren im NBA Cup aber trotzdem und verspielen die erste Titelchance. In Texas liefern Victor Wembanyama und Cooper Flagg eine Show.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31613214/1796462959/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Mit- und Gegenspieler geschockt: Ty Ronning knallt heftig aufs Eis und verliert viel Blut</title>
+                <description>Die Eisbären Berlin verlieren erstmals seit fünf Spielen wieder in der DEL. Doch die Niederlage wirkt weniger schlimm als die Sorge um Ty Ronning. Der schlägt hart auf.</description>
+                <link>https://www.n-tv.de/sport/Ty-Ronning-knallt-heftig-aufs-Eis-und-verliert-viel-Blut-id31613042.html</link>
+                <guid>https://www.n-tv.de/sport/Ty-Ronning-knallt-heftig-aufs-Eis-und-verliert-viel-Blut-id31613042.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 05 Dec 2026 08:32:00 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31613030/1796456439/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Die Eisbären Berlin verlieren erstmals seit fünf Spielen wieder in der DEL. Doch die Niederlage wirkt weniger schlimm als die Sorge um Ty Ronning. Der schlägt hart auf.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31613030/1796456439/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+    </channel>
+    </rss>
