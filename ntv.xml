@@ -1,0 +1,521 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+    <rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:spotify="http://www.spotify.com/ns/rss" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+        <channel>
+        	<atom:link href="" rel="self" type="application/rss+xml" />
+        	<title>n-tv.de - Startseite</title>
+        	<link>https://www.n-tv.de/</link>
+            <language>de-de</language>
+            <copyright>n-tv Nachrichtenfernsehen GmbH. RSS Meldungen dürfen nur unverändert wiedergegeben und ausschließlich online verwendet werden. Die eingeräumten Nutzungsrechte beinhalten ausdrücklich nicht das Recht zur Weitergabe an Dritte. Insbesondere ist es nicht gestattet, die Daten auf öffentlichen Screens oder zum Download anzubieten - weder kostenlos noch kostenpflichtig.</copyright>
+            <description>n-tv.de, Nachrichten seriös, schnell und kompetent. Artikel und Videos aus Politik, Wirtschaft, Börse, Sport und aller Welt.</description>
+            <lastBuildDate>Sat, 12 Dec 2026 04:51:46 +0100</lastBuildDate>
+            <ttl>5</ttl>
+            <image>
+                <url>https://www.n-tv.de/stat/rss/head_logo.png</url>
+                <title>n-tv.de - Startseite</title>
+                <link>https://www.n-tv.de/</link>
+            </image>
+           
+            <item>
+                <title>Haushaltsgesetz beschlossen: US-Kongress wendet Shutdown ab</title>
+                <description>Den US-Bürgern bleibt ein neues Shutdown-Chaos erspart. Nach dem Repräsentantenhaus stimmt auch der Senat einem Haushaltsgesetz zu. Die von US-Präsident Trump verlangten Milliarden für den Krieg im Iran sind dabei allerdings nicht enthalten.</description>
+                <link>https://www.n-tv.de/politik/US-Kongress-wendet-Shutdown-ab-id31638155.html</link>
+                <guid>https://www.n-tv.de/politik/US-Kongress-wendet-Shutdown-ab-id31638155.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 12 Dec 2026 03:26:57 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31638154/1797046178/Img_4_3/250/AP26345834220564.jpg" width="250" height="188" align="left" />Den US-Bürgern bleibt ein neues Shutdown-Chaos erspart. Nach dem Repräsentantenhaus stimmt auch der Senat einem Haushaltsgesetz zu. Die von US-Präsident Trump verlangten Milliarden für den Krieg im Iran sind dabei allerdings nicht enthalten.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31638154/1797046178/Img_4_3/250/AP26345834220564.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Trumps oder Putins Idee?: Moskau und Kiew unterstützen Weihnachts-Feuerpause</title>
+                <description>An den Feiertagen zum Jahreswechsel könnten an der Front in der Ukraine die Waffen schweigen. Sowohl Selenskyj als auch Putin zeigen sich für die Idee offen. Unklar bleibt nur, wessen Vorschlag das war.</description>
+                <link>https://www.n-tv.de/politik/Moskau-und-Kiew-unterstuetzen-Weihnachts-Feuerpause-id31638116.html</link>
+                <guid>https://www.n-tv.de/politik/Moskau-und-Kiew-unterstuetzen-Weihnachts-Feuerpause-id31638116.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 12 Dec 2026 02:59:23 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31638143/1797044313/Img_4_3/250/637066177.jpg" width="250" height="188" align="left" />An den Feiertagen zum Jahreswechsel könnten an der Front in der Ukraine die Waffen schweigen. Sowohl Selenskyj als auch Putin zeigen sich für die Idee offen. Unklar bleibt nur, wessen Vorschlag das war.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31638143/1797044313/Img_4_3/250/637066177.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Speicher leeren sich rasant: Was passiert, wenn das Gas nicht mehr für alle reicht</title>
+                <description>Die Kälte zehrt schon jetzt massiv an Deutschlands Gasreserven. Erstmals könnten die Speicher ausgerechnet dann leer sein, wenn der Bedarf am größten ist. Für diesen Fall regelt ein Notfallplan, wer auf Gas verzichten muss.</description>
+                <link>https://www.n-tv.de/wirtschaft/Was-passiert-wenn-das-Gas-nicht-mehr-fuer-alle-reicht-id31636956.html</link>
+                <guid>https://www.n-tv.de/wirtschaft/Was-passiert-wenn-das-Gas-nicht-mehr-fuer-alle-reicht-id31636956.html</guid>
+                <category>Wirtschaft</category>
+                <pubDate>Fri, 11 Dec 2026 17:20:59 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31636993/1797003508/Img_4_3/250/29307274.jpg" width="250" height="188" align="left" />Die Kälte zehrt schon jetzt massiv an Deutschlands Gasreserven. Erstmals könnten die Speicher ausgerechnet dann leer sein, wenn der Bedarf am größten ist. Für diesen Fall regelt ein Notfallplan, wer auf Gas verzichten muss.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31636993/1797003508/Img_4_3/250/29307274.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Reaktion auf Streit mit Trump: Kanada plant eigenen Auslandsgeheimdienst</title>
+                <description>Begehrlichkeiten und Drohungen des US-Präsidenten gegenüber Kanada sorgen in Ottawa für eine Gegenbewegung. Premierminister Carney kündigt an, man wolle den nationalen Geheimdienst gezielt für Auslandsaktivitäten ausbauen.</description>
+                <link>https://www.n-tv.de/politik/Kanada-plant-eigenen-Auslandsgeheimdienst-id31638211.html</link>
+                <guid>https://www.n-tv.de/politik/Kanada-plant-eigenen-Auslandsgeheimdienst-id31638211.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 12 Dec 2026 04:04:15 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31638212/1797047832/Img_4_3/250/638916334.jpg" width="250" height="188" align="left" />Begehrlichkeiten und Drohungen des US-Präsidenten gegenüber Kanada sorgen in Ottawa für eine Gegenbewegung. Premierminister Carney kündigt an, man wolle den nationalen Geheimdienst gezielt für Auslandsaktivitäten ausbauen.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31638212/1797047832/Img_4_3/250/638916334.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Wer soll jetzt Präsident werden?: Ocasio-Cortez&apos; politische Bombe verwirrt linke US-Demokraten</title>
+                <description>Unter den fünf wahrscheinlichsten Präsidentschaftskandidaten der Demokraten war auch Alexandria Ocasio-Cortez. Doch die Linke entscheidet sich gegen eine Bewerbung für 2028 - und raubt damit einem ganzen Parteiflügel die Orientierung.</description>
+                <link>https://www.n-tv.de/politik/US-Demokraten-suchen-Praesidentschaftskandidaten-Ocasio-Cortez-schiesst-linkem-Parteifluegel-mit-Konfettikanone-ins-Gesicht-id31636492.html</link>
+                <guid>https://www.n-tv.de/politik/US-Demokraten-suchen-Praesidentschaftskandidaten-Ocasio-Cortez-schiesst-linkem-Parteifluegel-mit-Konfettikanone-ins-Gesicht-id31636492.html</guid>
+                <category>Politik</category>
+                <pubDate>Fri, 11 Dec 2026 19:35:50 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31636722/1797004704/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Unter den fünf wahrscheinlichsten Präsidentschaftskandidaten der Demokraten war auch Alexandria Ocasio-Cortez. Doch die Linke entscheidet sich gegen eine Bewerbung für 2028 - und raubt damit einem ganzen Parteiflügel die Orientierung.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31636722/1797004704/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Angreifer trug Hakenkreuz-Weste: Ein Toter bei Angriff auf Moschee in Milwaukee</title>
+                <description>Ein Angreifer in Tarnkleidung schießt auf Menschen vor einer Moschee im US-Bundesstaat Wisconsin. Später findet die Polizei eine Weste mit Hakenkreuzsymbol. Der Schütze tötet einen Menschen, wird niedergeschossen und stirbt später im Krankenhaus.</description>
+                <link>https://www.n-tv.de/politik/Ein-Toter-bei-Angriff-auf-Moschee-in-Milwaukee-id31638069.html</link>
+                <guid>https://www.n-tv.de/politik/Ein-Toter-bei-Angriff-auf-Moschee-in-Milwaukee-id31638069.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 12 Dec 2026 00:57:37 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31638071/1797036761/Img_4_3/250/AP26345792323300.jpg" width="250" height="188" align="left" />Ein Angreifer in Tarnkleidung schießt auf Menschen vor einer Moschee im US-Bundesstaat Wisconsin. Später findet die Polizei eine Weste mit Hakenkreuzsymbol. Der Schütze tötet einen Menschen, wird niedergeschossen und stirbt später im Krankenhaus.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31638071/1797036761/Img_4_3/250/AP26345792323300.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Vermutete Waffenlieferungen: Ukrainische Schiffstreffer zwingen russische Frachter zur Umkehr</title>
+                <description>Die Treffer russischer Frachtschiffe durch ukrainische Seedrohnen vor Libyens Küste lassen Sorgen vor einer Ausweitung des Kriegs aufkommen. Die scheinen bisher unbegründet. Allerdings zeigt eine Analyse eine andere Konsequenz. Russische Frachter auf See scheinen umzukehren.</description>
+                <link>https://www.n-tv.de/politik/Ukrainische-Schiffstreffer-zwingen-russische-Frachter-zur-Umkehr-id31637882.html</link>
+                <guid>https://www.n-tv.de/politik/Ukrainische-Schiffstreffer-zwingen-russische-Frachter-zur-Umkehr-id31637882.html</guid>
+                <category>Politik</category>
+                <pubDate>Fri, 11 Dec 2026 21:56:47 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31637880/1797022119/Img_4_3/250/634712020.jpg" width="250" height="188" align="left" />Die Treffer russischer Frachtschiffe durch ukrainische Seedrohnen vor Libyens Küste lassen Sorgen vor einer Ausweitung des Kriegs aufkommen. Die scheinen bisher unbegründet. Allerdings zeigt eine Analyse eine andere Konsequenz. Russische Frachter auf See scheinen umzukehren.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31637880/1797022119/Img_4_3/250/634712020.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Preis fällt kräftig: Tanker-Angriffe verlieren für Ölmarkt ihren Schrecken</title>
+                <description>Im Frühjahr trieb der Iran-Krieg den Ölpreis noch auf fast 120 Dollar. Jetzt steht Brent so tief wie seit August nicht mehr. Ökonomen erklären, inwiefern ausweichende Lieferketten und sinkende Nachfrage den Krisenaufschlag schmelzen lassen – und wo neue Risiken lauern.</description>
+                <link>https://www.n-tv.de/wirtschaft/Tanker-Angriffe-verlieren-fuer-Oelmarkt-ihren-Schrecken-id31636861.html</link>
+                <guid>https://www.n-tv.de/wirtschaft/Tanker-Angriffe-verlieren-fuer-Oelmarkt-ihren-Schrecken-id31636861.html</guid>
+                <category>Wirtschaft</category>
+                <pubDate>Fri, 11 Dec 2026 18:31:39 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/30463875/1797003864/Img_4_3/250/581254247.jpg" width="250" height="188" align="left" />Im Frühjahr trieb der Iran-Krieg den Ölpreis noch auf fast 120 Dollar. Jetzt steht Brent so tief wie seit August nicht mehr. Ökonomen erklären, inwiefern ausweichende Lieferketten und sinkende Nachfrage den Krisenaufschlag schmelzen lassen – und wo neue Risiken lauern.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/30463875/1797003864/Img_4_3/250/581254247.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Hafen und Hochhäuser im Visier: Huthi verstärken Angriffe auf Saudi-Arabien - Kronprinz sagt G20-Reise ab</title>
+                <description>Im Nahen Osten droht eine neue Eskalation: Die jemenitische Huthi-Miliz beschießt Ziele in Saudi-Arabien mit ballistischen Raketen - und kündigt die nächsten Angriffe bereits an. Kronprinz Mohammed bin Salman zieht daraus nun Konsequenzen.</description>
+                <link>https://www.n-tv.de/politik/Huthi-verstaerken-Angriffe-auf-Saudi-Arabien-Kronprinz-sagt-G20-Reise-ab-id31637955.html</link>
+                <guid>https://www.n-tv.de/politik/Huthi-verstaerken-Angriffe-auf-Saudi-Arabien-Kronprinz-sagt-G20-Reise-ab-id31637955.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 12 Dec 2026 00:00:07 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31430208/1792292939/Img_4_3/250/623583130.jpg" width="250" height="188" align="left" />Im Nahen Osten droht eine neue Eskalation: Die jemenitische Huthi-Miliz beschießt Ziele in Saudi-Arabien mit ballistischen Raketen - und kündigt die nächsten Angriffe bereits an. Kronprinz Mohammed bin Salman zieht daraus nun Konsequenzen.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31430208/1792292939/Img_4_3/250/623583130.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Brüssel macht Druck: Bundesregierung muss Güterzug-Förderung aufstocken</title>
+                <description>Für die kriselnde Güterverkehrssparte der Deutschen Bahn zeichnet sich eine Erleichterung ab. Weil die EU darauf dringt, nimmt die Bundesregierung Kürzungen beim Einzelwagenverkehr zurück. Allerdings erwartet Brüssel Fortschritte bei der Restrukturierung.</description>
+                <link>https://www.n-tv.de/wirtschaft/Bundesregierung-muss-Gueterzug-Foerderung-aufstocken-id31638065.html</link>
+                <guid>https://www.n-tv.de/wirtschaft/Bundesregierung-muss-Gueterzug-Foerderung-aufstocken-id31638065.html</guid>
+                <category>Wirtschaft</category>
+                <pubDate>Sat, 12 Dec 2026 00:35:05 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31638068/1797035552/Img_4_3/250/613642001.jpg" width="250" height="188" align="left" />Für die kriselnde Güterverkehrssparte der Deutschen Bahn zeichnet sich eine Erleichterung ab. Weil die EU darauf dringt, nimmt die Bundesregierung Kürzungen beim Einzelwagenverkehr zurück. Allerdings erwartet Brüssel Fortschritte bei der Restrukturierung.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31638068/1797035552/Img_4_3/250/613642001.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Bis zu 455.000 Euro: So hohe Abfindungen zahlt Volkswagen</title>
+                <description>Der VW-Konzern will seine Mitarbeiterzahl drastisch reduzieren. Wer zeitnah freiwillig geht, bekommt eine zusätzliche Prämie. In Summe ergeben sich beträchtliche Abfindungen. </description>
+                <link>https://www.n-tv.de/wirtschaft/Das-zahlt-Volkswagen-seinen-Mitarbeitern-bei-einem-vorzeitigen-Abschied-id31636960.html</link>
+                <guid>https://www.n-tv.de/wirtschaft/Das-zahlt-Volkswagen-seinen-Mitarbeitern-bei-einem-vorzeitigen-Abschied-id31636960.html</guid>
+                <category>Wirtschaft</category>
+                <pubDate>Fri, 11 Dec 2026 16:51:05 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31636981/1797003512/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Der VW-Konzern will seine Mitarbeiterzahl drastisch reduzieren. Wer zeitnah freiwillig geht, bekommt eine zusätzliche Prämie. In Summe ergeben sich beträchtliche Abfindungen. ]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31636981/1797003512/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Vorbild für VW?: Warum der Tarifabschluss bei Mercedes &quot;fast schon epochal&quot; ist</title>
+                <description>Nach dem erfolgreichen Tarifabschluss stehen die Sterne gut für Mercedes, sagt Autoexperte Dudenhöffer.  Die Stuttgarter hätten Richtungsweisendes vollbracht, einen Weg aus der Abwärtsspirale gefunden. Ihr Beispiel aber sei zugleich eine Mahnung für den Rest der Branche, insbesondere an VW.</description>
+                <link>https://www.n-tv.de/wirtschaft/Warum-der-Tarifabschluss-bei-Mercedes-fast-schon-epochal-ist-id31636598.html</link>
+                <guid>https://www.n-tv.de/wirtschaft/Warum-der-Tarifabschluss-bei-Mercedes-fast-schon-epochal-ist-id31636598.html</guid>
+                <category>Wirtschaft</category>
+                <pubDate>Fri, 11 Dec 2026 18:08:38 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31636581/1796999412/Img_4_3/250/636211498.jpg" width="250" height="188" align="left" />Nach dem erfolgreichen Tarifabschluss stehen die Sterne gut für Mercedes, sagt Autoexperte Dudenhöffer.  Die Stuttgarter hätten Richtungsweisendes vollbracht, einen Weg aus der Abwärtsspirale gefunden. Ihr Beispiel aber sei zugleich eine Mahnung für den Rest der Branche, insbesondere an VW.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31636581/1796999412/Img_4_3/250/636211498.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Rassistische Ideologie: Darum ist die AfD in Sachsen-Anhalt gesichert rechtsextremistisch</title>
+                <description>Seit 2023 führt der Verfassungsschutz in Sachsen-Anhalt den AfD-Landesverband unter der Beschreibung &quot;gesichert extremistische Bestrebung&quot;. Die Einschätzung basiert auf drei Kernpunkten.
+Was dahintersteckt und was sich unter der AfD-Regierung künftig ändern dürfte.</description>
+                <link>https://www.n-tv.de/politik/Darum-ist-die-AfD-in-Sachsen-Anhalt-gesichert-rechtsextremistisch-id31635042.html</link>
+                <guid>https://www.n-tv.de/politik/Darum-ist-die-AfD-in-Sachsen-Anhalt-gesichert-rechtsextremistisch-id31635042.html</guid>
+                <category>Politik</category>
+                <pubDate>Fri, 11 Dec 2026 18:40:50 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31618230/1797005803/Img_4_3/250/634848991.jpg" width="250" height="188" align="left" />Seit 2023 führt der Verfassungsschutz in Sachsen-Anhalt den AfD-Landesverband unter der Beschreibung "gesichert extremistische Bestrebung". Die Einschätzung basiert auf drei Kernpunkten.
+Was dahintersteckt und was sich unter der AfD-Regierung künftig ändern dürfte.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31618230/1797005803/Img_4_3/250/634848991.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>HSV-Fans pfeifen Mannschaft aus: Knallgrüne Schalker beenden Sieglos-Serie fulminant</title>
+                <description>Drei Monate hat der FC Schalke gebraucht, um endlich wieder ein Bundesliga-Spiel zu gewinnen. Beim Hamburger SV holt der Aufsteiger dabei nicht einfach nur einen Sieg, sondern nimmt den Gegner zeitweise auseinander. Dessen Steigerung kommt deutlich zu spät.</description>
+                <link>https://www.n-tv.de/sport/fussball/1bundesliga/Knallgruene-Schalker-beenden-Sieglos-Serie-fulminant-id31637959.html</link>
+                <guid>https://www.n-tv.de/sport/fussball/1bundesliga/Knallgruene-Schalker-beenden-Sieglos-Serie-fulminant-id31637959.html</guid>
+                <category>Sport</category>
+                <pubDate>Fri, 11 Dec 2026 22:24:48 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31637967/1797026655/Img_4_3/250/imago1087050162h.jpg" width="250" height="188" align="left" />Drei Monate hat der FC Schalke gebraucht, um endlich wieder ein Bundesliga-Spiel zu gewinnen. Beim Hamburger SV holt der Aufsteiger dabei nicht einfach nur einen Sieg, sondern nimmt den Gegner zeitweise auseinander. Dessen Steigerung kommt deutlich zu spät.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31637967/1797026655/Img_4_3/250/imago1087050162h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Auch Littler in Runde 2: Max Hopp startet spektakulär in die Darts-WM der Rekorde</title>
+                <description>Max Hopp dreht am Auftaktabend der Darts-WM auf, gewinnt gegen einen überraschend starken schottischen Qualifikanten. Einen Start nach Maß legt auch Luke Littler hin.</description>
+                <link>https://www.n-tv.de/sport/Max-Hopp-startet-spektakulaer-in-die-Darts-WM-der-Rekorde-id31637918.html</link>
+                <guid>https://www.n-tv.de/sport/Max-Hopp-startet-spektakulaer-in-die-Darts-WM-der-Rekorde-id31637918.html</guid>
+                <category>Sport</category>
+                <pubDate>Fri, 11 Dec 2026 22:38:42 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31638016/1797028659/Img_4_3/250/imago1087053033h.jpg" width="250" height="188" align="left" />Max Hopp dreht am Auftaktabend der Darts-WM auf, gewinnt gegen einen überraschend starken schottischen Qualifikanten. Einen Start nach Maß legt auch Luke Littler hin.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31638016/1797028659/Img_4_3/250/imago1087053033h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Krankheitswelle getrotzt: Starke DHB-Frauen fegen EM-Gastgeberinnen vom Platz</title>
+                <description>Die deutsche Handball-Nationalmannschaft der Frauen startet mit einem Sieg in die Hauptrunde der Europameisterschaft. Trotz personeller Rückschläge in den vergangenen Tagen lässt das DHB-Team den Gastgeberinnen aus Polen keine Chance.</description>
+                <link>https://www.n-tv.de/sport/handball/Starke-DHB-Frauen-fegen-EM-Gastgeberinnen-vom-Platz-id31637774.html</link>
+                <guid>https://www.n-tv.de/sport/handball/Starke-DHB-Frauen-fegen-EM-Gastgeberinnen-vom-Platz-id31637774.html</guid>
+                <category>Sport</category>
+                <pubDate>Fri, 11 Dec 2026 20:03:41 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31637749/1797015416/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Die deutsche Handball-Nationalmannschaft der Frauen startet mit einem Sieg in die Hauptrunde der Europameisterschaft. Trotz personeller Rückschläge in den vergangenen Tagen lässt das DHB-Team den Gastgeberinnen aus Polen keine Chance.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31637749/1797015416/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Weit entfernt von Top-Plätzen: Erste Abfahrt der Saison lässt DSV-Star Aicher ratlos zurück</title>
+                <description>Eigentlich könnte Emma Aicher in den Speedrennen ihren Rückstand im Gesamtweltcup verkürzen, weil die Führende Lara Colturi auf diese verzichtet. Doch nach der Abfahrt in Beaver Creek ist die deutsche Alpin-Hoffnung erst einmal nur sprachlos.</description>
+                <link>https://www.n-tv.de/sport/Erste-Abfahrt-der-Saison-laesst-DSV-Star-Aicher-ratlos-zurueck-id31637931.html</link>
+                <guid>https://www.n-tv.de/sport/Erste-Abfahrt-der-Saison-laesst-DSV-Star-Aicher-ratlos-zurueck-id31637931.html</guid>
+                <category>Sport</category>
+                <pubDate>Fri, 11 Dec 2026 22:00:00 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31637933/1797024894/Img_4_3/250/imago1086981456h.jpg" width="250" height="188" align="left" />Eigentlich könnte Emma Aicher in den Speedrennen ihren Rückstand im Gesamtweltcup verkürzen, weil die Führende Lara Colturi auf diese verzichtet. Doch nach der Abfahrt in Beaver Creek ist die deutsche Alpin-Hoffnung erst einmal nur sprachlos.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31637933/1797024894/Img_4_3/250/imago1086981456h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Remis im Zweitliga-Topspiel: Wilde Schlussphase: Hertha-Verfolger lassen Punkte liegen</title>
+                <description>Zum Auftakt des 15. Spieltags der 2. Fußball-Bundesliga gibt es keine Sieger. Der 1. FC Magdeburg kassiert nach einem späten Treffer gegen Nürnberg schnell den Ausgleich. Auch der 1. FC Kaiserslautern schlägt bei Arminia Bielefeld noch zurück.</description>
+                <link>https://www.n-tv.de/sport/fussball/Wilde-Schlussphase-Hertha-Verfolger-lassen-Punkte-liegen-id31637826.html</link>
+                <guid>https://www.n-tv.de/sport/fussball/Wilde-Schlussphase-Hertha-Verfolger-lassen-Punkte-liegen-id31637826.html</guid>
+                <category>Sport</category>
+                <pubDate>Fri, 11 Dec 2026 20:30:28 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31637852/1797020865/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Zum Auftakt des 15. Spieltags der 2. Fußball-Bundesliga gibt es keine Sieger. Der 1. FC Magdeburg kassiert nach einem späten Treffer gegen Nürnberg schnell den Ausgleich. Auch der 1. FC Kaiserslautern schlägt bei Arminia Bielefeld noch zurück.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31637852/1797020865/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>VIP VIP, Hurra!: Was für ehrenwerte Leute!</title>
+                <description>Nicky Hilton hat ihre ganz eigenen Vorstellungen von guten Manieren, Bill Kaulitz hat einen neuen Verehrer und Prinzessin Dianas kleines Schwarzes ist mittlerweile Millionen wert. Außerdem sei Ihnen fürs Wochenende deutscher Schlager ans Herz gelegt.</description>
+                <link>https://www.n-tv.de/leute/Was-fuer-ehrenwerte-Leute-id31633510.html</link>
+                <guid>https://www.n-tv.de/leute/Was-fuer-ehrenwerte-Leute-id31633510.html</guid>
+                <category>Unterhaltung</category>
+                <pubDate>Fri, 11 Dec 2026 17:15:25 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31633521/1796982005/Img_4_3/250/622038760.jpg" width="250" height="188" align="left" />Nicky Hilton hat ihre ganz eigenen Vorstellungen von guten Manieren, Bill Kaulitz hat einen neuen Verehrer und Prinzessin Dianas kleines Schwarzes ist mittlerweile Millionen wert. Außerdem sei Ihnen fürs Wochenende deutscher Schlager ans Herz gelegt.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31633521/1796982005/Img_4_3/250/622038760.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Tech-Werte erholen sich: Fallende Ölpreise verschaffen der Wall Street Verschnaufpause</title>
+                <description>Der Abgang des israelischen Premiers Netanjahu lässt die Ölpreise fallen. Die arg gebeutelte Tech-Branche bekommt durch die Entspannung im Nahen Osten Auftrieb. Zugleich halten sich Zinssorgen und dämpfen die Kauflaune.</description>
+                <link>https://www.n-tv.de/wirtschaft/Fallende-Oelpreise-verschaffen-der-Wall-Street-Verschnaufpause-id31638021.html</link>
+                <guid>https://www.n-tv.de/wirtschaft/Fallende-Oelpreise-verschaffen-der-Wall-Street-Verschnaufpause-id31638021.html</guid>
+                <category>Wirtschaft</category>
+                <pubDate>Fri, 11 Dec 2026 23:24:02 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31638020/1797029035/Img_4_3/250/AP26343723329792.jpg" width="250" height="188" align="left" />Der Abgang des israelischen Premiers Netanjahu lässt die Ölpreise fallen. Die arg gebeutelte Tech-Branche bekommt durch die Entspannung im Nahen Osten Auftrieb. Zugleich halten sich Zinssorgen und dämpfen die Kauflaune.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31638020/1797029035/Img_4_3/250/AP26343723329792.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Pflege und EEG-Reform: Am Ende der Woche zwei Lebenszeichen der Koalition</title>
+                <description>Eine denkwürdige Woche geht für die Koalition zu Ende. Ein AfD-Politiker ist Ministerpräsident. Die Rentenreform wird noch einmal verschoben. Aber immerhin gibt es zwei Lichtblicke.</description>
+                <link>https://www.n-tv.de/politik/Am-Ende-der-Woche-zwei-Lebenszeichen-der-Koalition-id31636775.html</link>
+                <guid>https://www.n-tv.de/politik/Am-Ende-der-Woche-zwei-Lebenszeichen-der-Koalition-id31636775.html</guid>
+                <category>Politik</category>
+                <pubDate>Fri, 11 Dec 2026 18:27:42 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31636801/1797001711/Img_4_3/250/636967699.jpg" width="250" height="188" align="left" />Eine denkwürdige Woche geht für die Koalition zu Ende. Ein AfD-Politiker ist Ministerpräsident. Die Rentenreform wird noch einmal verschoben. Aber immerhin gibt es zwei Lichtblicke.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31636801/1797001711/Img_4_3/250/636967699.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Siegmund-Wahl und Russland: Der Kreml schweigt, weil andere für ihn sprechen</title>
+                <description>Auch in Russland wird die Wahl von Siegmund als erstem AfD-Ministerpräsidenten wahrgenommen. Doch der Kreml reagiert auffällig nüchtern - obwohl es ein Grund zum Jubeln wäre. Was ist da los?</description>
+                <link>https://www.n-tv.de/politik/Der-Kreml-schweigt-weil-andere-fuer-ihn-sprechen-id31636709.html</link>
+                <guid>https://www.n-tv.de/politik/Der-Kreml-schweigt-weil-andere-fuer-ihn-sprechen-id31636709.html</guid>
+                <category>Politik</category>
+                <pubDate>Fri, 11 Dec 2026 19:19:41 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31636723/1797000866/Img_4_3/250/638774059.jpg" width="250" height="188" align="left" />Auch in Russland wird die Wahl von Siegmund als erstem AfD-Ministerpräsidenten wahrgenommen. Doch der Kreml reagiert auffällig nüchtern - obwohl es ein Grund zum Jubeln wäre. Was ist da los?]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31636723/1797000866/Img_4_3/250/638774059.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Schließungen wegen Gasknappheit: Ankündigung aus Teheran entzündet Studentenproteste im Iran</title>
+                <description>Im Iran formieren sich junge Menschen zum Protest: Wegen Energieknappheit will Teherans Regime Behörden und Schulen schließen. Dagegen wehren sich nun Studierende aus mehreren Städten. Potenzial für den jüngsten Frust gibt es in 25 von 31 iranischen Provinzen.</description>
+                <link>https://www.n-tv.de/politik/Ankuendigung-aus-Teheran-entzuendet-Studentenproteste-im-Iran-id31637815.html</link>
+                <guid>https://www.n-tv.de/politik/Ankuendigung-aus-Teheran-entzuendet-Studentenproteste-im-Iran-id31637815.html</guid>
+                <category>Politik</category>
+                <pubDate>Fri, 11 Dec 2026 20:36:51 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31637830/1797019045/Img_4_3/250/imago0860701247h.jpg" width="250" height="188" align="left" />Im Iran formieren sich junge Menschen zum Protest: Wegen Energieknappheit will Teherans Regime Behörden und Schulen schließen. Dagegen wehren sich nun Studierende aus mehreren Städten. Potenzial für den jüngsten Frust gibt es in 25 von 31 iranischen Provinzen.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31637830/1797019045/Img_4_3/250/imago0860701247h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Abwehr-Einheit eingerichtet: Geheimdienst: Russland späht Sabotage-Ziele in Norwegen aus</title>
+                <description>Die Angst vor aus Russland gesteuerten Sabotageakten wächst. In Norwegen plant Moskau nach Geheimdienstinformationen bereits mehrere &quot;Operationen&quot;. Darauf reagiert das Land nun mit einer spezialisierten Abwehr-Einheit.</description>
+                <link>https://www.n-tv.de/politik/Geheimdienst-Russland-spaeht-Sabotage-Ziele-in-Norwegen-aus-id31637902.html</link>
+                <guid>https://www.n-tv.de/politik/Geheimdienst-Russland-spaeht-Sabotage-Ziele-in-Norwegen-aus-id31637902.html</guid>
+                <category>Politik</category>
+                <pubDate>Fri, 11 Dec 2026 21:40:14 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31637903/1797023279/Img_4_3/250/388204046.jpg" width="250" height="188" align="left" />Die Angst vor aus Russland gesteuerten Sabotageakten wächst. In Norwegen plant Moskau nach Geheimdienstinformationen bereits mehrere "Operationen". Darauf reagiert das Land nun mit einer spezialisierten Abwehr-Einheit.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31637903/1797023279/Img_4_3/250/388204046.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Trotz Sanktionen: Bericht: Nvidia-Chips in China im großen Stil im Einsatz</title>
+                <description>Im Zuge des Skandals um Nvidia-Chef Huang wird bekannt, dass Hochleistungschips nach China exportiert wurden - obwohl Sanktionen bestehen. Einem Bericht zufolge könnte deren Zahl sogar größer sein als angenommen. Konzern und US-Regierung schweigen bisher.</description>
+                <link>https://www.n-tv.de/wirtschaft/Bericht-Nvidia-Chips-in-China-im-grossen-Stil-im-Einsatz-id31637185.html</link>
+                <guid>https://www.n-tv.de/wirtschaft/Bericht-Nvidia-Chips-in-China-im-grossen-Stil-im-Einsatz-id31637185.html</guid>
+                <category>Wirtschaft</category>
+                <pubDate>Fri, 11 Dec 2026 17:15:59 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31637264/1797006286/Img_4_3/250/637376992.jpg" width="250" height="188" align="left" />Im Zuge des Skandals um Nvidia-Chef Huang wird bekannt, dass Hochleistungschips nach China exportiert wurden - obwohl Sanktionen bestehen. Einem Bericht zufolge könnte deren Zahl sogar größer sein als angenommen. Konzern und US-Regierung schweigen bisher.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31637264/1797006286/Img_4_3/250/637376992.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Gemeinsam mit Ehemann: Hollywoodstar Cate Blanchett bei Kates Weihnachtskonzert </title>
+                <description>Hollywood trifft auf Hochadel: Bei Prinzessin Kates Weihnachtskonzert haben sich Cate Blanchett und ihr Ehemann Andrew Upton gemeinsam gezeigt. Auch zahlreiche Royals waren dabei. </description>
+                <link>https://www.n-tv.de/leute/Hollywoodstar-Cate-Blanchett-bei-Kates-Weihnachtskonzert-id31638083.html</link>
+                <guid>https://www.n-tv.de/leute/Hollywoodstar-Cate-Blanchett-bei-Kates-Weihnachtskonzert-id31638083.html</guid>
+                <category>Unterhaltung</category>
+                <pubDate>Sat, 12 Dec 2026 01:30:45 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31638084/1797038862/Img_4_3/250/imago0888947445h.jpg" width="250" height="188" align="left" />Hollywood trifft auf Hochadel: Bei Prinzessin Kates Weihnachtskonzert haben sich Cate Blanchett und ihr Ehemann Andrew Upton gemeinsam gezeigt. Auch zahlreiche Royals waren dabei. ]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31638084/1797038862/Img_4_3/250/imago0888947445h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Beiträge, Einstufungen, Hilfen: Erste Stufe der Pflegereform beschlossen - das ändert sich</title>
+                <description>Die Pflegeversicherung steckt tief in den roten Zahlen. Mit einer umstrittenen Reform will Schwarz-Rot die Finanzierung stabilisieren und zugleich Leistungen neu ordnen. Für mehrere Gruppen wird es künftig allerdings teurer.</description>
+                <link>https://www.n-tv.de/politik/Erste-Stufe-der-Pflegereform-beschlossen-das-aendert-sich-id31635624.html</link>
+                <guid>https://www.n-tv.de/politik/Erste-Stufe-der-Pflegereform-beschlossen-das-aendert-sich-id31635624.html</guid>
+                <category>Politik</category>
+                <pubDate>Fri, 11 Dec 2026 11:44:08 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31635685/1796990194/Img_4_3/250/410365414.jpg" width="250" height="188" align="left" />Die Pflegeversicherung steckt tief in den roten Zahlen. Mit einer umstrittenen Reform will Schwarz-Rot die Finanzierung stabilisieren und zugleich Leistungen neu ordnen. Für mehrere Gruppen wird es künftig allerdings teurer.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31635685/1796990194/Img_4_3/250/410365414.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Fußball-WM 2027 ausgelost: DFB-Frauen treffen auf Lieblingsgegner, Angstgegner und große Unbekannte</title>
+                <description>Im kommenden Sommer findet die Fußball-WM der Frauen erstmals in Südamerika statt. Nach der Auslosung der Gruppen muss die DFB-Elf jedoch noch abwarten, um alle Vorrundengegner kennenzulernen. Neben Norwegen und Südkorea könnte es zum Duell mit einem WM-Debütanten kommen.</description>
+                <link>https://www.n-tv.de/sport/fussball/Auslosung-der-Frauen-WM-2027-DFB-Frauen-treffen-auf-Norwegen-Suedkorea-und-Ghana-oder-Haiti-id31637715.html</link>
+                <guid>https://www.n-tv.de/sport/fussball/Auslosung-der-Frauen-WM-2027-DFB-Frauen-treffen-auf-Norwegen-Suedkorea-und-Ghana-oder-Haiti-id31637715.html</guid>
+                <category>Sport</category>
+                <pubDate>Fri, 11 Dec 2026 18:41:08 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31637723/1797015068/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Im kommenden Sommer findet die Fußball-WM der Frauen erstmals in Südamerika statt. Nach der Auslosung der Gruppen muss die DFB-Elf jedoch noch abwarten, um alle Vorrundengegner kennenzulernen. Neben Norwegen und Südkorea könnte es zum Duell mit einem WM-Debütanten kommen.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31637723/1797015068/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>&quot;Haben nicht den Gedanken ...&quot;: FC Bayern räumt wildes Lewandowski-Gerücht ab</title>
+                <description>Der lange Ausfall von Harry Kane und die seitdem schwachen Ergebnisse lassen rund um den FC Bayern die Fantasie sprießen. Es wird sogar darüber spekuliert, den 38 Jahre alten Robert Lewandowski aus den USA zurück nach München zu holen. Sportvorstand Max Eberl denkt aber gar nicht daran.</description>
+                <link>https://www.n-tv.de/sport/fussball/FC-Bayern-raeumt-wildes-Lewandowski-Geruecht-ab-id31637899.html</link>
+                <guid>https://www.n-tv.de/sport/fussball/FC-Bayern-raeumt-wildes-Lewandowski-Geruecht-ab-id31637899.html</guid>
+                <category>Sport</category>
+                <pubDate>Fri, 11 Dec 2026 21:49:27 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31637910/1797023589/Img_4_3/250/imago1086287961h.jpg" width="250" height="188" align="left" />Der lange Ausfall von Harry Kane und die seitdem schwachen Ergebnisse lassen rund um den FC Bayern die Fantasie sprießen. Es wird sogar darüber spekuliert, den 38 Jahre alten Robert Lewandowski aus den USA zurück nach München zu holen. Sportvorstand Max Eberl denkt aber gar nicht daran.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31637910/1797023589/Img_4_3/250/imago1086287961h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Lokale und Flughäfen ausgenommen: Polen beschließt nächtliches Alkoholverkaufsverbot</title>
+                <description>Ab 22 Uhr bis 6 Uhr darf ab dem kommenden Sommer in Polen kein Alkohol mehr verkauft werden. Ein entsprechendes Gesetz hat das Parlament nun beschlossen. Es gibt allerdings einige Ausnahmen vom Verbot.</description>
+                <link>https://www.n-tv.de/panorama/Polen-beschliesst-naechtliches-Alkoholverkaufsverbot-id31637724.html</link>
+                <guid>https://www.n-tv.de/panorama/Polen-beschliesst-naechtliches-Alkoholverkaufsverbot-id31637724.html</guid>
+                <category>Panorama</category>
+                <pubDate>Fri, 11 Dec 2026 20:04:10 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31637698/1797013887/Img_4_3/250/536861492.jpg" width="250" height="188" align="left" />Ab 22 Uhr bis 6 Uhr darf ab dem kommenden Sommer in Polen kein Alkohol mehr verkauft werden. Ein entsprechendes Gesetz hat das Parlament nun beschlossen. Es gibt allerdings einige Ausnahmen vom Verbot.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31637698/1797013887/Img_4_3/250/536861492.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Militärdrohungen gegen Havanna: US-Regierung bietet Kubas Führung wohl Exil in der Türkei an</title>
+                <description>Mit Sanktionen, einer Ölblockade und Drohungen versucht Washington, den Machtanspruch der kubanischen Führung zu brechen. Laut einem US-Medienbericht wird ihr die Türkei als Zufluchtsland angeboten. Doch Havanna spielt offenbar auf Zeit.</description>
+                <link>https://www.n-tv.de/politik/US-Regierung-bietet-Kubas-Fuehrung-wohl-Exil-in-der-Tuerkei-an-id31637386.html</link>
+                <guid>https://www.n-tv.de/politik/US-Regierung-bietet-Kubas-Fuehrung-wohl-Exil-in-der-Tuerkei-an-id31637386.html</guid>
+                <category>Politik</category>
+                <pubDate>Fri, 11 Dec 2026 17:34:13 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/30842713/1797008457/Img_4_3/250/AFP__20250501__447A8DU__v1__HighRes__CubaPoliticsSocialLabourMayDayDemo.jpg" width="250" height="188" align="left" />Mit Sanktionen, einer Ölblockade und Drohungen versucht Washington, den Machtanspruch der kubanischen Führung zu brechen. Laut einem US-Medienbericht wird ihr die Türkei als Zufluchtsland angeboten. Doch Havanna spielt offenbar auf Zeit.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/30842713/1797008457/Img_4_3/250/AFP__20250501__447A8DU__v1__HighRes__CubaPoliticsSocialLabourMayDayDemo.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>&quot;Games of Thrones&quot;-Autor Witwer: George R.R. Martin trauert um seine Ehefrau </title>
+                <description>Parris McBride, die Ehefrau von &quot;Game of Thrones&quot;-Autor George R.R. Martin, ist tot. Sie starb im Alter von 75 Jahren an den Folgen einer Krebserkrankung. Für Martin endet damit ein insgesamt schlimmes Jahr.</description>
+                <link>https://www.n-tv.de/leute/George-R-R-Martin-trauert-um-seine-Ehefrau-id31638035.html</link>
+                <guid>https://www.n-tv.de/leute/George-R-R-Martin-trauert-um-seine-Ehefrau-id31638035.html</guid>
+                <category>Unterhaltung</category>
+                <pubDate>Fri, 11 Dec 2026 23:56:26 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31638056/1797032796/Img_4_3/250/imago0867338506h.jpg" width="250" height="188" align="left" />Parris McBride, die Ehefrau von "Game of Thrones"-Autor George R.R. Martin, ist tot. Sie starb im Alter von 75 Jahren an den Folgen einer Krebserkrankung. Für Martin endet damit ein insgesamt schlimmes Jahr.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31638056/1797032796/Img_4_3/250/imago0867338506h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Super Klang statt Lärm: Das sind die fünf besten Over-Ear-Kopfhörer mit ANC</title>
+                <description>Das Fachmagazin &quot;Connect&quot; und ntv.de stellen die fünf besten Over-Ear-Kopfhörer mit ANC vor. Vier davon stammen von altbekannten, erfahrenen Herstellern. Ein Newcomer bringt nicht nur mit einem eigenwilligen Design frischen Wind in die Top 5.</description>
+                <link>https://www.n-tv.de/technik/Das-sind-die-fuenf-besten-Over-Ear-Kopfhoerer-mit-ANC-id31635198.html</link>
+                <guid>https://www.n-tv.de/technik/Das-sind-die-fuenf-besten-Over-Ear-Kopfhoerer-mit-ANC-id31635198.html</guid>
+                <category>Technik</category>
+                <pubDate>Fri, 11 Dec 2026 18:18:40 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31637419/1797008640/Img_4_3/250/Die besten Over-Ear-Kopfhörer (1 von 1).jpg" width="250" height="188" align="left" />Das Fachmagazin "Connect" und ntv.de stellen die fünf besten Over-Ear-Kopfhörer mit ANC vor. Vier davon stammen von altbekannten, erfahrenen Herstellern. Ein Newcomer bringt nicht nur mit einem eigenwilligen Design frischen Wind in die Top 5.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31637419/1797008640/Img_4_3/250/Die besten Over-Ear-Kopfhörer (1 von 1).jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Übergriffe lange geleugnet: Studie deckt Missbrauch durch Ordensschwestern in Kinderheim auf</title>
+                <description>Gegen das schon lange geschlossene Kinderheim des Franziskanerordens im Bayerischen Ramsau werden 2011 schwere Vorwürfe bekannt. In den 60er und 70er Jahren sollen Kinder sexuell missbraucht worden sein. Zunächst mauert der Orden, gibt dann aber eine Studie in Auftrag. Deren Ergebnis ist deutlich.</description>
+                <link>https://www.n-tv.de/panorama/Studie-deckt-Missbrauch-durch-Ordensschwestern-in-Kinderheim-auf-id31637521.html</link>
+                <guid>https://www.n-tv.de/panorama/Studie-deckt-Missbrauch-durch-Ordensschwestern-in-Kinderheim-auf-id31637521.html</guid>
+                <category>Panorama</category>
+                <pubDate>Fri, 11 Dec 2026 19:20:27 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31637581/1797011151/Img_4_3/250/638807248.jpg" width="250" height="188" align="left" />Gegen das schon lange geschlossene Kinderheim des Franziskanerordens im Bayerischen Ramsau werden 2011 schwere Vorwürfe bekannt. In den 60er und 70er Jahren sollen Kinder sexuell missbraucht worden sein. Zunächst mauert der Orden, gibt dann aber eine Studie in Auftrag. Deren Ergebnis ist deutlich.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31637581/1797011151/Img_4_3/250/638807248.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Auktionsrekord geknackt: Geheimnis um Käufer von Dianas &quot;Rachekleid&quot; gelüftet</title>
+                <description>Mit einem schwarzen Kleid schreibt Prinzessin Diana 1994 Modegeschichte. Jahrzehnte später sorgt das legendäre &quot;Rachekleid&quot; erneut für Aufsehen: Bei einer Auktion erzielt es die Rekordsumme von 7,2 Millionen Dollar. Nun steht auch der Käufer fest.</description>
+                <link>https://www.n-tv.de/leute/Geheimnis-um-Kaeufer-von-Dianas-Rachekleid-gelueftet-id31634547.html</link>
+                <guid>https://www.n-tv.de/leute/Geheimnis-um-Kaeufer-von-Dianas-Rachekleid-gelueftet-id31634547.html</guid>
+                <category>Unterhaltung</category>
+                <pubDate>Fri, 11 Dec 2026 10:06:02 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31634606/1796975874/Img_4_3/250/637083079.jpg" width="250" height="188" align="left" />Mit einem schwarzen Kleid schreibt Prinzessin Diana 1994 Modegeschichte. Jahrzehnte später sorgt das legendäre "Rachekleid" erneut für Aufsehen: Bei einer Auktion erzielt es die Rekordsumme von 7,2 Millionen Dollar. Nun steht auch der Käufer fest.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31634606/1796975874/Img_4_3/250/637083079.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>&quot;Noch niemandem erzählt&quot;: Luke Mockridges Sohn entstand durch künstliche Befruchtung</title>
+                <description>Im Juli macht Luke Mockridge öffentlich, Vater geworden zu sein. Erst jetzt offenbart der Comedian im Gespräch mit seinem Freund Oliver Pocher, wie schwer der Weg zum Familienglück war.</description>
+                <link>https://www.n-tv.de/leute/Luke-Mockridges-Sohn-entstand-durch-kuenstliche-Befruchtung-id31636409.html</link>
+                <guid>https://www.n-tv.de/leute/Luke-Mockridges-Sohn-entstand-durch-kuenstliche-Befruchtung-id31636409.html</guid>
+                <category>Unterhaltung</category>
+                <pubDate>Fri, 11 Dec 2026 15:40:48 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31636413/1796997812/Img_4_3/250/571236788.jpg" width="250" height="188" align="left" />Im Juli macht Luke Mockridge öffentlich, Vater geworden zu sein. Erst jetzt offenbart der Comedian im Gespräch mit seinem Freund Oliver Pocher, wie schwer der Weg zum Familienglück war.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31636413/1796997812/Img_4_3/250/571236788.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Bier und Bettgefährten: Dieses Verhalten macht Menschen zu Mücken-Magneten</title>
+                <description>Wissenschaftler ziehen mit 1700 Mücken auf ein Festival und beobachten Hunderte Besucher: Wer zieht die Insekten am meisten an? Dabei entdecken sie verblüffende Muster bei Hygiene und Konsumverhalten. Ein Alltagsprodukt erweist sich als überraschend wirksamer Schutz.</description>
+                <link>https://www.n-tv.de/wissen/Dieses-Verhalten-macht-Menschen-zu-Muecken-Magneten-id31634588.html</link>
+                <guid>https://www.n-tv.de/wissen/Dieses-Verhalten-macht-Menschen-zu-Muecken-Magneten-id31634588.html</guid>
+                <category>Wissen</category>
+                <pubDate>Fri, 11 Dec 2026 18:44:48 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31634741/1796977901/Img_4_3/250/638737828.jpg" width="250" height="188" align="left" />Wissenschaftler ziehen mit 1700 Mücken auf ein Festival und beobachten Hunderte Besucher: Wer zieht die Insekten am meisten an? Dabei entdecken sie verblüffende Muster bei Hygiene und Konsumverhalten. Ein Alltagsprodukt erweist sich als überraschend wirksamer Schutz.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31634741/1796977901/Img_4_3/250/638737828.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Schärfere Kontrollen als Ursache: Frontex-Bericht sieht Kanareninsel als Hauptziel von Migration</title>
+                <description>Die EU-Grenzschutzagentur Frontex soll die Migration nach Europa begrenzen. Das funktioniert - auch weil Staaten in Westafrika ihre Kontrollen verschärft haben. Die Migration geht generell zurück. Aber, Menschen, die kommen, nehmen nunmehr einen anderen Kurs - in Richtung der Kanaren.</description>
+                <link>https://www.n-tv.de/politik/Frontex-Bericht-sieht-Kanareninsel-als-Hauptziel-von-Migration-id31637797.html</link>
+                <guid>https://www.n-tv.de/politik/Frontex-Bericht-sieht-Kanareninsel-als-Hauptziel-von-Migration-id31637797.html</guid>
+                <category>Politik</category>
+                <pubDate>Fri, 11 Dec 2026 20:46:02 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31637809/1797017985/Img_4_3/250/638169832.jpg" width="250" height="188" align="left" />Die EU-Grenzschutzagentur Frontex soll die Migration nach Europa begrenzen. Das funktioniert - auch weil Staaten in Westafrika ihre Kontrollen verschärft haben. Die Migration geht generell zurück. Aber, Menschen, die kommen, nehmen nunmehr einen anderen Kurs - in Richtung der Kanaren.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31637809/1797017985/Img_4_3/250/638169832.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Gefangenenaustausch präzisiert: Putin schlägt Trump zwei Waffenruhen zum Jahreswechsel vor</title>
+                <description>Die Verhandlungen zwischen Russland und der Ukraine in Abu Dhabi verlaufen enttäuschend. Am Ende steht nur ein lose vereinbarter Gefangenenaustausch. Der wird nun aber konkret, teilt US-Präsident Trump mit. Zudem schlägt Russland zwei Waffenruhen um den Jahreswechsel vor.</description>
+                <link>https://www.n-tv.de/politik/Putin-schlaegt-Trump-zwei-Waffenruhen-zum-Jahreswechsel-vor-id31637722.html</link>
+                <guid>https://www.n-tv.de/politik/Putin-schlaegt-Trump-zwei-Waffenruhen-zum-Jahreswechsel-vor-id31637722.html</guid>
+                <category>Politik</category>
+                <pubDate>Fri, 11 Dec 2026 19:31:53 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31637720/1797014562/Img_4_3/250/633872059.jpg" width="250" height="188" align="left" />Die Verhandlungen zwischen Russland und der Ukraine in Abu Dhabi verlaufen enttäuschend. Am Ende steht nur ein lose vereinbarter Gefangenenaustausch. Der wird nun aber konkret, teilt US-Präsident Trump mit. Zudem schlägt Russland zwei Waffenruhen um den Jahreswechsel vor.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31637720/1797014562/Img_4_3/250/633872059.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Neue Doppelspitze kommt: Klingbeil kandidiert nicht wieder als SPD-Chef</title>
+                <description>Die SPD wählt im Januar eine neue Spitze. Jetzt macht Parteichef Klingbeil deutlich: Eine erneute Kandidatur als Vorsitzender wird es von ihm nicht geben. Die Kandidatur von Mecklenburg-Vorpommerns Ministerpräsidentin Schwesig unterstützt er dabei ausdrücklich.</description>
+                <link>https://www.n-tv.de/politik/Klingbeil-kandidiert-nicht-wieder-als-SPD-Chef-id31637442.html</link>
+                <guid>https://www.n-tv.de/politik/Klingbeil-kandidiert-nicht-wieder-als-SPD-Chef-id31637442.html</guid>
+                <category>Politik</category>
+                <pubDate>Fri, 11 Dec 2026 17:07:28 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31637459/1797009054/Img_4_3/250/638544568.jpg" width="250" height="188" align="left" />Die SPD wählt im Januar eine neue Spitze. Jetzt macht Parteichef Klingbeil deutlich: Eine erneute Kandidatur als Vorsitzender wird es von ihm nicht geben. Die Kandidatur von Mecklenburg-Vorpommerns Ministerpräsidentin Schwesig unterstützt er dabei ausdrücklich.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31637459/1797009054/Img_4_3/250/638544568.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>&quot;Beschleunigter Strukturwandel&quot;: Ifo: In jeder vierten Region schrumpfte die Industrie seit Jahren</title>
+                <description>Deutschlands Fertiger steht unter Druck - doch von einer flächendeckenden Deindustrialisierung könne noch keine Rede sein. Zu diesem Befund kommt das Ifo-Institut. In jeder sechsten Region gewinnt das Verarbeitende Gewerbe sogar an Bedeutung.</description>
+                <link>https://www.n-tv.de/wirtschaft/Ifo-In-jeder-vierten-Region-schrumpfte-die-Industrie-seit-Jahren-id31637360.html</link>
+                <guid>https://www.n-tv.de/wirtschaft/Ifo-In-jeder-vierten-Region-schrumpfte-die-Industrie-seit-Jahren-id31637360.html</guid>
+                <category>Wirtschaft</category>
+                <pubDate>Fri, 11 Dec 2026 16:48:31 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31637347/1797007422/Img_4_3/250/607040954.jpg" width="250" height="188" align="left" />Deutschlands Fertiger steht unter Druck - doch von einer flächendeckenden Deindustrialisierung könne noch keine Rede sein. Zu diesem Befund kommt das Ifo-Institut. In jeder sechsten Region gewinnt das Verarbeitende Gewerbe sogar an Bedeutung.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31637347/1797007422/Img_4_3/250/607040954.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Hohe Summen blieben unversteuert: Italienische Onlyfans-Creator im Visier der Finanzpolizei</title>
+                <description>Die Plattform Onlyfans boomt seit Corona-Zeiten - auch in Italien. Vor allen Dingen mit Erotikcontent verdienen die Creator teilweise hunderttausende Euro. Wobei sie es laut Finanzpolizei nicht so genau mit dem Versteuern ihrer Einnahmen nehmen.</description>
+                <link>https://www.n-tv.de/wirtschaft/Italienische-Onlyfans-Creator-im-Visier-der-Finanzpolizei-id31636873.html</link>
+                <guid>https://www.n-tv.de/wirtschaft/Italienische-Onlyfans-Creator-im-Visier-der-Finanzpolizei-id31636873.html</guid>
+                <category>Wirtschaft</category>
+                <pubDate>Fri, 11 Dec 2026 16:53:53 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31636867/1797002278/Img_4_3/250/557182013.jpg" width="250" height="188" align="left" />Die Plattform Onlyfans boomt seit Corona-Zeiten - auch in Italien. Vor allen Dingen mit Erotikcontent verdienen die Creator teilweise hunderttausende Euro. Wobei sie es laut Finanzpolizei nicht so genau mit dem Versteuern ihrer Einnahmen nehmen.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31636867/1797002278/Img_4_3/250/557182013.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Halbleiter für eigene Autos: Volkswagen will in Gläserner Manufaktur künftig Chips entwickeln</title>
+                <description>VW will in Dresden in die Entwicklung von Halbleitern einsteigen. So soll die Zukunft des Standorts gesichert werden, nachdem dort Ende 2025 die Autoproduktion eingestellt wurde. Im Mittelpunkt stehen Chipbausteine für Fahrassistenzsysteme, Infotainment und KI-Anwendungen.</description>
+                <link>https://www.n-tv.de/wirtschaft/Volkswagen-will-in-Glaeserner-Manufaktur-kuenftig-Chips-entwickeln-id31635938.html</link>
+                <guid>https://www.n-tv.de/wirtschaft/Volkswagen-will-in-Glaeserner-Manufaktur-kuenftig-Chips-entwickeln-id31635938.html</guid>
+                <category>Wirtschaft</category>
+                <pubDate>Fri, 11 Dec 2026 14:10:47 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31636098/1796994606/Img_4_3/250/638779081.jpg" width="250" height="188" align="left" />VW will in Dresden in die Entwicklung von Halbleitern einsteigen. So soll die Zukunft des Standorts gesichert werden, nachdem dort Ende 2025 die Autoproduktion eingestellt wurde. Im Mittelpunkt stehen Chipbausteine für Fahrassistenzsysteme, Infotainment und KI-Anwendungen.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31636098/1796994606/Img_4_3/250/638779081.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>&quot;Momentan einfach schwierig&quot;: DSV-Adler stecken auch beim Heimspiel in der Krise fest</title>
+                <description>Kein Durchbruch beim Heimspiel in Titisee-Neustadt: Die deutschen Skispringer haben großen Rückstand auf die Weltspitze. Dass das am Material liegt, glaubt der Sportdirektor nicht.</description>
+                <link>https://www.n-tv.de/sport/Wintersport/DSV-Adler-stecken-auch-beim-Heimspiel-in-der-Krise-fest-id31637652.html</link>
+                <guid>https://www.n-tv.de/sport/Wintersport/DSV-Adler-stecken-auch-beim-Heimspiel-in-der-Krise-fest-id31637652.html</guid>
+                <category>Sport</category>
+                <pubDate>Fri, 11 Dec 2026 18:41:40 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31637638/1797015089/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Kein Durchbruch beim Heimspiel in Titisee-Neustadt: Die deutschen Skispringer haben großen Rückstand auf die Weltspitze. Dass das am Material liegt, glaubt der Sportdirektor nicht.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31637638/1797015089/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Finanzloch beim Tabellenletzten: Drittligist fehlt sechsstelliger Betrag für den Rest der Saison</title>
+                <description>Fußball-Drittligist TSV Havelse hat große wirtschaftliche Probleme. Der Vereinsvorsitzende Daniel Wolter schlägt nun Alarm. Um den Spielbetrieb bis zum Saisonende finanziell abzusichern, braucht der Verein dringend Geld.</description>
+                <link>https://www.n-tv.de/sport/fussball/TSV-Havelse-in-Not-Drittligist-fehlt-sechsstelliger-Betrag-fuer-den-Rest-der-Saison-id31637393.html</link>
+                <guid>https://www.n-tv.de/sport/fussball/TSV-Havelse-in-Not-Drittligist-fehlt-sechsstelliger-Betrag-fuer-den-Rest-der-Saison-id31637393.html</guid>
+                <category>Sport</category>
+                <pubDate>Fri, 11 Dec 2026 18:08:01 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31637328/1797007195/Img_4_3/250/imago1086880625h.jpg" width="250" height="188" align="left" />Fußball-Drittligist TSV Havelse hat große wirtschaftliche Probleme. Der Vereinsvorsitzende Daniel Wolter schlägt nun Alarm. Um den Spielbetrieb bis zum Saisonende finanziell abzusichern, braucht der Verein dringend Geld.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31637328/1797007195/Img_4_3/250/imago1086880625h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>WM in Deutschland auch betroffen: EU will russische Mannschaften von allen Wettbewerben in EU-Staaten ausschließen</title>
+                <description>Russische Mannschaften sollen künftig nicht mehr bei Sportwettbewerben in der EU antreten dürfen. Das sieht nach dpa-Informationen ein neues Paket mit Russland-Sanktionen vor, auf das sich Vertreter der EU-Staaten in Brüssel verständigen. Einzelsportler sollen weiter antreten dürfen - allerdings nur als neutrale Athleten und nicht unter russischer Flagge.</description>
+                <link>https://www.n-tv.de/sport/eishockey/EU-will-russische-Mannschaften-von-allen-Wettbewerben-in-EU-Staaten-ausschliessen-id31637431.html</link>
+                <guid>https://www.n-tv.de/sport/eishockey/EU-will-russische-Mannschaften-von-allen-Wettbewerben-in-EU-Staaten-ausschliessen-id31637431.html</guid>
+                <category>Sport</category>
+                <pubDate>Fri, 11 Dec 2026 17:04:45 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31637457/1797009050/Img_4_3/250/imago0869088141h.jpg" width="250" height="188" align="left" />Russische Mannschaften sollen künftig nicht mehr bei Sportwettbewerben in der EU antreten dürfen. Das sieht nach dpa-Informationen ein neues Paket mit Russland-Sanktionen vor, auf das sich Vertreter der EU-Staaten in Brüssel verständigen. Einzelsportler sollen weiter antreten dürfen - allerdings nur als neutrale Athleten und nicht unter russischer Flagge.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31637457/1797009050/Img_4_3/250/imago0869088141h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Ausflug in andere Disziplin: Mihambo verzichtet beim Comeback erstmal auf den Weitsprung</title>
+                <description>Nach einem ungewohnt medaillenlosen Jahr blickt Malaika Mihambo hoffnungsvoll in die Zukunft. Die Verletzung aus dem Sommer ist überwunden und auf dem Weg zur Topform stellt sich die Weitspringerin neuer Konkurrenz. Denn für die ersten Wettkämpfe im neuen Jahr wechselt sie die Disziplin.</description>
+                <link>https://www.n-tv.de/sport/leichtathletik/Mihambo-verzichtet-beim-Comeback-erstmal-auf-den-Weitsprung-id31636818.html</link>
+                <guid>https://www.n-tv.de/sport/leichtathletik/Mihambo-verzichtet-beim-Comeback-erstmal-auf-den-Weitsprung-id31636818.html</guid>
+                <category>Sport</category>
+                <pubDate>Fri, 11 Dec 2026 15:37:55 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31636879/1797002389/Img_4_3/250/imago1081174148h.jpg" width="250" height="188" align="left" />Nach einem ungewohnt medaillenlosen Jahr blickt Malaika Mihambo hoffnungsvoll in die Zukunft. Die Verletzung aus dem Sommer ist überwunden und auf dem Weg zur Topform stellt sich die Weitspringerin neuer Konkurrenz. Denn für die ersten Wettkämpfe im neuen Jahr wechselt sie die Disziplin.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31636879/1797002389/Img_4_3/250/imago1081174148h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>&quot;Es wird schwieriger&quot;: Silberpfeil-Boss Wolff malt trotz souveräner Doppel-WM für 2027 schwarz</title>
+                <description>Mercedes dominiert die Formel-1-Saison 2026, Fahrer- und Konstrukteurs-WM sind früh im Besitz der Silberpfeile. Wenn man Teamchef Toto Wolff so hört, bahnt sich 2027 aber ein mittleres Katastrophenjahr an.</description>
+                <link>https://www.n-tv.de/sport/formel1/Silberpfeil-Boss-Wolff-malt-trotz-souveraener-Doppel-WM-fuer-2027-schwarz-id31636373.html</link>
+                <guid>https://www.n-tv.de/sport/formel1/Silberpfeil-Boss-Wolff-malt-trotz-souveraener-Doppel-WM-fuer-2027-schwarz-id31636373.html</guid>
+                <category>Sport</category>
+                <pubDate>Fri, 11 Dec 2026 15:36:09 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31636365/1796997215/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Mercedes dominiert die Formel-1-Saison 2026, Fahrer- und Konstrukteurs-WM sind früh im Besitz der Silberpfeile. Wenn man Teamchef Toto Wolff so hört, bahnt sich 2027 aber ein mittleres Katastrophenjahr an.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31636365/1796997215/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Fokus auf Giro: Deutscher Rad-Star Lipowitz fehlt wohl bei der Tour de France</title>
+                <description>2025 wurde Deutschlands Radstar Florian Lipowitz sensationell Dritter bei der Tour de France, im Sommer kam das schmerzhafte Sturz-Aus. Nächstes Jahr soll sich der 26-Jährige erst einmal beim Giro d&apos;Italia beweisen.</description>
+                <link>https://www.n-tv.de/sport/Radsport/Deutscher-Rad-Star-Lipowitz-fehlt-wohl-bei-der-Tour-de-France-id31636524.html</link>
+                <guid>https://www.n-tv.de/sport/Radsport/Deutscher-Rad-Star-Lipowitz-fehlt-wohl-bei-der-Tour-de-France-id31636524.html</guid>
+                <category>Sport</category>
+                <pubDate>Fri, 11 Dec 2026 14:47:51 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31636424/1796999053/Img_4_3/250/image.jpg" width="250" height="188" align="left" />2025 wurde Deutschlands Radstar Florian Lipowitz sensationell Dritter bei der Tour de France, im Sommer kam das schmerzhafte Sturz-Aus. Nächstes Jahr soll sich der 26-Jährige erst einmal beim Giro d'Italia beweisen.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31636424/1796999053/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Deutsches Duo auf Siegkurs: &quot;Vierfach-Gott&quot; Malinin triumphiert trotz Sturz beim Eiskunstlauf-Finale</title>
+                <description>Beim Saisonabschluss der Eiskunstläufer untermauert Superstar Ilia Malinin seine Ausnahmestellung. Trotz eines Sturzes triumphiert der US-Amerikaner beim Grand-Prix-Finale in China.</description>
+                <link>https://www.n-tv.de/sport/Wintersport/Vierfach-Gott-Malinin-triumphiert-trotz-Sturz-beim-Eiskunstlauf-Finale-id31636567.html</link>
+                <guid>https://www.n-tv.de/sport/Wintersport/Vierfach-Gott-Malinin-triumphiert-trotz-Sturz-beim-Eiskunstlauf-Finale-id31636567.html</guid>
+                <category>Sport</category>
+                <pubDate>Fri, 11 Dec 2026 15:16:13 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31636551/1796999173/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Beim Saisonabschluss der Eiskunstläufer untermauert Superstar Ilia Malinin seine Ausnahmestellung. Trotz eines Sturzes triumphiert der US-Amerikaner beim Grand-Prix-Finale in China.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31636551/1796999173/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+    </channel>
+    </rss>
