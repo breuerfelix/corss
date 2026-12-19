@@ -1,0 +1,519 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+    <rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:spotify="http://www.spotify.com/ns/rss" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+        <channel>
+        	<atom:link href="" rel="self" type="application/rss+xml" />
+        	<title>n-tv.de - Startseite</title>
+        	<link>https://www.n-tv.de/</link>
+            <language>de-de</language>
+            <copyright>n-tv Nachrichtenfernsehen GmbH. RSS Meldungen dürfen nur unverändert wiedergegeben und ausschließlich online verwendet werden. Die eingeräumten Nutzungsrechte beinhalten ausdrücklich nicht das Recht zur Weitergabe an Dritte. Insbesondere ist es nicht gestattet, die Daten auf öffentlichen Screens oder zum Download anzubieten - weder kostenlos noch kostenpflichtig.</copyright>
+            <description>n-tv.de, Nachrichten seriös, schnell und kompetent. Artikel und Videos aus Politik, Wirtschaft, Börse, Sport und aller Welt.</description>
+            <lastBuildDate>Sat, 19 Dec 2026 22:44:28 +0100</lastBuildDate>
+            <ttl>5</ttl>
+            <image>
+                <url>https://www.n-tv.de/stat/rss/head_logo.png</url>
+                <title>n-tv.de - Startseite</title>
+                <link>https://www.n-tv.de/</link>
+            </image>
+           
+            <item>
+                <title>Große Opfer, wenig Ertrag: Warum die Macht der IG Metall dahinschmilzt</title>
+                <description>Die Erfolgsgeschichte der IG Metall ist beeindruckend: üppige Zuschläge, stabile Löhne, die 35-Stunden-Woche. Aber in letzter Zeit sieht sie sich gezwungen, diese Errungenschaften stückweise zu opfern. Wickelt sich da gerade die mächtigste Gewerkschaft des Landes selbst ab?</description>
+                <link>https://www.n-tv.de/wirtschaft/Warum-die-Macht-der-IG-Metall-dahinschmilzt-id31626612.html</link>
+                <guid>https://www.n-tv.de/wirtschaft/Warum-die-Macht-der-IG-Metall-dahinschmilzt-id31626612.html</guid>
+                <category>Wirtschaft</category>
+                <pubDate>Sat, 19 Dec 2026 17:25:21 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31626646/1796814556/Img_4_3/250/620537791.jpg" width="250" height="188" align="left" />Die Erfolgsgeschichte der IG Metall ist beeindruckend: üppige Zuschläge, stabile Löhne, die 35-Stunden-Woche. Aber in letzter Zeit sieht sie sich gezwungen, diese Errungenschaften stückweise zu opfern. Wickelt sich da gerade die mächtigste Gewerkschaft des Landes selbst ab?]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31626646/1796814556/Img_4_3/250/620537791.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Rasante Aufholjagd in Umfragen: Dieser Bürgermeister attackiert Le Pen überraschend von rechts</title>
+                <description>Wie Präsident Milei in Argentinien zielt David Lisnard in Frankreich darauf, den Staat zu schreddern. Der Bürgermeister von Cannes will in den Élysée einziehen. Er macht der Favoritin Le Pen ernsthafte Konkurrenz im rechten Lager - mit Positionen, die teils noch extremer sind.</description>
+                <link>https://www.n-tv.de/politik/Dieser-Buergermeister-attackiert-Le-Pen-ueberraschend-von-rechts-id31655274.html</link>
+                <guid>https://www.n-tv.de/politik/Dieser-Buergermeister-attackiert-Le-Pen-ueberraschend-von-rechts-id31655274.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 19 Dec 2026 16:06:15 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31655298/1797503460/Img_4_3/250/639381586.jpg" width="250" height="188" align="left" />Wie Präsident Milei in Argentinien zielt David Lisnard in Frankreich darauf, den Staat zu schreddern. Der Bürgermeister von Cannes will in den Élysée einziehen. Er macht der Favoritin Le Pen ernsthafte Konkurrenz im rechten Lager - mit Positionen, die teils noch extremer sind.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31655298/1797503460/Img_4_3/250/639381586.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Ursache bislang ungeklärt: US-Geheimdienste verdächtigen Moskau nach Explosion in Serbien</title>
+                <description>Vor einer Woche zerstört eine verheerende Explosionsserie eine Sprengstofffabrik nahe Belgrad und kostet 16 Menschen das Leben. Nun lenkt ein Bericht der &quot;New York Times&quot; den Verdacht auf den russischen Militärgeheimdienst GRU.</description>
+                <link>https://www.n-tv.de/politik/US-Geheimdienste-verdaechtigen-Moskau-nach-Explosion-in-Serbien-id31664313.html</link>
+                <guid>https://www.n-tv.de/politik/US-Geheimdienste-verdaechtigen-Moskau-nach-Explosion-in-Serbien-id31664313.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 19 Dec 2026 20:52:15 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31664325/1797712469/Img_4_3/250/640194604.jpg" width="250" height="188" align="left" />Vor einer Woche zerstört eine verheerende Explosionsserie eine Sprengstofffabrik nahe Belgrad und kostet 16 Menschen das Leben. Nun lenkt ein Bericht der "New York Times" den Verdacht auf den russischen Militärgeheimdienst GRU.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31664325/1797712469/Img_4_3/250/640194604.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Verschwörungsglaube ungebrochen: Schwurbler unterm Weihnachtsbaum - und nun?</title>
+                <description>Nicht allen Menschen bescheren die anstehenden Feiertage ein entspanntes Familienfest. Neben banalen Konflikten sind manche mit seltsamen Ideologien konfrontiert: Wie reagiert man, wenn die eigenen Eltern an die Herrschaft von Echsenmenschen glauben?</description>
+                <link>https://www.n-tv.de/panorama/Schwurbler-unterm-Weihnachtsbaum-und-nun-id31660333.html</link>
+                <guid>https://www.n-tv.de/panorama/Schwurbler-unterm-Weihnachtsbaum-und-nun-id31660333.html</guid>
+                <category>Panorama</category>
+                <pubDate>Sat, 19 Dec 2026 15:16:10 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31660414/1797693365/Img_4_3/250/491988815.jpg" width="250" height="188" align="left" />Nicht allen Menschen bescheren die anstehenden Feiertage ein entspanntes Familienfest. Neben banalen Konflikten sind manche mit seltsamen Ideologien konfrontiert: Wie reagiert man, wenn die eigenen Eltern an die Herrschaft von Echsenmenschen glauben?]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31660414/1797693365/Img_4_3/250/491988815.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Millionen Versicherte entlastet: 21 Krankenkassen senken 2027 ihre Beiträge</title>
+                <description>Immer weiter steigende Krankenkassenbeiträge belasten den Geldbeutel vieler Versicherter. Während die Politik nach Wegen aus der Finanzmisere der Kassen sucht, zeichnet sich für Millionen Menschen im neuen Jahr eine Entlastung ab.</description>
+                <link>https://www.n-tv.de/politik/21-Krankenkassen-senken-2027-ihre-Beitraege-id31663230.html</link>
+                <guid>https://www.n-tv.de/politik/21-Krankenkassen-senken-2027-ihre-Beitraege-id31663230.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 19 Dec 2026 11:23:38 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31664450/1797718970/Img_4_3/250/630540931.jpg" width="250" height="188" align="left" />Immer weiter steigende Krankenkassenbeiträge belasten den Geldbeutel vieler Versicherter. Während die Politik nach Wegen aus der Finanzmisere der Kassen sucht, zeichnet sich für Millionen Menschen im neuen Jahr eine Entlastung ab.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31664450/1797718970/Img_4_3/250/630540931.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Massives Polizeiaufgebot: Hunderte Festnahmen bei neuen Protesten in Frankreich</title>
+                <description>Mitte September beginnen Frankreichs Schüler mit Kundgebungen. Mittlerweile dominiert der Zorn über hohe Lebenshaltungskosten - und das nicht immer friedlich. Auf den Straßen kommt es teils zu neuen Gewaltausbrüchen.</description>
+                <link>https://www.n-tv.de/panorama/Hunderte-Festnahmen-bei-neuen-Protesten-in-Frankreich-id31664378.html</link>
+                <guid>https://www.n-tv.de/panorama/Hunderte-Festnahmen-bei-neuen-Protesten-in-Frankreich-id31664378.html</guid>
+                <category>Panorama</category>
+                <pubDate>Sat, 19 Dec 2026 21:52:52 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31664381/1797715488/Img_4_3/250/640291465 (1).jpg" width="250" height="188" align="left" />Mitte September beginnen Frankreichs Schüler mit Kundgebungen. Mittlerweile dominiert der Zorn über hohe Lebenshaltungskosten - und das nicht immer friedlich. Auf den Straßen kommt es teils zu neuen Gewaltausbrüchen.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31664381/1797715488/Img_4_3/250/640291465 (1).jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Verbündete nicht konsultiert: US-Demokraten wollen Iran-Krieg untersuchen</title>
+                <description>Im neuen Jahr übernehmen die Demokraten die Mehrheit im Kongress. Senator Chris Coons will dann auch den Iran-Krieg untersuchen lassen. Er macht US-Präsident Donald Trump schwere Vorwürfe. Auch nach einer Lösung des Konflikts soll gesucht werden.</description>
+                <link>https://www.n-tv.de/politik/US-Demokraten-wollen-Iran-Krieg-untersuchen-id31663731.html</link>
+                <guid>https://www.n-tv.de/politik/US-Demokraten-wollen-Iran-Krieg-untersuchen-id31663731.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 19 Dec 2026 15:00:44 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31663737/1797689436/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Im neuen Jahr übernehmen die Demokraten die Mehrheit im Kongress. Senator Chris Coons will dann auch den Iran-Krieg untersuchen lassen. Er macht US-Präsident Donald Trump schwere Vorwürfe. Auch nach einer Lösung des Konflikts soll gesucht werden.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31663737/1797689436/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Sicherheitstechnik von 1998?: Gutachter macht Gelsenkirchener Sparkasse nach Einbruch massive Vorwürfe</title>
+                <description>Im Dezember 2025 erbeuten Unbekannte in Gelsenkirchen Werte in Höhe von geschätzten 150 Millionen Euro aus Schließfächern. Ein Gutachter sieht massive Versäumnisse bei den Sicherheitsvorkehrungen. Die betroffene Sparkasse widerspricht den Vorwürfen in einem zentralen Punkt deutlich.</description>
+                <link>https://www.n-tv.de/panorama/Gutachter-macht-Gelsenkirchener-Sparkasse-nach-Einbruch-massive-Vorwuerfe-id31664095.html</link>
+                <guid>https://www.n-tv.de/panorama/Gutachter-macht-Gelsenkirchener-Sparkasse-nach-Einbruch-massive-Vorwuerfe-id31664095.html</guid>
+                <category>Panorama</category>
+                <pubDate>Sat, 19 Dec 2026 19:49:27 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/30953081/1797701996/Img_4_3/250/583033460.jpg" width="250" height="188" align="left" />Im Dezember 2025 erbeuten Unbekannte in Gelsenkirchen Werte in Höhe von geschätzten 150 Millionen Euro aus Schließfächern. Ein Gutachter sieht massive Versäumnisse bei den Sicherheitsvorkehrungen. Die betroffene Sparkasse widerspricht den Vorwürfen in einem zentralen Punkt deutlich.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/30953081/1797701996/Img_4_3/250/583033460.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Platz zwei gefestigt: Magdeburg setzt Erfolgsserie im spektakulären Topspiel fort</title>
+                <description>Der VfL Bochum und 1. FC Magdeburg liefern sich im Topspiel der 2. Fußball-Bundesliga einen offensiven Schlagabtausch. Zweimal geben die Gäste die Führung her, ehe der letzte Punch sitzt. Der FCM setzt damit seine imposante Serie fort und festigt Rang zwei.</description>
+                <link>https://www.n-tv.de/sport/fussball/Magdeburg-setzt-Erfolgsserie-im-spektakulaeren-Topspiel-fort-id31664380.html</link>
+                <guid>https://www.n-tv.de/sport/fussball/Magdeburg-setzt-Erfolgsserie-im-spektakulaeren-Topspiel-fort-id31664380.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 19 Dec 2026 22:27:10 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31664448/1797718894/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Der VfL Bochum und 1. FC Magdeburg liefern sich im Topspiel der 2. Fußball-Bundesliga einen offensiven Schlagabtausch. Zweimal geben die Gäste die Führung her, ehe der letzte Punch sitzt. Der FCM setzt damit seine imposante Serie fort und festigt Rang zwei.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31664448/1797718894/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Zwei Platzverweise: RB Leipzig verdirbt dezimiertem BVB die Wintermeisterschaft</title>
+                <description>Borussia Dortmund wird beim Jahresabschluss in Leipzig kalt erwischt und kassiert die zweite Liga-Pleite der Saison. Nach einem frühen Rückstand sieht Verteidiger Waldemar Anton in der ersten Halbzeit die Rote Karte, später folgt ein weiterer Platzverweis. Der Patzer macht Konkurrent Bayer Leverkusen zum Wintermeister der Fußball-Bundesliga.</description>
+                <link>https://www.n-tv.de/sport/fussball/RB-Leipzig-verdirbt-dezimiertem-BVB-die-Wintermeisterschaft-id31664250.html</link>
+                <guid>https://www.n-tv.de/sport/fussball/RB-Leipzig-verdirbt-dezimiertem-BVB-die-Wintermeisterschaft-id31664250.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 19 Dec 2026 20:23:14 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31664248/1797709322/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Borussia Dortmund wird beim Jahresabschluss in Leipzig kalt erwischt und kassiert die zweite Liga-Pleite der Saison. Nach einem frühen Rückstand sieht Verteidiger Waldemar Anton in der ersten Halbzeit die Rote Karte, später folgt ein weiterer Platzverweis. Der Patzer macht Konkurrent Bayer Leverkusen zum Wintermeister der Fußball-Bundesliga.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31664248/1797709322/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Nitin Kumar kickt Belgier aus WM: Nächste Darts-Sensation verlängert Horror-Serie</title>
+                <description>Nächste Sensation bei der Darts-WM: Der Inder Nitin-Kumar besiegt den ehemaligen Major-Champion Mike De Decker mit 3:2. Dadurch setzt sich eine schier unfassbare Horror-Serie für das belgische Darts fort.</description>
+                <link>https://www.n-tv.de/sport/Naechste-Darts-Sensation-verlaengert-Horror-Serie-id31664386.html</link>
+                <guid>https://www.n-tv.de/sport/Naechste-Darts-Sensation-verlaengert-Horror-Serie-id31664386.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 19 Dec 2026 22:01:30 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31664402/1797716472/Img_4_3/250/TL_2027WCR1_Kumar12.jpg" width="250" height="188" align="left" />Nächste Sensation bei der Darts-WM: Der Inder Nitin-Kumar besiegt den ehemaligen Major-Champion Mike De Decker mit 3:2. Dadurch setzt sich eine schier unfassbare Horror-Serie für das belgische Darts fort.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31664402/1797716472/Img_4_3/250/TL_2027WCR1_Kumar12.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Frankfurt schwer genervt: Falscher Elfer: Schiedsrichter räumt Fehlentscheidung ein</title>
+                <description>Eintracht Frankfurt und Bayer Leverkusen liefern sich ein enges Bundesliga-Spiel, bis in die Schlussminuten geht es eng zu. Dann entscheidet ein Elfmeter das Spiel. Der Strafstoß, den Leverkusen zum 2:0 versenkt, ist unberechtigt - sagt Schiedsrichter Siebert.</description>
+                <link>https://www.n-tv.de/sport/fussball/Falscher-Elfer-Schiedsrichter-raeumt-Fehlentscheidung-ein-id31664261.html</link>
+                <guid>https://www.n-tv.de/sport/fussball/Falscher-Elfer-Schiedsrichter-raeumt-Fehlentscheidung-ein-id31664261.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 19 Dec 2026 20:06:57 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31664273/1797710344/Img_4_3/250/imago1087346233h.jpg" width="250" height="188" align="left" />Eintracht Frankfurt und Bayer Leverkusen liefern sich ein enges Bundesliga-Spiel, bis in die Schlussminuten geht es eng zu. Dann entscheidet ein Elfmeter das Spiel. Der Strafstoß, den Leverkusen zum 2:0 versenkt, ist unberechtigt - sagt Schiedsrichter Siebert.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31664273/1797710344/Img_4_3/250/imago1087346233h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>&quot;Fast Tech&quot; an Weihnachten: Technik für ein paar Euro? Der Preis der kurzen Lebensdauer</title>
+                <description>Kleine LED-Leselampen, elektrische Handwärmer oder blinkende Leuchtdeko: Viele solcher Gadgets dürften sich unter dem Baum finden. Sie alle haben jedoch einen Preis, der den meisten Käufern nicht bewusst ist.</description>
+                <link>https://www.n-tv.de/panorama/Technik-fuer-ein-paar-Euro-Der-Preis-der-kurzen-Lebensdauer-id31631339.html</link>
+                <guid>https://www.n-tv.de/panorama/Technik-fuer-ein-paar-Euro-Der-Preis-der-kurzen-Lebensdauer-id31631339.html</guid>
+                <category>Panorama</category>
+                <pubDate>Sat, 19 Dec 2026 18:23:49 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31631412/1796904923/Img_4_3/250/320585390.jpg" width="250" height="188" align="left" />Kleine LED-Leselampen, elektrische Handwärmer oder blinkende Leuchtdeko: Viele solcher Gadgets dürften sich unter dem Baum finden. Sie alle haben jedoch einen Preis, der den meisten Käufern nicht bewusst ist.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31631412/1796904923/Img_4_3/250/320585390.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>&quot;Neue Zeitrechnung begonnen&quot;: Freie Wähler wählen nach Aiwangers Tod erstmals Doppelspitze</title>
+                <description>Sechs Wochen nach dem Tod von Hubert Aiwanger stellen sich Bayerns Freie Wähler neu auf. Landrätin Sonja Rahm und Bayerns Digitalminister Fabian Mehring erhalten jeweils rund 92 Prozent der Stimmen. Mehring soll zudem bald den Bundesvorsitz übernehmen.</description>
+                <link>https://www.n-tv.de/politik/Freie-Waehler-waehlen-nach-Aiwangers-Tod-erstmals-Doppelspitze-id31664331.html</link>
+                <guid>https://www.n-tv.de/politik/Freie-Waehler-waehlen-nach-Aiwangers-Tod-erstmals-Doppelspitze-id31664331.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 19 Dec 2026 20:57:11 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31664302/1797711233/Img_4_3/250/640273957.jpg" width="250" height="188" align="left" />Sechs Wochen nach dem Tod von Hubert Aiwanger stellen sich Bayerns Freie Wähler neu auf. Landrätin Sonja Rahm und Bayerns Digitalminister Fabian Mehring erhalten jeweils rund 92 Prozent der Stimmen. Mehring soll zudem bald den Bundesvorsitz übernehmen.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31664302/1797711233/Img_4_3/250/640273957.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Trotz Verbot auf Weihnachtsmarkt: Polizei nimmt Islamisten wegen möglicher Terrorpläne in Berlin fest</title>
+                <description>Ein 23-Jähriger aus der islamistischen Szene besucht trotz Betretungsverbots Weihnachtsmärkte in Berlin und Dortmund. Die Polizei vermutet Ausspähversuche und nimmt den Mann vorläufig fest.</description>
+                <link>https://www.n-tv.de/politik/Polizei-nimmt-Islamisten-wegen-moeglicher-Terrorplaene-in-Berlin-fest-id31663623.html</link>
+                <guid>https://www.n-tv.de/politik/Polizei-nimmt-Islamisten-wegen-moeglicher-Terrorplaene-in-Berlin-fest-id31663623.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 19 Dec 2026 13:49:25 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31663674/1797686444/Img_4_3/250/640123399.jpg" width="250" height="188" align="left" />Ein 23-Jähriger aus der islamistischen Szene besucht trotz Betretungsverbots Weihnachtsmärkte in Berlin und Dortmund. Die Polizei vermutet Ausspähversuche und nimmt den Mann vorläufig fest.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31663674/1797686444/Img_4_3/250/640123399.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Zum zehnten Jahrestag: Steinmeier beklagt Staatsversagen nach Anschlag am Breitscheidplatz</title>
+                <description>Bei dem Anschlag auf den Weihnachtsmarkt am Breitscheidplatz in Berlin sterben vor zeh Jahren zwölf Meschen. Zum Jahrestag richtet Bundespräsident Steinmeier emotionale Worte an die Opferfamilien. Ihr Leid sei durch bürokratische Hürden des Staates verschärft worden.</description>
+                <link>https://www.n-tv.de/politik/Steinmeier-beklagt-Staatsversagen-nach-Anschlag-am-Breitscheidplatz-id31664206.html</link>
+                <guid>https://www.n-tv.de/politik/Steinmeier-beklagt-Staatsversagen-nach-Anschlag-am-Breitscheidplatz-id31664206.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 19 Dec 2026 19:41:12 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/30165338/1797707221/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Bei dem Anschlag auf den Weihnachtsmarkt am Breitscheidplatz in Berlin sterben vor zeh Jahren zwölf Meschen. Zum Jahrestag richtet Bundespräsident Steinmeier emotionale Worte an die Opferfamilien. Ihr Leid sei durch bürokratische Hürden des Staates verschärft worden.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/30165338/1797707221/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Keine AG zu AfD-Verbotsverfahren: Linke wirft Dobrindt &quot;fragwürdiges Demokratieverständnis&quot; vor</title>
+                <description>Im Bundesrat stimmen zwölf Länder für eine Arbeitsgruppe zur Prüfung eines möglichen AfD-Verbots. Doch Innenminister Dobrindt lehnt das Gremium ab, da darin auch das AfD-regierte Sachsen-Anhalt vertreten wäre. Grüne und Linke kritisieren die Haltung des CSU-Politikers.</description>
+                <link>https://www.n-tv.de/politik/Linke-wirft-Dobrindt-fragwuerdiges-Demokratieverstaendnis-vor-id31663939.html</link>
+                <guid>https://www.n-tv.de/politik/Linke-wirft-Dobrindt-fragwuerdiges-Demokratieverstaendnis-vor-id31663939.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 19 Dec 2026 18:22:02 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31663972/1797697401/Img_4_3/250/639795193.jpg" width="250" height="188" align="left" />Im Bundesrat stimmen zwölf Länder für eine Arbeitsgruppe zur Prüfung eines möglichen AfD-Verbots. Doch Innenminister Dobrindt lehnt das Gremium ab, da darin auch das AfD-regierte Sachsen-Anhalt vertreten wäre. Grüne und Linke kritisieren die Haltung des CSU-Politikers.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31663972/1797697401/Img_4_3/250/639795193.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Sechs Verletzte: Schwelbrand in Bordbistro stoppt ICE</title>
+                <description>Nach einem Schwelbrand im Bordbistro eines ICE bei Bielefeld sind sechs Menschen mit leichten Rauchgasvergiftungen versorgt worden. Der Zug mit 380 Reisenden war auf dem Weg nach Berlin liegen geblieben und wurde später geräumt.</description>
+                <link>https://www.n-tv.de/panorama/Schwelbrand-in-Bordbistro-stoppt-ICE-id31664087.html</link>
+                <guid>https://www.n-tv.de/panorama/Schwelbrand-in-Bordbistro-stoppt-ICE-id31664087.html</guid>
+                <category>Panorama</category>
+                <pubDate>Sat, 19 Dec 2026 18:21:13 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31664259/1797710297/Img_4_3/250/640289071.jpg" width="250" height="188" align="left" />Nach einem Schwelbrand im Bordbistro eines ICE bei Bielefeld sind sechs Menschen mit leichten Rauchgasvergiftungen versorgt worden. Der Zug mit 380 Reisenden war auf dem Weg nach Berlin liegen geblieben und wurde später geräumt.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31664259/1797710297/Img_4_3/250/640289071.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Kranke Tiere, gefälschte Siegel: Chinesische Marktaufsicht ordnet Untersuchung nach Fleischskandal an</title>
+                <description>Ein Lebensmittelskandal in der Stadt Harbin schlägt in China hohe Wellen. Weil das Fleisch kranker Tiere offenbar über zugelassene Schlachthöfe in den Handel gelangte, schalten sich nun mehrere Ministerien und die Marktaufsicht ein.</description>
+                <link>https://www.n-tv.de/panorama/Chinesische-Marktaufsicht-ordnet-Untersuchung-nach-Fleischskandal-an-id31664284.html</link>
+                <guid>https://www.n-tv.de/panorama/Chinesische-Marktaufsicht-ordnet-Untersuchung-nach-Fleischskandal-an-id31664284.html</guid>
+                <category>Panorama</category>
+                <pubDate>Sat, 19 Dec 2026 20:55:58 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31664297/1797711160/Img_4_3/250/638633047.jpg" width="250" height="188" align="left" />Ein Lebensmittelskandal in der Stadt Harbin schlägt in China hohe Wellen. Weil das Fleisch kranker Tiere offenbar über zugelassene Schlachthöfe in den Handel gelangte, schalten sich nun mehrere Ministerien und die Marktaufsicht ein.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31664297/1797711160/Img_4_3/250/638633047.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Fünf Menschen leicht verletzt: Feuer bricht bei französischem Rüstungskonzern im Elsass aus</title>
+                <description>Am Morgen rücken zahlreiche Einsatzkräfte zu einem Brand unweit der deutschen Grenze aus. Ein Feuer ist auf dem Gelände des Rüstungskonzerns Safran ausgebrochen, das gefährliche Stoffe lagert. Messungen geben Aufschluss über mögliche Rauchgefahren.</description>
+                <link>https://www.n-tv.de/panorama/Feuer-bricht-bei-franzoesischem-Ruestungskonzern-im-Elsass-aus-id31663899.html</link>
+                <guid>https://www.n-tv.de/panorama/Feuer-bricht-bei-franzoesischem-Ruestungskonzern-im-Elsass-aus-id31663899.html</guid>
+                <category>Panorama</category>
+                <pubDate>Sat, 19 Dec 2026 18:22:38 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31663924/1797696072/Img_4_3/250/640219522.jpg" width="250" height="188" align="left" />Am Morgen rücken zahlreiche Einsatzkräfte zu einem Brand unweit der deutschen Grenze aus. Ein Feuer ist auf dem Gelände des Rüstungskonzerns Safran ausgebrochen, das gefährliche Stoffe lagert. Messungen geben Aufschluss über mögliche Rauchgefahren.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31663924/1797696072/Img_4_3/250/640219522.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Je früher, desto besser: Mehr Geld im Alter: So plant man rechtzeitig für die Rente</title>
+                <description>Die gesetzliche Rente allein reicht vielen nicht, um im Alter den gewohnten Lebensstandard zu halten. Gegensteuern lässt sich auf mehreren Wegen, manche davon lohnen sich sogar noch nach Erreichen der Regelaltersgrenze. Welche Möglichkeiten in welcher Lebensphase sinnvoll sind.</description>
+                <link>https://www.n-tv.de/ratgeber/Mehr-Geld-im-Alter-So-plant-man-rechtzeitig-fuer-die-Rente-id31576700.html</link>
+                <guid>https://www.n-tv.de/ratgeber/Mehr-Geld-im-Alter-So-plant-man-rechtzeitig-fuer-die-Rente-id31576700.html</guid>
+                <category>Ratgeber</category>
+                <pubDate>Sat, 19 Dec 2026 19:50:01 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/2819916/1645373408/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Die gesetzliche Rente allein reicht vielen nicht, um im Alter den gewohnten Lebensstandard zu halten. Gegensteuern lässt sich auf mehreren Wegen, manche davon lohnen sich sogar noch nach Erreichen der Regelaltersgrenze. Welche Möglichkeiten in welcher Lebensphase sinnvoll sind.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/2819916/1645373408/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Noch ein Ritual: Wichteltrend beschäftigt Eltern in der Weihnachtszeit zusätzlich</title>
+                <description>Kindern wird in der Weihnachtszeit einiges geboten. Manche werden jetzt auch noch täglich von einem Wichtel unterhalten. Für die Eltern bedeutet das vor allem Stress. Was es damit auf sich hat.</description>
+                <link>https://www.n-tv.de/panorama/Wichteltrend-beschaeftigt-Eltern-in-der-Weihnachtszeit-zusaetzlich-id31650537.html</link>
+                <guid>https://www.n-tv.de/panorama/Wichteltrend-beschaeftigt-Eltern-in-der-Weihnachtszeit-zusaetzlich-id31650537.html</guid>
+                <category>Panorama</category>
+                <pubDate>Sat, 19 Dec 2026 14:50:16 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31650577/1797407703/Img_4_3/250/639477307.jpg" width="250" height="188" align="left" />Kindern wird in der Weihnachtszeit einiges geboten. Manche werden jetzt auch noch täglich von einem Wichtel unterhalten. Für die Eltern bedeutet das vor allem Stress. Was es damit auf sich hat.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31650577/1797407703/Img_4_3/250/639477307.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Auf Flughafen in Litauen: Schmuggler-Ballons mit Zigaretten treffen Ryanair-Flugzeug</title>
+                <description>Schmuggelware aus der Luft sorgt am Flughafen Kaunas für Unruhe: Ballons mit Zigaretten aus Belarus sind dort gegen ein Ryanair-Flugzeug geprallt und haben Landungen verzögert. Die Polizei stellt 3000 Päckchen sicher.</description>
+                <link>https://www.n-tv.de/panorama/Schmuggler-Ballons-mit-Zigaretten-treffen-Ryanair-Flugzeug-id31664116.html</link>
+                <guid>https://www.n-tv.de/panorama/Schmuggler-Ballons-mit-Zigaretten-treffen-Ryanair-Flugzeug-id31664116.html</guid>
+                <category>Panorama</category>
+                <pubDate>Sat, 19 Dec 2026 18:31:22 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31491064/1797703501/Img_4_3/250/620623471.jpg" width="250" height="188" align="left" />Schmuggelware aus der Luft sorgt am Flughafen Kaunas für Unruhe: Ballons mit Zigaretten aus Belarus sind dort gegen ein Ryanair-Flugzeug geprallt und haben Landungen verzögert. Die Polizei stellt 3000 Päckchen sicher.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31491064/1797703501/Img_4_3/250/620623471.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Nach fast 17 gemeinsamen Jahren: Uwe Ochsenknecht und Kirsten Viebrock trennen sich</title>
+                <description>Sie scheinen eine innige Partnerschaft zu führen, doch das ist jetzt Geschichte. Kurz vor Weihnachten gibt Schauspieler Uwe Ochsenknecht das Ende seiner Ehe mit &quot;Kiki&quot; bekannt. Über die Gründe herrscht Stillschweigen.</description>
+                <link>https://www.n-tv.de/leute/Uwe-Ochsenknecht-und-Kirsten-Viebrock-trennen-sich-id31663597.html</link>
+                <guid>https://www.n-tv.de/leute/Uwe-Ochsenknecht-und-Kirsten-Viebrock-trennen-sich-id31663597.html</guid>
+                <category>Unterhaltung</category>
+                <pubDate>Sat, 19 Dec 2026 13:32:46 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31663593/1797687161/Img_4_3/250/imago0115799859h.jpg" width="250" height="188" align="left" />Sie scheinen eine innige Partnerschaft zu führen, doch das ist jetzt Geschichte. Kurz vor Weihnachten gibt Schauspieler Uwe Ochsenknecht das Ende seiner Ehe mit "Kiki" bekannt. Über die Gründe herrscht Stillschweigen.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31663593/1797687161/Img_4_3/250/imago0115799859h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>&quot;Let&apos;s Dance&quot;-Weihnachtsshow: Sophia Thomalla: Miss Granate hat es immer noch drauf!</title>
+                <description>16 Jahre nach ihrem &quot;Let&apos;s Dance&quot;-Triumph fegt Sophia Thomalla beim großen Weihnachtsspecial wieder mit Massimo Sinató übers Parkett. Zwei erstaunlich versierte Neulinge, ein Riesenschlüpfer für unseren Herrn Llambi und gleich dreimal die volle Punktzahl machen Lust auf die Jubiläumsstaffel.</description>
+                <link>https://www.n-tv.de/leute/Sophia-Thomalla-Miss-Granate-hat-es-immer-noch-drauf-id31662760.html</link>
+                <guid>https://www.n-tv.de/leute/Sophia-Thomalla-Miss-Granate-hat-es-immer-noch-drauf-id31662760.html</guid>
+                <category>Unterhaltung</category>
+                <pubDate>Sat, 19 Dec 2026 01:16:58 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31662761/1797640782/Img_4_3/250/ST.jpg" width="250" height="188" align="left" />16 Jahre nach ihrem "Let's Dance"-Triumph fegt Sophia Thomalla beim großen Weihnachtsspecial wieder mit Massimo Sinató übers Parkett. Zwei erstaunlich versierte Neulinge, ein Riesenschlüpfer für unseren Herrn Llambi und gleich dreimal die volle Punktzahl machen Lust auf die Jubiläumsstaffel.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31662761/1797640782/Img_4_3/250/ST.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Polizeieinsatz bei &quot;The Todd&quot;: &quot;Scrubs&quot;-Star Robert Maschio vorübergehend festgenommen</title>
+                <description>Für Robert Maschio endet ein Abend in Kalifornien hinter Gittern. Dem Serienstar wird häusliche Gewalt vorgeworfen, ein Familienmitglied soll leichte Verletzungen davongetragen haben. Schon bald muss sich der Schauspieler vor Gericht verantworten.</description>
+                <link>https://www.n-tv.de/leute/Scrubs-Star-Robert-Maschio-voruebergehend-festgenommen-id31663772.html</link>
+                <guid>https://www.n-tv.de/leute/Scrubs-Star-Robert-Maschio-voruebergehend-festgenommen-id31663772.html</guid>
+                <category>Unterhaltung</category>
+                <pubDate>Sat, 19 Dec 2026 15:20:58 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31663774/1797690527/Img_4_3/250/577848512.jpg" width="250" height="188" align="left" />Für Robert Maschio endet ein Abend in Kalifornien hinter Gittern. Dem Serienstar wird häusliche Gewalt vorgeworfen, ein Familienmitglied soll leichte Verletzungen davongetragen haben. Schon bald muss sich der Schauspieler vor Gericht verantworten.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31663774/1797690527/Img_4_3/250/577848512.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Durch Chemotherapie: Fernsehkoch Lafer hat teils Geschmackssinn verloren</title>
+                <description>Erst im Mai dieses Jahres hat Johann Lafer seine Krebserkrankung öffentlich gemacht. Durch die Chemotherapie kann er inzwischen nicht mehr alle Geschmacksnuancen wahrnehmen. Doch der 69-Jährige weiß sich zu helfen.</description>
+                <link>https://www.n-tv.de/leute/Fernsehkoch-Lafer-hat-teils-Geschmackssinn-verloren-id31663885.html</link>
+                <guid>https://www.n-tv.de/leute/Fernsehkoch-Lafer-hat-teils-Geschmackssinn-verloren-id31663885.html</guid>
+                <category>Unterhaltung</category>
+                <pubDate>Sat, 19 Dec 2026 16:59:59 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31663892/1797694875/Img_4_3/250/617302447.jpg" width="250" height="188" align="left" />Erst im Mai dieses Jahres hat Johann Lafer seine Krebserkrankung öffentlich gemacht. Durch die Chemotherapie kann er inzwischen nicht mehr alle Geschmacksnuancen wahrnehmen. Doch der 69-Jährige weiß sich zu helfen.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31663892/1797694875/Img_4_3/250/617302447.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>&quot;Germanys next Top-Alchimist&quot;: Ein Zwölfjähriger ist in der &quot;Pudel-Panik&quot; gefangen</title>
+                <description>Gold aus Steinen? Nur mit Magie? Wer träumt nicht davon. Aber als der zwölf Jahre alte Henri im Keller ein paar geheimnisvoll anmutende Bücher findet, die zudem Dr. Johann Faust gehört haben sollen, denkt er nicht an Gold. Er hat Größeres im Sinn! Aber dann spielt sein Zwergpudel verrückt.</description>
+                <link>https://www.n-tv.de/leute/hoerbuecher/Ein-Zwoelfjaehriger-ist-in-der-Pudel-Panik-gefangen-id31611447.html</link>
+                <guid>https://www.n-tv.de/leute/hoerbuecher/Ein-Zwoelfjaehriger-ist-in-der-Pudel-Panik-gefangen-id31611447.html</guid>
+                <category>Unterhaltung</category>
+                <pubDate>Sat, 19 Dec 2026 12:13:21 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31611497/1796394203/Img_4_3/250/220455832.jpg" width="250" height="188" align="left" />Gold aus Steinen? Nur mit Magie? Wer träumt nicht davon. Aber als der zwölf Jahre alte Henri im Keller ein paar geheimnisvoll anmutende Bücher findet, die zudem Dr. Johann Faust gehört haben sollen, denkt er nicht an Gold. Er hat Größeres im Sinn! Aber dann spielt sein Zwergpudel verrückt.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31611497/1796394203/Img_4_3/250/220455832.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>&quot;Lieber weniger und besser&quot;: Verbraucher achten bewusster auf Qualität im Sektglas</title>
+                <description>Ob klassischer Sekt, Premiummarke oder Alternative: Wer heute anstößt, entscheidet bewusster denn je. Die großen Hersteller spüren das vor allem im Jahresendgeschäft. Verbraucher geben für besondere Qualität gerne mehr aus.</description>
+                <link>https://www.n-tv.de/wirtschaft/Verbraucher-achten-bewusster-auf-Qualitaet-im-Sektglas-id31663952.html</link>
+                <guid>https://www.n-tv.de/wirtschaft/Verbraucher-achten-bewusster-auf-Qualitaet-im-Sektglas-id31663952.html</guid>
+                <category>Wirtschaft</category>
+                <pubDate>Sat, 19 Dec 2026 17:23:21 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/2465729/1734425413/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Ob klassischer Sekt, Premiummarke oder Alternative: Wer heute anstößt, entscheidet bewusster denn je. Die großen Hersteller spüren das vor allem im Jahresendgeschäft. Verbraucher geben für besondere Qualität gerne mehr aus.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/2465729/1734425413/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Irrfahrt unter Tage: Betrunkener Autofahrer rumpelt durch Stuttgarter Stadtbahntunnel</title>
+                <description>Zwei Kilometer lang, unter Stuttgart, mitten in der Nacht: Ein mutmaßlich betrunkener Autofahrer rollt durch den Stadtbahntunnel, bis nichts mehr geht. Millionen sehen das Video. Verletzt wird zum Glück niemand.</description>
+                <link>https://www.n-tv.de/panorama/Betrunkener-Autofahrer-rumpelt-durch-Stuttgarter-Stadtbahntunnel-id31663577.html</link>
+                <guid>https://www.n-tv.de/panorama/Betrunkener-Autofahrer-rumpelt-durch-Stuttgarter-Stadtbahntunnel-id31663577.html</guid>
+                <category>Panorama</category>
+                <pubDate>Sat, 19 Dec 2026 13:39:24 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31663579/1797686075/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Zwei Kilometer lang, unter Stuttgart, mitten in der Nacht: Ein mutmaßlich betrunkener Autofahrer rollt durch den Stadtbahntunnel, bis nichts mehr geht. Millionen sehen das Video. Verletzt wird zum Glück niemand.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31663579/1797686075/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Spurensuche in Potsdam: Forscher entdecken 250 Jahre alte Zahnbürste - von Friedrich dem Großen?</title>
+                <description>Zähneputzen gehört heute zur täglichen Routine, doch im 18. Jahrhundert ist das noch Luxus. Bei Ausgrabungen in Potsdam entdecken Forscher nun eine rund 250 Jahre alte Zahnbürste. Mehrere Indizien deuten auf einen königlichen Besitzer hin.</description>
+                <link>https://www.n-tv.de/wissen/fundsache/Forscher-entdecken-250-Jahre-alte-Zahnbuerste-von-Friedrich-dem-Grossen-id31663321.html</link>
+                <guid>https://www.n-tv.de/wissen/fundsache/Forscher-entdecken-250-Jahre-alte-Zahnbuerste-von-Friedrich-dem-Grossen-id31663321.html</guid>
+                <category>Wissen</category>
+                <pubDate>Sat, 19 Dec 2026 13:13:21 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31663324/1797676528/Img_4_3/250/640186858.jpg" width="250" height="188" align="left" />Zähneputzen gehört heute zur täglichen Routine, doch im 18. Jahrhundert ist das noch Luxus. Bei Ausgrabungen in Potsdam entdecken Forscher nun eine rund 250 Jahre alte Zahnbürste. Mehrere Indizien deuten auf einen königlichen Besitzer hin.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31663324/1797676528/Img_4_3/250/640186858.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Fleischlose Feiertage: Bei Giovanni Zarrella gibt es keinen Festtagsbraten</title>
+                <description>Der Sänger Giovanni Zarrella verrät, dass er an Weihnachten auf Traditionen aus Italien setzt. Auf den Tisch kommt dann kein Fleisch, aber der Nachtisch kommt aus dem Ofen.</description>
+                <link>https://www.n-tv.de/leute/Bei-Giovanni-Zarrella-gibt-es-keinen-Festtagsbraten-id31663334.html</link>
+                <guid>https://www.n-tv.de/leute/Bei-Giovanni-Zarrella-gibt-es-keinen-Festtagsbraten-id31663334.html</guid>
+                <category>Unterhaltung</category>
+                <pubDate>Sat, 19 Dec 2026 12:09:30 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31663322/1797682165/Img_4_3/250/637626151.jpg" width="250" height="188" align="left" />Der Sänger Giovanni Zarrella verrät, dass er an Weihnachten auf Traditionen aus Italien setzt. Auf den Tisch kommt dann kein Fleisch, aber der Nachtisch kommt aus dem Ofen.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31663322/1797682165/Img_4_3/250/637626151.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Spekulationen um Militäreinsatz: Trump deutet Sturz des kubanischen Regimes innerhalb von zwei Jahren an</title>
+                <description>Das US-Treibstoffembargo verschärft die Energiekrise auf Kuba, zugleich wächst die Sorge vor einem militärischen Angriff der USA. Einige kubanische Regierungsmitglieder planen offenbar bereits die Ausreise. Trump befeuert derweil Spekulationen über die Zukunft des Inselstaates.</description>
+                <link>https://www.n-tv.de/politik/Trump-deutet-Sturz-des-kubanischen-Regimes-innerhalb-von-zwei-Jahren-an-id31663483.html</link>
+                <guid>https://www.n-tv.de/politik/Trump-deutet-Sturz-des-kubanischen-Regimes-innerhalb-von-zwei-Jahren-an-id31663483.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 19 Dec 2026 13:03:01 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31639770/1797685376/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Das US-Treibstoffembargo verschärft die Energiekrise auf Kuba, zugleich wächst die Sorge vor einem militärischen Angriff der USA. Einige kubanische Regierungsmitglieder planen offenbar bereits die Ausreise. Trump befeuert derweil Spekulationen über die Zukunft des Inselstaates.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31639770/1797685376/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>&quot;Kriege können eintreten&quot;: IKRK-Präsidentin ermahnt Deutschland zu mehr Zivilschutz</title>
+                <description>Wer aufrüstet, muss auch Menschen schützen, warnt IKRK-Chefin Spoljaric Deutschland eindringlich. Zu erwarten seien im Kriegsfall Vermisste, Kriegsgefangene, verwundete Zivilisten. Berlin solle deshalb Kürzungen im humanitären Bereich überdenken.</description>
+                <link>https://www.n-tv.de/politik/IKRK-Praesidentin-ermahnt-Deutschland-zu-mehr-Zivilschutz-id31663377.html</link>
+                <guid>https://www.n-tv.de/politik/IKRK-Praesidentin-ermahnt-Deutschland-zu-mehr-Zivilschutz-id31663377.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 19 Dec 2026 12:06:45 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31663401/1797678457/Img_4_3/250/628256653.jpg" width="250" height="188" align="left" />Wer aufrüstet, muss auch Menschen schützen, warnt IKRK-Chefin Spoljaric Deutschland eindringlich. Zu erwarten seien im Kriegsfall Vermisste, Kriegsgefangene, verwundete Zivilisten. Berlin solle deshalb Kürzungen im humanitären Bereich überdenken.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31663401/1797678457/Img_4_3/250/628256653.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Regierung berät Alternativen: Siegmund will an Arbeitsgruppe zur Prüfung eines AfD-Parteiverbots teilnehmen</title>
+                <description>Zwölf Bundesländer wollen prüfen lassen, ob die AfD verboten werden kann. Sachsen-Anhalts Ministerpräsident Siegmund gibt sich gelassen und gleichzeitig entschlossen, seine Möglichkeiten, die ihm qua Amt zustehen, im Sinne seiner Partei zu nutzen. Die schwarz-rote Bundesregierung sucht derweil einen unabhängigen Weg.</description>
+                <link>https://www.n-tv.de/politik/Siegmund-will-an-Arbeitsgruppe-zur-Pruefung-eines-AfD-Parteiverbots-teilnehmen-id31663272.html</link>
+                <guid>https://www.n-tv.de/politik/Siegmund-will-an-Arbeitsgruppe-zur-Pruefung-eines-AfD-Parteiverbots-teilnehmen-id31663272.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 19 Dec 2026 10:58:31 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31663308/1797675592/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Zwölf Bundesländer wollen prüfen lassen, ob die AfD verboten werden kann. Sachsen-Anhalts Ministerpräsident Siegmund gibt sich gelassen und gleichzeitig entschlossen, seine Möglichkeiten, die ihm qua Amt zustehen, im Sinne seiner Partei zu nutzen. Die schwarz-rote Bundesregierung sucht derweil einen unabhängigen Weg.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31663308/1797675592/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Inzwischen 12,6 Millionen Nutzer: Paypal-Alternative &quot;Wero&quot; wächst laut Sparkassen</title>
+                <description>Im August hatte der europäische Bezahldienst Wero noch neun Millionen Nutzer in Deutschland, jetzt sind es bereits 12,6 Millionen. Der Dienst soll Paypal, Visa und Mastercard Konkurrenz machen und Europas Abhängigkeit verringern.</description>
+                <link>https://www.n-tv.de/wirtschaft/Paypal-Alternative-Wero-waechst-laut-Sparkassen-id31663444.html</link>
+                <guid>https://www.n-tv.de/wirtschaft/Paypal-Alternative-Wero-waechst-laut-Sparkassen-id31663444.html</guid>
+                <category>Wirtschaft</category>
+                <pubDate>Sat, 19 Dec 2026 12:21:20 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31663460/1797680507/Img_4_3/250/638460139.jpg" width="250" height="188" align="left" />Im August hatte der europäische Bezahldienst Wero noch neun Millionen Nutzer in Deutschland, jetzt sind es bereits 12,6 Millionen. Der Dienst soll Paypal, Visa und Mastercard Konkurrenz machen und Europas Abhängigkeit verringern.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31663460/1797680507/Img_4_3/250/638460139.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Exportbeschränkungen nach China: Trump will Kabinettsstreit um Nvidia-Chips geschlichtet haben</title>
+                <description>US-Präsident Trump setzt sich erneut für den Halbleiter- und Technologiekonzern Nvidia ein. Er soll es, nach eigenen Angaben, geschafft haben, dass die Streitigkeiten im Kabinett um Exportbeschränkungen von Nvidia-Chips nach China beigelegt sind. Gleichzeitig sind weitere Untersuchungen geplant.</description>
+                <link>https://www.n-tv.de/wirtschaft/Trump-will-Kabinettsstreit-um-Nvidia-Chips-geschlichtet-haben-id31663086.html</link>
+                <guid>https://www.n-tv.de/wirtschaft/Trump-will-Kabinettsstreit-um-Nvidia-Chips-geschlichtet-haben-id31663086.html</guid>
+                <category>Wirtschaft</category>
+                <pubDate>Sat, 19 Dec 2026 10:04:04 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31663070/1797674640/Img_4_3/250/563101382.jpg" width="250" height="188" align="left" />US-Präsident Trump setzt sich erneut für den Halbleiter- und Technologiekonzern Nvidia ein. Er soll es, nach eigenen Angaben, geschafft haben, dass die Streitigkeiten im Kabinett um Exportbeschränkungen von Nvidia-Chips nach China beigelegt sind. Gleichzeitig sind weitere Untersuchungen geplant.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31663070/1797674640/Img_4_3/250/563101382.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Fünf Prozent, zehn oder nichts?: Trinkgeld-Vorschläge sind bei Kartenzahlungen unbeliebt</title>
+                <description>5, 10 oder sogar 15 Prozent Trinkgeld? In einigen Cafés und Restaurants werden Kunden bei der Kartenzahlung auf dem Display aufgefordert, über die Trinkgeld-Höhe zu entscheiden. Beliebt ist das nicht.</description>
+                <link>https://www.n-tv.de/wirtschaft/Trinkgeld-Vorschlaege-sind-bei-Kartenzahlungen-unbeliebt-id31662995.html</link>
+                <guid>https://www.n-tv.de/wirtschaft/Trinkgeld-Vorschlaege-sind-bei-Kartenzahlungen-unbeliebt-id31662995.html</guid>
+                <category>Wirtschaft</category>
+                <pubDate>Sat, 19 Dec 2026 07:06:04 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31662996/1797663670/Img_4_3/250/615206188.jpg" width="250" height="188" align="left" />5, 10 oder sogar 15 Prozent Trinkgeld? In einigen Cafés und Restaurants werden Kunden bei der Kartenzahlung auf dem Display aufgefordert, über die Trinkgeld-Höhe zu entscheiden. Beliebt ist das nicht.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31662996/1797663670/Img_4_3/250/615206188.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>&quot;Ganz unglücklich&quot;: DHB-Kapitän Golla fällt kurz vor WM-Start verletzt aus</title>
+                <description>Johannes Golla ist einer der wichtigsten Spieler der deutschen Handball-Nationalmannschaft. Der Kreisläufer ist in Abwehr und Angriff nahezu unersetzbar - und fällt nun kurz vor WM-Start verletzt aus. Sein Klubboss wagt keine Prognose. Es gibt aber Hoffnung.</description>
+                <link>https://www.n-tv.de/sport/handball/DHB-Kapitaen-Golla-faellt-kurz-vor-WM-Start-verletzt-aus-id31664227.html</link>
+                <guid>https://www.n-tv.de/sport/handball/DHB-Kapitaen-Golla-faellt-kurz-vor-WM-Start-verletzt-aus-id31664227.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 19 Dec 2026 19:18:00 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/30273222/1769103633/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Johannes Golla ist einer der wichtigsten Spieler der deutschen Handball-Nationalmannschaft. Der Kreisläufer ist in Abwehr und Angriff nahezu unersetzbar - und fällt nun kurz vor WM-Start verletzt aus. Sein Klubboss wagt keine Prognose. Es gibt aber Hoffnung.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/30273222/1769103633/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>&quot;Niemand kann uns aufhalten&quot;: DHB-Team verkündet: Final-Niederlage ausgeschlossen</title>
+                <description>Die deutschen Handball-Frauen stehen kurz vor dem größten Triumph seit 33 Jahren: Im EM-Finale winkt Gold. Der Glaube im deutschen Team ist gewaltig - und die Chance auf den Coup ebenfalls. Platz für Zweifel gibt es nicht.</description>
+                <link>https://www.n-tv.de/sport/handball/DHB-Team-sicher-Im-EM-Finale-unschlagbar-id31663955.html</link>
+                <guid>https://www.n-tv.de/sport/handball/DHB-Team-sicher-Im-EM-Finale-unschlagbar-id31663955.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 19 Dec 2026 19:53:00 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31663085/1797668293/Img_4_3/250/imago1087304650h.jpg" width="250" height="188" align="left" />Die deutschen Handball-Frauen stehen kurz vor dem größten Triumph seit 33 Jahren: Im EM-Finale winkt Gold. Der Glaube im deutschen Team ist gewaltig - und die Chance auf den Coup ebenfalls. Platz für Zweifel gibt es nicht.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31663085/1797668293/Img_4_3/250/imago1087304650h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Effzeh holt Rückstand auf: Bayer Leverkusen setzt BVB im Schongang unter Druck</title>
+                <description>Die Horror-Serie von Eintracht Frankfurt bei Bayer 04 Leverkusen geht weiter. Die Werkself setzt mit dem Heimsieg am 14. Spieltag der Fußball-Bundesliga Borussia Dortmund unter Druck und springt vorerst an die Tabellenspitze. Der 1. FC Köln holt einen frühen 0:2-Rückstand auf, Aufsteiger Elversberg spielt vor den Augen von Bundestrainer Klopp unentschieden.</description>
+                <link>https://www.n-tv.de/sport/fussball/Bayer-Leverkusen-setzt-BVB-im-Schongang-unter-Druck-id31663780.html</link>
+                <guid>https://www.n-tv.de/sport/fussball/Bayer-Leverkusen-setzt-BVB-im-Schongang-unter-Druck-id31663780.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 19 Dec 2026 17:26:58 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31664003/1797698433/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Die Horror-Serie von Eintracht Frankfurt bei Bayer 04 Leverkusen geht weiter. Die Werkself setzt mit dem Heimsieg am 14. Spieltag der Fußball-Bundesliga Borussia Dortmund unter Druck und springt vorerst an die Tabellenspitze. Der 1. FC Köln holt einen frühen 0:2-Rückstand auf, Aufsteiger Elversberg spielt vor den Augen von Bundestrainer Klopp unentschieden.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31664003/1797698433/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Packender Zielsprint: Wimpernschlag entscheidet über Armbrusters ersten Saisonsieg</title>
+                <description>Kombiniererin Nathalie Armbruster zeigt ihre Laufstärke und belohnt sich in Ramsau mit dem ersten Saisonsieg. Am Ende entscheidet im packenden Zielsprint weniger als ein Wimpernschlag.</description>
+                <link>https://www.n-tv.de/sport/Wintersport/Wimpernschlag-entscheidet-ueber-Armbrusters-ersten-Saisonsieg-id31663938.html</link>
+                <guid>https://www.n-tv.de/sport/Wintersport/Wimpernschlag-entscheidet-ueber-Armbrusters-ersten-Saisonsieg-id31663938.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 19 Dec 2026 16:26:36 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31663940/1797696527/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Kombiniererin Nathalie Armbruster zeigt ihre Laufstärke und belohnt sich in Ramsau mit dem ersten Saisonsieg. Am Ende entscheidet im packenden Zielsprint weniger als ein Wimpernschlag.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31663940/1797696527/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Podest für DSV-Athletin: Skispringerin Reisch verpasst knapp ersten deutschen Sieg seit zwei Jahren</title>
+                <description>Die deutsche Skispringerin Agnes Reisch setzt bei der Tournee-Generalprobe ein Ausrufezeichen. Beim Springen in Engelberg muss sie sich nur der überlegenen Japanerin Nozomi Maruyama geschlagen geben und fliegt zum zweiten Mal in dieser Saison auf das Podium. Die DSV-Männer enttäuschen. </description>
+                <link>https://www.n-tv.de/sport/Wintersport/Skispringerin-Reisch-verpasst-knapp-ersten-deutschen-Sieg-seit-zwei-Jahren-id31663809.html</link>
+                <guid>https://www.n-tv.de/sport/Wintersport/Skispringerin-Reisch-verpasst-knapp-ersten-deutschen-Sieg-seit-zwei-Jahren-id31663809.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 19 Dec 2026 16:24:00 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31663806/1797692057/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Die deutsche Skispringerin Agnes Reisch setzt bei der Tournee-Generalprobe ein Ausrufezeichen. Beim Springen in Engelberg muss sie sich nur der überlegenen Japanerin Nozomi Maruyama geschlagen geben und fliegt zum zweiten Mal in dieser Saison auf das Podium. Die DSV-Männer enttäuschen. ]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31663806/1797692057/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>KSC verliert Tor-Spektakel: Hertha BSC wischt kleinsten Zweifel torreich vom Tisch</title>
+                <description>Zweimal in Folge lässt Hertha BSC unnötig Punkte liegen, doch am 15. Spieltag der 2. Fußball-Bundesliga wischen die schon meilenweit enteilten Hauptstädter Hoffnungen auf ein bevorstehendes Ende der Wunder-Serie vom Tisch. Verfolger Wolfsburg enttäuscht, Schlusslicht KSC kassiert eine ganz bittere Niederlage.</description>
+                <link>https://www.n-tv.de/sport/fussball/Hertha-BSC-wischt-kleinsten-Zweifel-torreich-vom-Tisch-id31663664.html</link>
+                <guid>https://www.n-tv.de/sport/fussball/Hertha-BSC-wischt-kleinsten-Zweifel-torreich-vom-Tisch-id31663664.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 19 Dec 2026 14:59:37 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31663803/1797691920/Img_4_3/250/imago1087327003h.jpg" width="250" height="188" align="left" />Zweimal in Folge lässt Hertha BSC unnötig Punkte liegen, doch am 15. Spieltag der 2. Fußball-Bundesliga wischen die schon meilenweit enteilten Hauptstädter Hoffnungen auf ein bevorstehendes Ende der Wunder-Serie vom Tisch. Verfolger Wolfsburg enttäuscht, Schlusslicht KSC kassiert eine ganz bittere Niederlage.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31663803/1797691920/Img_4_3/250/imago1087327003h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Drama auf letzten Metern: Deutsche Rekord-Rodler verbaseln Gold-Chance kurz vor knapp</title>
+                <description>Im Eiskanal von Yanqing wäre es beinahe soweit gewesen: Das deutsche Duo Wendl und Arlt liegt auf Gold-Kurs. Doch dann unterläuft den erfahrenen Rodlern ein Fahrfehler.</description>
+                <link>https://www.n-tv.de/sport/Wintersport/Deutsche-Rekord-Rodler-verbaseln-Gold-Chance-kurz-vor-knapp-id31663476.html</link>
+                <guid>https://www.n-tv.de/sport/Wintersport/Deutsche-Rekord-Rodler-verbaseln-Gold-Chance-kurz-vor-knapp-id31663476.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 19 Dec 2026 12:17:49 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31663479/1797681063/Img_4_3/250/636045724.jpg" width="250" height="188" align="left" />Im Eiskanal von Yanqing wäre es beinahe soweit gewesen: Das deutsche Duo Wendl und Arlt liegt auf Gold-Kurs. Doch dann unterläuft den erfahrenen Rodlern ein Fahrfehler.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31663479/1797681063/Img_4_3/250/636045724.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>&quot;Glaube, ich bekomme Probleme&quot;: Thomas Müller zerlegt im Triumph die MLS</title>
+                <description>Vor zwei Jahren kommt Thomas Müller nach Kanada und weiß eigentlich nichts über den nordamerikanischen Fußball. Nach dem ersten Titel hat er ihn verstanden  - und bemerkt Vatergefühle bei sich.</description>
+                <link>https://www.n-tv.de/sport/fussball/Thomas-Mueller-zerlegt-im-Triumph-die-MLS-id31663058.html</link>
+                <guid>https://www.n-tv.de/sport/fussball/Thomas-Mueller-zerlegt-im-Triumph-die-MLS-id31663058.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 19 Dec 2026 18:47:00 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31663121/1797671563/Img_4_3/250/2026-12-19T024405Z_1361778745_MT1USATODAY30624863_RTRMADP_3_MLS-MLS-CUP-NEW-ENGLAND-REVOLUTION-AT-VANCOUVER-WHITECAPS-FC.jpg" width="250" height="188" align="left" />Vor zwei Jahren kommt Thomas Müller nach Kanada und weiß eigentlich nichts über den nordamerikanischen Fußball. Nach dem ersten Titel hat er ihn verstanden  - und bemerkt Vatergefühle bei sich.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31663121/1797671563/Img_4_3/250/2026-12-19T024405Z_1361778745_MT1USATODAY30624863_RTRMADP_3_MLS-MLS-CUP-NEW-ENGLAND-REVOLUTION-AT-VANCOUVER-WHITECAPS-FC.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Erster EM-Titel überhaupt winkt: Jetzt muss der Triumph her: DHB-Frauen &quot;sind noch nicht fertig&quot;</title>
+                <description>Deutschland ist eine große Handball-Nation: Die Klubs holen Titel um Titel, die Übertragungen verfolgen Millionen. Doch vor allem beim Frauen-Nationalteam bleiben die Triumphe aus. Das soll sich jetzt ändern. Das DHB-Team brennt auf EM-Gold - und ist fest entschlossen.</description>
+                <link>https://www.n-tv.de/sport/handball/Jetzt-muss-der-Triumph-her-DHB-Frauen-sind-noch-nicht-fertig-id31663067.html</link>
+                <guid>https://www.n-tv.de/sport/handball/Jetzt-muss-der-Triumph-her-DHB-Frauen-sind-noch-nicht-fertig-id31663067.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 19 Dec 2026 08:35:54 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31663085/1797668293/Img_4_3/250/imago1087304650h.jpg" width="250" height="188" align="left" />Deutschland ist eine große Handball-Nation: Die Klubs holen Titel um Titel, die Übertragungen verfolgen Millionen. Doch vor allem beim Frauen-Nationalteam bleiben die Triumphe aus. Das soll sich jetzt ändern. Das DHB-Team brennt auf EM-Gold - und ist fest entschlossen.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31663085/1797668293/Img_4_3/250/imago1087304650h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>&quot;Werde nicht jede Woche sagen&quot;: Trainer Kompany findet große Worte zum FC Bayern</title>
+                <description>Der FC Bayern hat 2026 sehr viel gewonnen - aber auch heftige Rückschläge erlebt. Trainer Vincent Kompany wird nach dem letzten Spiel persönlich. Er erinnert daran, was den deutschen Fußball-Rekordmeister für ihn ausmacht.</description>
+                <link>https://www.n-tv.de/sport/fussball/Trainer-Kompany-findet-grosse-Worte-zum-FC-Bayern-id31662961.html</link>
+                <guid>https://www.n-tv.de/sport/fussball/Trainer-Kompany-findet-grosse-Worte-zum-FC-Bayern-id31662961.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 19 Dec 2026 06:20:19 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31662959/1797660679/Img_4_3/250/640162996.jpg" width="250" height="188" align="left" />Der FC Bayern hat 2026 sehr viel gewonnen - aber auch heftige Rückschläge erlebt. Trainer Vincent Kompany wird nach dem letzten Spiel persönlich. Er erinnert daran, was den deutschen Fußball-Rekordmeister für ihn ausmacht.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31662959/1797660679/Img_4_3/250/640162996.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Hunderte Schüler betroffen: Elternrat fordert nach Zeugnispanne in Niedersachsen Entschädigungen</title>
+                <description>Jahrelang bleiben Fehler bei der Vergabe von Zeugnissen in Niedersachsen unentdeckt - mit schwerwiegenden Folgen für Betroffene. Nach der Entdeckung weiterer Fehler steigt der Druck auf das Kultusministerium - Elternvertreter fordern Entschädigungen.</description>
+                <link>https://www.n-tv.de/panorama/Elternrat-fordert-nach-Zeugnispanne-in-Niedersachsen-Entschaedigungen-id31663720.html</link>
+                <guid>https://www.n-tv.de/panorama/Elternrat-fordert-nach-Zeugnispanne-in-Niedersachsen-Entschaedigungen-id31663720.html</guid>
+                <category>Panorama</category>
+                <pubDate>Sat, 19 Dec 2026 15:19:29 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31170239/1797693168/Img_4_3/250/50313390.jpg" width="250" height="188" align="left" />Jahrelang bleiben Fehler bei der Vergabe von Zeugnissen in Niedersachsen unentdeckt - mit schwerwiegenden Folgen für Betroffene. Nach der Entdeckung weiterer Fehler steigt der Druck auf das Kultusministerium - Elternvertreter fordern Entschädigungen.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31170239/1797693168/Img_4_3/250/50313390.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Trotz Kritik an KI-Plänen: US-Luftfahrtbehörde will Fluglotsen durch Algorithmen ersetzen</title>
+                <description>Die US-Flugsicherung will Künstliche Intelligenz ans Steuer lassen: Hoch über den Wolken sollen Algorithmen Flugzeuge lotsen, Menschen greifen demnach nur im Notfall ein. Kritiker schlagen Alarm.</description>
+                <link>https://www.n-tv.de/panorama/US-Luftfahrtbehoerde-will-Fluglotsen-durch-Algorithmen-ersetzen-id31663631.html</link>
+                <guid>https://www.n-tv.de/panorama/US-Luftfahrtbehoerde-will-Fluglotsen-durch-Algorithmen-ersetzen-id31663631.html</guid>
+                <category>Panorama</category>
+                <pubDate>Sat, 19 Dec 2026 14:43:40 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31663648/1797691415/Img_4_3/250/219502499.jpg" width="250" height="188" align="left" />Die US-Flugsicherung will Künstliche Intelligenz ans Steuer lassen: Hoch über den Wolken sollen Algorithmen Flugzeuge lotsen, Menschen greifen demnach nur im Notfall ein. Kritiker schlagen Alarm.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31663648/1797691415/Img_4_3/250/219502499.jpg" length="12555" type="image/jpeg" />
+            </item>
+    </channel>
+    </rss>
