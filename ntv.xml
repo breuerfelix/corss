@@ -1,0 +1,519 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+    <rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:spotify="http://www.spotify.com/ns/rss" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+        <channel>
+        	<atom:link href="" rel="self" type="application/rss+xml" />
+        	<title>n-tv.de - Startseite</title>
+        	<link>https://www.n-tv.de/</link>
+            <language>de-de</language>
+            <copyright>n-tv Nachrichtenfernsehen GmbH. RSS Meldungen dürfen nur unverändert wiedergegeben und ausschließlich online verwendet werden. Die eingeräumten Nutzungsrechte beinhalten ausdrücklich nicht das Recht zur Weitergabe an Dritte. Insbesondere ist es nicht gestattet, die Daten auf öffentlichen Screens oder zum Download anzubieten - weder kostenlos noch kostenpflichtig.</copyright>
+            <description>n-tv.de, Nachrichten seriös, schnell und kompetent. Artikel und Videos aus Politik, Wirtschaft, Börse, Sport und aller Welt.</description>
+            <lastBuildDate>Sat, 26 Dec 2026 15:11:26 +0100</lastBuildDate>
+            <ttl>5</ttl>
+            <image>
+                <url>https://www.n-tv.de/stat/rss/head_logo.png</url>
+                <title>n-tv.de - Startseite</title>
+                <link>https://www.n-tv.de/</link>
+            </image>
+           
+            <item>
+                <title>Heiligabend an der Front: &quot;Übrigens, frohe Weihnachten&quot;, sagte Sergey - jetzt ist er tot.</title>
+                <description>Was bedeutet das Weihnachtfest, wenn man Heiligabend Soldaten beibringt, an der Front möglichst lange zu  überleben? Ein deutscher Sanitäter hat seine Gedanken für n-tv.de notiert: &quot;Es fühlt sich fast falsch an, dazustehen und sich einzugestehen, wie schön es gerade um uns herum ist.&quot;</description>
+                <link>https://www.n-tv.de/politik/Uebrigens-frohe-Weihnachten-sagte-Sergey-jetzt-ist-er-tot-id31679758.html</link>
+                <guid>https://www.n-tv.de/politik/Uebrigens-frohe-Weihnachten-sagte-Sergey-jetzt-ist-er-tot-id31679758.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 26 Dec 2026 12:26:55 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31679972/1798286671/Img_4_3/250/imago0844832407h.jpg" width="250" height="188" align="left" />Was bedeutet das Weihnachtfest, wenn man Heiligabend Soldaten beibringt, an der Front möglichst lange zu  überleben? Ein deutscher Sanitäter hat seine Gedanken für n-tv.de notiert: "Es fühlt sich fast falsch an, dazustehen und sich einzugestehen, wie schön es gerade um uns herum ist."]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31679972/1798286671/Img_4_3/250/imago0844832407h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Meinungsforschung in der Ukraine: &quot;65 Prozent der Ukrainer schätzen sich als glücklich ein&quot;</title>
+                <description>Für die Ukrainer gibt es wenig Gründe, auf ein Ende des Kriegs zu hoffen. Trotzdem zeigt sich ein hoher Anteil von ihnen optimistisch, gibt sogar an, glücklich zu sein. Woher das kommt, erklärt Anton Hruschezkyj, einer der führenden Meinungsforscher der Ukraine.</description>
+                <link>https://www.n-tv.de/politik/65-Prozent-der-Ukrainer-schaetzen-sich-als-gluecklich-ein-id31667611.html</link>
+                <guid>https://www.n-tv.de/politik/65-Prozent-der-Ukrainer-schaetzen-sich-als-gluecklich-ein-id31667611.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 26 Dec 2026 08:27:34 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31667695/1797852336/Img_4_3/250/638236135.jpg" width="250" height="188" align="left" />Für die Ukrainer gibt es wenig Gründe, auf ein Ende des Kriegs zu hoffen. Trotzdem zeigt sich ein hoher Anteil von ihnen optimistisch, gibt sogar an, glücklich zu sein. Woher das kommt, erklärt Anton Hruschezkyj, einer der führenden Meinungsforscher der Ukraine.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31667695/1797852336/Img_4_3/250/638236135.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Wieduwilts Woche: Was gegen die AfD hilft: Probier&apos;s mal mit Gmögigkeit</title>
+                <description>Zum Weihnachtsfest demonstriert die Regierung, dass sie sich nicht auf eine Strategie gegen die AfD einigen kann. Sie sollte die Feiertage nutzen, um eine zu finden - denn die nächste Bundestagswahl könnte schneller kommen als gedacht.</description>
+                <link>https://www.n-tv.de/politik/Was-gegen-die-AfD-hilft-Probier-s-mal-mit-Gmoegigkeit-id31675776.html</link>
+                <guid>https://www.n-tv.de/politik/Was-gegen-die-AfD-hilft-Probier-s-mal-mit-Gmoegigkeit-id31675776.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 26 Dec 2026 06:30:51 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31675775/1798035575/Img_4_3/250/625735360.jpg" width="250" height="188" align="left" />Zum Weihnachtsfest demonstriert die Regierung, dass sie sich nicht auf eine Strategie gegen die AfD einigen kann. Sie sollte die Feiertage nutzen, um eine zu finden - denn die nächste Bundestagswahl könnte schneller kommen als gedacht.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31675775/1798035575/Img_4_3/250/625735360.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Krebspille verdoppelt Lebenszeit: Die spektakulärsten Durchbrüche der Wissenschaft 2026</title>
+                <description>Eine Künstliche Intelligenz löst ein Jahrhunderträtsel der Mathematik, erstmals seit 1972 fliegen Menschen wieder zum Mond. Das Wissenschaftsjahr 2026 kann wieder eine Reihe von erstmaligen Errungenschaften verzeichnen. Ein Erfolg bleibt dabei selbst für Experten mysteriös.</description>
+                <link>https://www.n-tv.de/wissen/Die-spektakulaersten-Durchbrueche-der-Wissenschaft-2026-id31675701.html</link>
+                <guid>https://www.n-tv.de/wissen/Die-spektakulaersten-Durchbrueche-der-Wissenschaft-2026-id31675701.html</guid>
+                <category>Wissen</category>
+                <pubDate>Sat, 26 Dec 2026 11:23:01 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/30711699/1776155043/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Eine Künstliche Intelligenz löst ein Jahrhunderträtsel der Mathematik, erstmals seit 1972 fliegen Menschen wieder zum Mond. Das Wissenschaftsjahr 2026 kann wieder eine Reihe von erstmaligen Errungenschaften verzeichnen. Ein Erfolg bleibt dabei selbst für Experten mysteriös.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/30711699/1776155043/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Täter flüchten in Bademänteln: Mann in beliebter Brandenburger Therme niedergeschossen</title>
+                <description>Am ersten Weihnachtsfeiertag werden die Besucher einer Therme im brandenburgischen Bad Saarow Zeugen eines brutalen Verbrechens: Am späten Abend schießen mehrere Männer einen 25-Jährigen nieder und flüchten. Eine Mordkommission ermittelt.</description>
+                <link>https://www.n-tv.de/panorama/Mann-in-beliebter-Brandenburger-Therme-niedergeschossen-id31679803.html</link>
+                <guid>https://www.n-tv.de/panorama/Mann-in-beliebter-Brandenburger-Therme-niedergeschossen-id31679803.html</guid>
+                <category>Panorama</category>
+                <pubDate>Sat, 26 Dec 2026 14:26:58 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31679777/1798280145/Img_4_3/250/imago0054830339h.jpg" width="250" height="188" align="left" />Am ersten Weihnachtsfeiertag werden die Besucher einer Therme im brandenburgischen Bad Saarow Zeugen eines brutalen Verbrechens: Am späten Abend schießen mehrere Männer einen 25-Jährigen nieder und flüchten. Eine Mordkommission ermittelt.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31679777/1798280145/Img_4_3/250/imago0054830339h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Aufholjagd ohne eigene Chips: Wo Europa im KI-Rennen wirklich noch eine Chance hat</title>
+                <description>Im globalen KI-Rennen droht Europa zwischen den USA und China zerrieben zu werden. Eine neue Industrie-Allianz soll das ändern. Doch wie viel Unabhängigkeit ist ohne eigene Hochleistungs-Chips möglich? Expertin Nicole Lemke erklärt, wo der Kontinent punkten kann - und welchen Fehler er vermeiden muss.</description>
+                <link>https://www.n-tv.de/wirtschaft/Wo-Europa-im-KI-Rennen-wirklich-noch-eine-Chance-hat-id31637053.html</link>
+                <guid>https://www.n-tv.de/wirtschaft/Wo-Europa-im-KI-Rennen-wirklich-noch-eine-Chance-hat-id31637053.html</guid>
+                <category>Wirtschaft</category>
+                <pubDate>Sat, 26 Dec 2026 13:20:37 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31643001/1797245069/Img_4_3/250/601252055.jpg" width="250" height="188" align="left" />Im globalen KI-Rennen droht Europa zwischen den USA und China zerrieben zu werden. Eine neue Industrie-Allianz soll das ändern. Doch wie viel Unabhängigkeit ist ohne eigene Hochleistungs-Chips möglich? Expertin Nicole Lemke erklärt, wo der Kontinent punkten kann - und welchen Fehler er vermeiden muss.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31643001/1797245069/Img_4_3/250/601252055.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Spürbar teurer als Verbrenner: E-Auto-Nachfrage lässt Preise deutlich steigen</title>
+                <description>Elektroautos sind im Schnitt teurer als Verbrenner. Doch die Preisschere hat sich in den vergangenen Jahren langsam geschlossen. 2026 bildet allerdings eine Ausnahme: Im Dezember sind E-Autos gegenüber Verbrennern viel teurer als im Vorjahr. Das hängt auch mit ihrem Erfolg zusammen.</description>
+                <link>https://www.n-tv.de/wirtschaft/E-Auto-Nachfrage-laesst-Preise-deutlich-steigen-id31679964.html</link>
+                <guid>https://www.n-tv.de/wirtschaft/E-Auto-Nachfrage-laesst-Preise-deutlich-steigen-id31679964.html</guid>
+                <category>Wirtschaft</category>
+                <pubDate>Sat, 26 Dec 2026 13:28:11 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31679986/1798286961/Img_4_3/250/639781972.jpg" width="250" height="188" align="left" />Elektroautos sind im Schnitt teurer als Verbrenner. Doch die Preisschere hat sich in den vergangenen Jahren langsam geschlossen. 2026 bildet allerdings eine Ausnahme: Im Dezember sind E-Autos gegenüber Verbrennern viel teurer als im Vorjahr. Das hängt auch mit ihrem Erfolg zusammen.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31679986/1798286961/Img_4_3/250/639781972.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Jahrhundertspiel in Mexiko: Als Thomas Tuchel und England die Bestie bezwangen</title>
+                <description>Ein Unwetter, eine Stunde Verspätung, 80.000 Mexikaner, ein Platzverweis und ein deutscher Trainer: England gewinnt im Aztekenstadion 3:2. Die Three Lions ringen die Bestie nieder. Wie aus einem Achtelfinale das Spiel des Jahres wurde, an das man sich noch lange erinnern wird.</description>
+                <link>https://www.n-tv.de/sport/fussball/Als-Thomas-Tuchel-und-England-die-Bestie-bezwangen-id31656497.html</link>
+                <guid>https://www.n-tv.de/sport/fussball/Als-Thomas-Tuchel-und-England-die-Bestie-bezwangen-id31656497.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 26 Dec 2026 08:24:59 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31656374/1797514276/Img_4_3/250/imago1079285187h.jpg" width="250" height="188" align="left" />Ein Unwetter, eine Stunde Verspätung, 80.000 Mexikaner, ein Platzverweis und ein deutscher Trainer: England gewinnt im Aztekenstadion 3:2. Die Three Lions ringen die Bestie nieder. Wie aus einem Achtelfinale das Spiel des Jahres wurde, an das man sich noch lange erinnern wird.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31656374/1797514276/Img_4_3/250/imago1079285187h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Harro Remmert ist tot: Trauer um einen der Größten des Galopprennsports</title>
+                <description>Harro Remmert war als Jockey erfolgreich und prägte den deutschen Galopprennsport. Nach einem schweren Rennunfall begann er seine Karriere als Trainer, wurde zum Vorbild und war ebenso erfolgreich wie zuvor. Jetzt ist er im Alter von 83 Jahren gestorben.</description>
+                <link>https://www.n-tv.de/sport/Trauer-um-einen-der-Groessten-des-Galopprennsports-id31679815.html</link>
+                <guid>https://www.n-tv.de/sport/Trauer-um-einen-der-Groessten-des-Galopprennsports-id31679815.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 26 Dec 2026 11:05:32 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31679828/1798281577/Img_4_3/250/imago1067728492h.jpg" width="250" height="188" align="left" />Harro Remmert war als Jockey erfolgreich und prägte den deutschen Galopprennsport. Nach einem schweren Rennunfall begann er seine Karriere als Trainer, wurde zum Vorbild und war ebenso erfolgreich wie zuvor. Jetzt ist er im Alter von 83 Jahren gestorben.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31679828/1798281577/Img_4_3/250/imago1067728492h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Hohe Lawinengefahr: Schneefall schneidet Orte in Tirol von Außenwelt ab</title>
+                <description>In Österreich schneiden extreme Schneefälle mehrere Orte in Tirol von der Außenwelt ab und lösen in Oberösterreich Lawinen aus. Am Dachstein werden Vater und Sohn verschüttet, kommen aber mit leichten Verletzungen davon.</description>
+                <link>https://www.n-tv.de/panorama/Schneefall-schneidet-Orte-in-Tirol-von-Aussenwelt-ab-id31679520.html</link>
+                <guid>https://www.n-tv.de/panorama/Schneefall-schneidet-Orte-in-Tirol-von-Aussenwelt-ab-id31679520.html</guid>
+                <category>Panorama</category>
+                <pubDate>Sat, 26 Dec 2026 04:38:37 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31679521/1798259818/Img_4_3/250/641206198.jpg" width="250" height="188" align="left" />In Österreich schneiden extreme Schneefälle mehrere Orte in Tirol von der Außenwelt ab und lösen in Oberösterreich Lawinen aus. Am Dachstein werden Vater und Sohn verschüttet, kommen aber mit leichten Verletzungen davon.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31679521/1798259818/Img_4_3/250/641206198.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Überfall auf Trenton 1776: Mit einem Angriff an Weihnachten rettete George Washington seine Armee</title>
+                <description>Ende 1776 scheint der Unabhängigkeitskrieg für die Amerikaner verloren, die Kontinentalarmee der rebellierenden Kolonien steht vor dem Zerfall. Doch in einer eisigen Winternacht setzt Oberbefehlshaber George Washington über den Delaware und fügt den gefürchteten Hessen eine schwere Niederlage zu.</description>
+                <link>https://www.n-tv.de/politik/Mit-einem-Angriff-an-Weihnachten-rettete-George-Washington-seine-Armee-id31600343.html</link>
+                <guid>https://www.n-tv.de/politik/Mit-einem-Angriff-an-Weihnachten-rettete-George-Washington-seine-Armee-id31600343.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 26 Dec 2026 09:48:17 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31600345/1796159258/Img_4_3/250/imago0441495295h.jpg" width="250" height="188" align="left" />Ende 1776 scheint der Unabhängigkeitskrieg für die Amerikaner verloren, die Kontinentalarmee der rebellierenden Kolonien steht vor dem Zerfall. Doch in einer eisigen Winternacht setzt Oberbefehlshaber George Washington über den Delaware und fügt den gefürchteten Hessen eine schwere Niederlage zu.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31600345/1796159258/Img_4_3/250/imago0441495295h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Bears und Bills triumphieren: Allmachtsfantasien, Rache, Mega-Patzer: So kapert die NFL Weihnachten</title>
+                <description>An Weihnachten geht es in der NFL nicht besinnlich zu: Stattdessen wird Kohle gescheffelt und feinstes Drama-Football produziert. Es geht schließlich um die Playoffs - und eine globale Machtübernahme.</description>
+                <link>https://www.n-tv.de/sport/Allmachtsfantasien-Rache-Mega-Patzer-So-kapert-die-NFL-Weihnachten-id31679399.html</link>
+                <guid>https://www.n-tv.de/sport/Allmachtsfantasien-Rache-Mega-Patzer-So-kapert-die-NFL-Weihnachten-id31679399.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 26 Dec 2026 06:31:27 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31679401/1798247612/Img_4_3/250/641210380.jpg" width="250" height="188" align="left" />An Weihnachten geht es in der NFL nicht besinnlich zu: Stattdessen wird Kohle gescheffelt und feinstes Drama-Football produziert. Es geht schließlich um die Playoffs - und eine globale Machtübernahme.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31679401/1798247612/Img_4_3/250/641210380.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Liverpools Problemkind Elliott: Englands U21-Superstar geht im Leih-Desaster unter</title>
+                <description>Die glitzernde Fußballwelt ist für Harvey Elliott schon ganz nah, doch dann biegt er falsch ab - und ist nun weiter weg denn je. Vom gefeierten U21-Star zum Bankdrücker, der nur noch weg will von seinem Leihklub FC Valencia.</description>
+                <link>https://www.n-tv.de/sport/fussball/Englands-U21-Superstar-geht-im-Leih-Desaster-unter-id31679764.html</link>
+                <guid>https://www.n-tv.de/sport/fussball/Englands-U21-Superstar-geht-im-Leih-Desaster-unter-id31679764.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 26 Dec 2026 10:14:09 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31679765/1798279155/Img_4_3/250/640283989.jpg" width="250" height="188" align="left" />Die glitzernde Fußballwelt ist für Harvey Elliott schon ganz nah, doch dann biegt er falsch ab - und ist nun weiter weg denn je. Vom gefeierten U21-Star zum Bankdrücker, der nur noch weg will von seinem Leihklub FC Valencia.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31679765/1798279155/Img_4_3/250/640283989.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Topstars weit abgeschlagen: Tadej Pogacar ist Europas Sportler des Jahres</title>
+                <description>Sein fünfter Tour-de-France-Sieg bringt Tadej Pogacar die erste Ehrung als Europas Sportler des Jahres. Der Slowene distanziert diverse Superstars des europäischen Sports deutlich.</description>
+                <link>https://www.n-tv.de/sport/Tadej-Pogacar-ist-Europas-Sportler-des-Jahres-id31679978.html</link>
+                <guid>https://www.n-tv.de/sport/Tadej-Pogacar-ist-Europas-Sportler-des-Jahres-id31679978.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 26 Dec 2026 14:02:59 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31085631/1798294296/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Sein fünfter Tour-de-France-Sieg bringt Tadej Pogacar die erste Ehrung als Europas Sportler des Jahres. Der Slowene distanziert diverse Superstars des europäischen Sports deutlich.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31085631/1798294296/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Neue Schocknachricht: Patrice Aminati steht Gehirn-OP bevor</title>
+                <description>Patrice Aminati kämpft seit Jahren gegen den Krebs. Nun haben sich neue Metastasen gebildet. Ihre Ärzte planen schwere Eingriffe.</description>
+                <link>https://www.n-tv.de/leute/Patrice-Aminati-steht-Gehirn-OP-bevor-id31680156.html</link>
+                <guid>https://www.n-tv.de/leute/Patrice-Aminati-steht-Gehirn-OP-bevor-id31680156.html</guid>
+                <category>Unterhaltung</category>
+                <pubDate>Sat, 26 Dec 2026 14:26:21 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31680173/1798293321/Img_4_3/250/635683765.jpg" width="250" height="188" align="left" />Patrice Aminati kämpft seit Jahren gegen den Krebs. Nun haben sich neue Metastasen gebildet. Ihre Ärzte planen schwere Eingriffe.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31680173/1798293321/Img_4_3/250/635683765.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Anleihen, Bitcoin und Gold: Was Anleger 2027 erwartet</title>
+                <description>Gold hat auch in diesem Jahr überzeugt, Bitcoin dagegen nicht. Und in den USA wollen die Zinsen nicht sinken, was die Kurse der Staatsanleihen belastet. Vier Finanzexperten sagen, wie sich Anleger in diesem Umfeld positionieren sollten.</description>
+                <link>https://www.n-tv.de/ratgeber/Was-Anleger-2027-erwartet-id31606964.html</link>
+                <guid>https://www.n-tv.de/ratgeber/Was-Anleger-2027-erwartet-id31606964.html</guid>
+                <category>Ratgeber</category>
+                <pubDate>Sat, 26 Dec 2026 07:54:47 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/3788335/1353363193/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Gold hat auch in diesem Jahr überzeugt, Bitcoin dagegen nicht. Und in den USA wollen die Zinsen nicht sinken, was die Kurse der Staatsanleihen belastet. Vier Finanzexperten sagen, wie sich Anleger in diesem Umfeld positionieren sollten.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/3788335/1353363193/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Angriff auf karibische Insel?: US-Kriegsschiff vor Kuba gesichtet</title>
+                <description>Im Januar greifen die USA Venezuela an und nehmen Präsident Maduro fest. Seither droht US-Präsident Trump auch mit einem Angriff auf Kuba. Nun filmen Urlauber ein US-Kriegsschiff vor der Küste der Karibikinsel.</description>
+                <link>https://www.n-tv.de/politik/US-Invasion-auf-Kuba-Kriegsschiff-vor-der-Kueste-gesichtet-id31679584.html</link>
+                <guid>https://www.n-tv.de/politik/US-Invasion-auf-Kuba-Kriegsschiff-vor-der-Kueste-gesichtet-id31679584.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 26 Dec 2026 07:10:58 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31679594/1798267645/Img_4_3/250/imago0833448842h.jpg" width="250" height="188" align="left" />Im Januar greifen die USA Venezuela an und nehmen Präsident Maduro fest. Seither droht US-Präsident Trump auch mit einem Angriff auf Kuba. Nun filmen Urlauber ein US-Kriegsschiff vor der Küste der Karibikinsel.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31679594/1798267645/Img_4_3/250/imago0833448842h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>&quot;Katastrophales Szenario&quot;: Melnyk: AfD würde Putins Truppen in Berlin mit Blumen empfangen</title>
+                <description>Für Andrij Melnyk gleicht ein Machtgewinn der AfD einem Albtraum. Der UN-Botschafter der Ukraine sieht die Partei als Moskaus verlängerten Arm in Deutschland. Auch eine finanzielle Verbindung schließt der Diplomat nicht aus.</description>
+                <link>https://www.n-tv.de/politik/Melnyk-AfD-wuerde-Putins-Truppen-in-Berlin-mit-Blumen-empfangen-id31679277.html</link>
+                <guid>https://www.n-tv.de/politik/Melnyk-AfD-wuerde-Putins-Truppen-in-Berlin-mit-Blumen-empfangen-id31679277.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 26 Dec 2026 02:04:59 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31679305/1798227696/Img_4_3/250/593333939.jpg" width="250" height="188" align="left" />Für Andrij Melnyk gleicht ein Machtgewinn der AfD einem Albtraum. Der UN-Botschafter der Ukraine sieht die Partei als Moskaus verlängerten Arm in Deutschland. Auch eine finanzielle Verbindung schließt der Diplomat nicht aus.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31679305/1798227696/Img_4_3/250/593333939.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Bedeutung nimmt weiter zu: Iris-T aus Deutschland ist &quot;nicht nur eine Waffe&quot;</title>
+                <description>Seit über vier Jahren setzt die Ukraine von Deutschland gelieferte Iris-T-Flugabwehrsysteme des baden-württembergischen Herstellers Diehl Defence ein. In diesem Monat ist ein weiteres Exemplar hinzugekommen, genau wie zusätzliche Flugabwehrraketen. Auch in Europa finden sich immer mehr Abnehmer.</description>
+                <link>https://www.n-tv.de/politik/Iris-T-aus-Deutschland-ist-nicht-nur-eine-Waffe-id31669224.html</link>
+                <guid>https://www.n-tv.de/politik/Iris-T-aus-Deutschland-ist-nicht-nur-eine-Waffe-id31669224.html</guid>
+                <category>Politik</category>
+                <pubDate>Fri, 25 Dec 2026 19:00:45 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31669767/1798226309/Img_4_3/250/Iris-T-2.jpg" width="250" height="188" align="left" />Seit über vier Jahren setzt die Ukraine von Deutschland gelieferte Iris-T-Flugabwehrsysteme des baden-württembergischen Herstellers Diehl Defence ein. In diesem Monat ist ein weiteres Exemplar hinzugekommen, genau wie zusätzliche Flugabwehrraketen. Auch in Europa finden sich immer mehr Abnehmer.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31669767/1798226309/Img_4_3/250/Iris-T-2.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>&quot;Fußnote in der Geschichte&quot;: Der Apple-Gründer, der für 2300 Dollar ging</title>
+                <description>Ron Wayne ist neben Steve Jobs und Steve Wozniak der dritte Gründer von Apple. Nach wenigen Tagen stieg er wieder aus – eine Entscheidung, die ihn für den Rest seines Lebens begleitet. Doch Wayne besteht  darauf, alles richtig gemacht zu haben.</description>
+                <link>https://www.n-tv.de/wirtschaft/Der-Apple-Gruender-der-fuer-2300-Dollar-ging-id31635209.html</link>
+                <guid>https://www.n-tv.de/wirtschaft/Der-Apple-Gruender-der-fuer-2300-Dollar-ging-id31635209.html</guid>
+                <category>Wirtschaft</category>
+                <pubDate>Fri, 25 Dec 2026 18:53:15 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31567230/1795439092/Img_4_3/250/imago787995216.jpg" width="250" height="188" align="left" />Ron Wayne ist neben Steve Jobs und Steve Wozniak der dritte Gründer von Apple. Nach wenigen Tagen stieg er wieder aus – eine Entscheidung, die ihn für den Rest seines Lebens begleitet. Doch Wayne besteht  darauf, alles richtig gemacht zu haben.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31567230/1795439092/Img_4_3/250/imago787995216.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Wege aus der Nachtleben-Krise: &quot;20 bis 30 Prozent der Clubs stehen ganz kurz vor dem Aus&quot;</title>
+                <description>Das Nachtleben ist im steten Wandel. Viele Discos und Clubs rafft es dahin, sie schließen für immer. Ein Insider benennt drei Gründe und zeigt auf, welche Formate Zukunft haben könnten. Acht Sachsen bieten den Locations eine konkrete Chance.</description>
+                <link>https://www.n-tv.de/panorama/20-bis-30-Prozent-der-Clubs-stehen-ganz-kurz-vor-dem-Aus-id31655929.html</link>
+                <guid>https://www.n-tv.de/panorama/20-bis-30-Prozent-der-Clubs-stehen-ganz-kurz-vor-dem-Aus-id31655929.html</guid>
+                <category>Panorama</category>
+                <pubDate>Sat, 26 Dec 2026 09:47:09 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31655913/1797515570/Img_4_3/250/Airwaves-Open-Air-2024-223.jpg" width="250" height="188" align="left" />Das Nachtleben ist im steten Wandel. Viele Discos und Clubs rafft es dahin, sie schließen für immer. Ein Insider benennt drei Gründe und zeigt auf, welche Formate Zukunft haben könnten. Acht Sachsen bieten den Locations eine konkrete Chance.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31655913/1797515570/Img_4_3/250/Airwaves-Open-Air-2024-223.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Bisher stärkstes Cabrio : Der Bentley Continental GTC ist kultiviert, schnell und teuer </title>
+                <description>Ein Bentley-Cabrio gefällig? Mit V8 und allem Schnickschnack? Wie wäre es mit einem Continental GTC Mulliner? Aber Achtung! Es ist ein Hybrid. Dafür mit richtig viel Power und Sound. ntv.de hat den luftigen wie rasanten Briten gefahren. </description>
+                <link>https://www.n-tv.de/auto/Der-Bentley-Continental-GTC-ist-kultiviert-schnell-und-teuer-id31674285.html</link>
+                <guid>https://www.n-tv.de/auto/Der-Bentley-Continental-GTC-ist-kultiviert-schnell-und-teuer-id31674285.html</guid>
+                <category>Auto</category>
+                <pubDate>Sat, 26 Dec 2026 11:20:45 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31674301/1798013755/Img_4_3/250/Bentley_Conti_GTC_Mull_VO.jpg" width="250" height="188" align="left" />Ein Bentley-Cabrio gefällig? Mit V8 und allem Schnickschnack? Wie wäre es mit einem Continental GTC Mulliner? Aber Achtung! Es ist ein Hybrid. Dafür mit richtig viel Power und Sound. ntv.de hat den luftigen wie rasanten Briten gefahren. ]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31674301/1798013755/Img_4_3/250/Bentley_Conti_GTC_Mull_VO.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Krimi wie ein gutes Mischbrot: Beim Kölner &quot;Tatort&quot; ist diesmal richtig was gebacken</title>
+                <description>Ein Toter in der Backstube, leere Kassen und kaputte Familien. Die Kölner Kommissare Ballauf und Schenk treffen &quot;Die guten Leute&quot;. Ein &quot;Tatort&quot; zwischen Backofen und Brötchenteig.</description>
+                <link>https://www.n-tv.de/leute/tv/Beim-Koelner-Tatort-ist-diesmal-richtig-was-gebacken-id31667701.html</link>
+                <guid>https://www.n-tv.de/leute/tv/Beim-Koelner-Tatort-ist-diesmal-richtig-was-gebacken-id31667701.html</guid>
+                <category>Unterhaltung</category>
+                <pubDate>Sat, 26 Dec 2026 07:55:54 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31667690/1797852260/Img_4_3/250/Tatort_Die_guten_Leute_2.jpg" width="250" height="188" align="left" />Ein Toter in der Backstube, leere Kassen und kaputte Familien. Die Kölner Kommissare Ballauf und Schenk treffen "Die guten Leute". Ein "Tatort" zwischen Backofen und Brötchenteig.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31667690/1797852260/Img_4_3/250/Tatort_Die_guten_Leute_2.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Kalte Progression ein Problem: SPD-Ministerpräsident Lies gibt Söder bei Steuerentlastung recht</title>
+                <description>Die Bundesregierung ist angetreten, um die Bürger zu entlasten. Beim Ausgleich der Kalten Progression, den unter anderem Ministerpräsident Söder fordert, mauert sie jedoch. Niedersachsens Landeschef Lies springt nun dem Bayern bei - allerdings stellt er eine Bedingung.</description>
+                <link>https://www.n-tv.de/wirtschaft/SPD-Ministerpraesident-Lies-gibt-Soeder-bei-Steuerentlastung-recht-id31679624.html</link>
+                <guid>https://www.n-tv.de/wirtschaft/SPD-Ministerpraesident-Lies-gibt-Soeder-bei-Steuerentlastung-recht-id31679624.html</guid>
+                <category>Wirtschaft</category>
+                <pubDate>Sat, 26 Dec 2026 08:56:26 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31679640/1798270725/Img_4_3/250/565984922.jpg" width="250" height="188" align="left" />Die Bundesregierung ist angetreten, um die Bürger zu entlasten. Beim Ausgleich der Kalten Progression, den unter anderem Ministerpräsident Söder fordert, mauert sie jedoch. Niedersachsens Landeschef Lies springt nun dem Bayern bei - allerdings stellt er eine Bedingung.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31679640/1798270725/Img_4_3/250/565984922.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Jeder zweite Infizierte stirbt: Ebola-Epidemie im Kongo tötet 7000 Menschen</title>
+                <description>Die derzeitige Ebola-Epidemie kursiert im Kongo schon seit mehr als einem halben Jahr. Die Zahl der dokumentierten Infektionen erreicht mittlerweile den Wert von rund 14.000. Jeder Zweite davon überlebt dies nicht. Nur ein Ausbruch war bisher schlimmer als der aktuelle.</description>
+                <link>https://www.n-tv.de/panorama/Ebola-Epidemie-im-Kongo-toetet-7000-Menschen-id31679836.html</link>
+                <guid>https://www.n-tv.de/panorama/Ebola-Epidemie-im-Kongo-toetet-7000-Menschen-id31679836.html</guid>
+                <category>Panorama</category>
+                <pubDate>Sat, 26 Dec 2026 13:29:50 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31679835/1798281854/Img_4_3/250/614303131.jpg" width="250" height="188" align="left" />Die derzeitige Ebola-Epidemie kursiert im Kongo schon seit mehr als einem halben Jahr. Die Zahl der dokumentierten Infektionen erreicht mittlerweile den Wert von rund 14.000. Jeder Zweite davon überlebt dies nicht. Nur ein Ausbruch war bisher schlimmer als der aktuelle.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31679835/1798281854/Img_4_3/250/614303131.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Monatelang im All: Chinesischer Raumfahrer bricht neuen Rekord</title>
+                <description>Kosmische Strahlung, Muskelschwund, Brüchige Knochen: Ein Aufenthalt im All birgt große Risiken für Astronauten. China testet mit dem Astronauten Zhu Yangzhu,  wie lange der menschliche Körper das aushalten kann.</description>
+                <link>https://www.n-tv.de/wissen/Chinesischer-Raumfahrer-bricht-neuen-Rekord-id31679720.html</link>
+                <guid>https://www.n-tv.de/wissen/Chinesischer-Raumfahrer-bricht-neuen-Rekord-id31679720.html</guid>
+                <category>Wissen</category>
+                <pubDate>Sat, 26 Dec 2026 10:37:58 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31679727/1798276390/Img_4_3/250/442795651.jpg" width="250" height="188" align="left" />Kosmische Strahlung, Muskelschwund, Brüchige Knochen: Ein Aufenthalt im All birgt große Risiken für Astronauten. China testet mit dem Astronauten Zhu Yangzhu,  wie lange der menschliche Körper das aushalten kann.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31679727/1798276390/Img_4_3/250/442795651.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>&quot;Wärmster Tag jemals&quot;: Tel Aviv erlebt Hitzerekord an Weihnachten</title>
+                <description>Der Dezember lässt Israel schwitzen: In den Metropolen Tel Aviv und Jerusalem ist es so warm wie seit 20 Jahren nicht mehr.  Die ungewöhnliche Hitze hat einen Grund.</description>
+                <link>https://www.n-tv.de/panorama/Tel-Aviv-erlebt-Hitzerekord-an-Weihnachten-id31679617.html</link>
+                <guid>https://www.n-tv.de/panorama/Tel-Aviv-erlebt-Hitzerekord-an-Weihnachten-id31679617.html</guid>
+                <category>Panorama</category>
+                <pubDate>Sat, 26 Dec 2026 08:55:07 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31679639/1798270671/Img_4_3/250/563183177.jpg" width="250" height="188" align="left" />Der Dezember lässt Israel schwitzen: In den Metropolen Tel Aviv und Jerusalem ist es so warm wie seit 20 Jahren nicht mehr.  Die ungewöhnliche Hitze hat einen Grund.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31679639/1798270671/Img_4_3/250/563183177.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Unfall in Sachsen-Anhalt: Zwei Tote bei Pkw-Sturz in Geiseltalsee</title>
+                <description>Eine 60-Jährige will am 1. Weihnachtsfeiertag mit ihren Eltern am sachsen-anhaltischen Geiseltalsee essen gehen. Auf der Fahrt dorthin verlässt sie sich auf ihr Navigationsgerät. Das Auto landet kurzerhand im See. Während die Fahrerin überlebt, kommt für ihre Eltern jede Hilfe zu spät.</description>
+                <link>https://www.n-tv.de/panorama/Zwei-Tote-bei-Pkw-Sturz-in-Geiseltalsee-id31679710.html</link>
+                <guid>https://www.n-tv.de/panorama/Zwei-Tote-bei-Pkw-Sturz-in-Geiseltalsee-id31679710.html</guid>
+                <category>Panorama</category>
+                <pubDate>Sat, 26 Dec 2026 09:45:48 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31679712/1798275586/Img_4_3/250/641199355.jpg" width="250" height="188" align="left" />Eine 60-Jährige will am 1. Weihnachtsfeiertag mit ihren Eltern am sachsen-anhaltischen Geiseltalsee essen gehen. Auf der Fahrt dorthin verlässt sie sich auf ihr Navigationsgerät. Das Auto landet kurzerhand im See. Während die Fahrerin überlebt, kommt für ihre Eltern jede Hilfe zu spät.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31679712/1798275586/Img_4_3/250/641199355.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Sängerin wurde nur 45 Jahre alt: Ex-DSDS-Star Judith Lefeber ist tot</title>
+                <description>Mit ihrer Stimme begeistert sie in der ersten Staffel von &quot;Deutschland sucht den Superstar&quot; ein Millionenpublikum. Nach ihrem abrupten Ausstieg aus der Castingshow macht Judith Lefeber vor allem auf der Musicalbühne Karriere. Nun ist die Sängerin gestorben.</description>
+                <link>https://www.n-tv.de/leute/Ex-DSDS-Star-Judith-Lefeber-ist-tot-id31679131.html</link>
+                <guid>https://www.n-tv.de/leute/Ex-DSDS-Star-Judith-Lefeber-ist-tot-id31679131.html</guid>
+                <category>Unterhaltung</category>
+                <pubDate>Fri, 25 Dec 2026 16:28:50 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31679149/1798214431/Img_4_3/250/5406362.jpg" width="250" height="188" align="left" />Mit ihrer Stimme begeistert sie in der ersten Staffel von "Deutschland sucht den Superstar" ein Millionenpublikum. Nach ihrem abrupten Ausstieg aus der Castingshow macht Judith Lefeber vor allem auf der Musicalbühne Karriere. Nun ist die Sängerin gestorben.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31679149/1798214431/Img_4_3/250/5406362.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>&quot;Tief betroffen&quot;: Dieter Bohlen richtet emotionale Worte an Judith Lefeber</title>
+                <description>Dieter Bohlen reagiert geschockt auf den Tod von Judith Lefeber. Der Poptitan teilt ein emotionales Video -  mit einer persönlichen Nachricht an die Sängerin.</description>
+                <link>https://www.n-tv.de/leute/Dieter-Bohlen-richtet-emotionale-Worte-an-Judith-Lefeber-id31680067.html</link>
+                <guid>https://www.n-tv.de/leute/Dieter-Bohlen-richtet-emotionale-Worte-an-Judith-Lefeber-id31680067.html</guid>
+                <category>Unterhaltung</category>
+                <pubDate>Sat, 26 Dec 2026 13:27:40 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31680081/1798290573/Img_4_3/250/547998701.jpg" width="250" height="188" align="left" />Dieter Bohlen reagiert geschockt auf den Tod von Judith Lefeber. Der Poptitan teilt ein emotionales Video -  mit einer persönlichen Nachricht an die Sängerin.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31680081/1798290573/Img_4_3/250/547998701.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Ein &quot;Wolkenberührpunkt&quot;: Christoph Kramer ist &quot;in the mood for love&quot;</title>
+                <description>Fußball-Weltmeister Kramer sagt, dass er lieben könne, andere und sich selbst. Er ist mit sich im Reinen, hat Glück gehabt im Leben. Roman wiederum kann das nicht von sich behaupten. Seine Geschichte berührt, macht Kramers neuen Roman besonders. Das Motto: Pass auf, wen(n) du liebst!</description>
+                <link>https://www.n-tv.de/leute/hoerbuecher/Christoph-Kramer-ist-in-the-mood-for-love-id31426490.html</link>
+                <guid>https://www.n-tv.de/leute/hoerbuecher/Christoph-Kramer-ist-in-the-mood-for-love-id31426490.html</guid>
+                <category>Unterhaltung</category>
+                <pubDate>Sat, 26 Dec 2026 11:18:31 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31426571/1792155073/Img_4_3/250/625719418.jpg" width="250" height="188" align="left" />Fußball-Weltmeister Kramer sagt, dass er lieben könne, andere und sich selbst. Er ist mit sich im Reinen, hat Glück gehabt im Leben. Roman wiederum kann das nicht von sich behaupten. Seine Geschichte berührt, macht Kramers neuen Roman besonders. Das Motto: Pass auf, wen(n) du liebst!]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31426571/1792155073/Img_4_3/250/625719418.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Nach Zwillingen: Hilary Swank bekommt drittes Baby mit 52</title>
+                <description>Oscarpreisträgerin im Babyglück: Hilary Swank hat ihr drittes Kind zur Welt gebracht. Der späten Mutterschaft kann sie einiges abgewinnen.</description>
+                <link>https://www.n-tv.de/leute/Hilary-Swank-bekommt-drittes-Baby-mit-52-id31679744.html</link>
+                <guid>https://www.n-tv.de/leute/Hilary-Swank-bekommt-drittes-Baby-mit-52-id31679744.html</guid>
+                <category>Unterhaltung</category>
+                <pubDate>Sat, 26 Dec 2026 10:31:53 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31679774/1798279637/Img_4_3/250/523838888.jpg" width="250" height="188" align="left" />Oscarpreisträgerin im Babyglück: Hilary Swank hat ihr drittes Kind zur Welt gebracht. Der späten Mutterschaft kann sie einiges abgewinnen.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31679774/1798279637/Img_4_3/250/523838888.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Schlaftabletten gegen die Angst: Krebskranker Johann Lafer träumt von seiner eigenen Beerdigung</title>
+                <description>Im Mai macht Johann Lafer seine Krebserkrankung öffentlich. Nun spricht der Spitzenkoch über wiederkehrende Albträume und eine Perücken-Anprobe nach Ladenschluss. Trotz Chemotherapie arbeitet der 69-Jährige weiterhin.</description>
+                <link>https://www.n-tv.de/leute/Krebskranker-Johann-Lafer-traeumt-von-seiner-eigenen-Beerdigung-id31679274.html</link>
+                <guid>https://www.n-tv.de/leute/Krebskranker-Johann-Lafer-traeumt-von-seiner-eigenen-Beerdigung-id31679274.html</guid>
+                <category>Unterhaltung</category>
+                <pubDate>Fri, 25 Dec 2026 22:08:49 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31679352/1798234713/Img_4_3/250/639428086.jpg" width="250" height="188" align="left" />Im Mai macht Johann Lafer seine Krebserkrankung öffentlich. Nun spricht der Spitzenkoch über wiederkehrende Albträume und eine Perücken-Anprobe nach Ladenschluss. Trotz Chemotherapie arbeitet der 69-Jährige weiterhin.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31679352/1798234713/Img_4_3/250/639428086.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Wintersport in Nordkorea: Kim Jong Un und seine Tochter eröffnen Skiresort</title>
+                <description>Maßgeblich durch Handel mit Russland wächst die nordkoreanische Wirtschaft. Machthaber Kim eröffnet nun ein Skiresort und lässt es vom Staatssender hochpreisen. Ausgerechnet Tourismus soll dem isolierten Land als wichtige Einnahmequelle dienen.</description>
+                <link>https://www.n-tv.de/politik/Kim-Jong-Un-und-seine-Tochter-eroeffnen-Skiresort-id31679659.html</link>
+                <guid>https://www.n-tv.de/politik/Kim-Jong-Un-und-seine-Tochter-eroeffnen-Skiresort-id31679659.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 26 Dec 2026 09:46:02 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31679664/1798273545/Img_4_3/250/641225416.jpg" width="250" height="188" align="left" />Maßgeblich durch Handel mit Russland wächst die nordkoreanische Wirtschaft. Machthaber Kim eröffnet nun ein Skiresort und lässt es vom Staatssender hochpreisen. Ausgerechnet Tourismus soll dem isolierten Land als wichtige Einnahmequelle dienen.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31679664/1798273545/Img_4_3/250/641225416.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Kein kostenloser Schutz bislang: So läuft die Umsetzung des Gewaltschutzgesetzes</title>
+                <description>Ab Januar 2027 soll ein Gesetz Schutz- und Beratungsmöglichkeiten für Opfer von häuslicher Gewalt flächendeckend sicherstellen. Die Implementierung läuft in den Bundesländern unterschiedlich schnell. Zudem fehlen einer Einschätzung zufolge Tausende Plätze für Frauen und Kinder.</description>
+                <link>https://www.n-tv.de/politik/So-laeuft-die-Umsetzung-des-Gewaltschutzgesetzes-id31679629.html</link>
+                <guid>https://www.n-tv.de/politik/So-laeuft-die-Umsetzung-des-Gewaltschutzgesetzes-id31679629.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 26 Dec 2026 08:55:18 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31679641/1798270805/Img_4_3/250/560519990.jpg" width="250" height="188" align="left" />Ab Januar 2027 soll ein Gesetz Schutz- und Beratungsmöglichkeiten für Opfer von häuslicher Gewalt flächendeckend sicherstellen. Die Implementierung läuft in den Bundesländern unterschiedlich schnell. Zudem fehlen einer Einschätzung zufolge Tausende Plätze für Frauen und Kinder.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31679641/1798270805/Img_4_3/250/560519990.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Nach Ende der Waffenruhe: Klitschko meldet neue Raketenangriffe auf Kiew</title>
+                <description>Die zweitägige Waffenruhe bringt den Menschen in der Ukraine um Weihnachten nur eine kurze Atempause. Knapp eine Stunde nach dem Ablauf der Frist wird die ukrainische Hauptstadt wieder von Explosionen erschüttert.</description>
+                <link>https://www.n-tv.de/politik/Klitschko-meldet-neue-Raketenangriffe-auf-Kiew-id31679585.html</link>
+                <guid>https://www.n-tv.de/politik/Klitschko-meldet-neue-Raketenangriffe-auf-Kiew-id31679585.html</guid>
+                <category>Politik</category>
+                <pubDate>Sat, 26 Dec 2026 07:08:40 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31679590/1798267113/Img_4_3/250/640854211.jpg" width="250" height="188" align="left" />Die zweitägige Waffenruhe bringt den Menschen in der Ukraine um Weihnachten nur eine kurze Atempause. Knapp eine Stunde nach dem Ablauf der Frist wird die ukrainische Hauptstadt wieder von Explosionen erschüttert.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31679590/1798267113/Img_4_3/250/640854211.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>&quot;Hilft nicht gegen Wohnungsnot&quot;: DIHK hält nichts von Vergesellschaftungen</title>
+                <description>Ein Bundesgesetz soll die Hürden für Vergesellschaftungen von Wohnungen erhöhen. Die DIHK fordert schnelles Handeln, weil die Berliner Pläne Investoren verschrecken und Immobilienkredite verteuern könnten. Insgesamt sieht die Kammer in der Idee kein Instrument gegen Wohnungsnot.</description>
+                <link>https://www.n-tv.de/wirtschaft/DIHK-haelt-nichts-von-Vergesellschaftungen-id31679395.html</link>
+                <guid>https://www.n-tv.de/wirtschaft/DIHK-haelt-nichts-von-Vergesellschaftungen-id31679395.html</guid>
+                <category>Wirtschaft</category>
+                <pubDate>Sat, 26 Dec 2026 01:23:55 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31679402/1798248040/Img_4_3/250/639794173.jpg" width="250" height="188" align="left" />Ein Bundesgesetz soll die Hürden für Vergesellschaftungen von Wohnungen erhöhen. Die DIHK fordert schnelles Handeln, weil die Berliner Pläne Investoren verschrecken und Immobilienkredite verteuern könnten. Insgesamt sieht die Kammer in der Idee kein Instrument gegen Wohnungsnot.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31679402/1798248040/Img_4_3/250/639794173.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>&quot;Arbeitsmarkt verändert sich&quot;: Wildberger rät wegen KI zu Handwerksberufen</title>
+                <description>Dass die Künstliche Intelligenz die Berufsaussichten auf den Kopf stellt, treibt Digitalminister Wildberger um. Jungen Leuten rät er, sich aufs Handwerk, die Pflege oder kreative Berufe zu verlegen. Hier werde es immer Bedarf geben.</description>
+                <link>https://www.n-tv.de/wirtschaft/Wildberger-raet-wegen-KI-zu-Handwerksberufen-id31679388.html</link>
+                <guid>https://www.n-tv.de/wirtschaft/Wildberger-raet-wegen-KI-zu-Handwerksberufen-id31679388.html</guid>
+                <category>Wirtschaft</category>
+                <pubDate>Sat, 26 Dec 2026 01:04:19 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31679390/1798244051/Img_4_3/250/639861064.jpg" width="250" height="188" align="left" />Dass die Künstliche Intelligenz die Berufsaussichten auf den Kopf stellt, treibt Digitalminister Wildberger um. Jungen Leuten rät er, sich aufs Handwerk, die Pflege oder kreative Berufe zu verlegen. Hier werde es immer Bedarf geben.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31679390/1798244051/Img_4_3/250/639861064.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Schifffahrt im Iran-Krieg: &quot;Die Hilferufe von Seeleuten reißen nicht ab&quot;</title>
+                <description>Für die Weltwirtschaft ist es eine erfreuliche Entwicklung. Die Schifffahrt im Nahen Osten nimmt wieder zu, mehr Öl gelangt auf den Weltmarkt, auch auf dem Weg durch die Straße von Hormus. Die Ölpreise sinken. Viele Seefahrer zahlen dafür einen hohen Preis, berichtet Gewerkschafter Mohamed Arrachedi.</description>
+                <link>https://www.n-tv.de/wirtschaft/Die-Hilferufe-von-Seeleuten-reissen-nicht-ab-id31660010.html</link>
+                <guid>https://www.n-tv.de/wirtschaft/Die-Hilferufe-von-Seeleuten-reissen-nicht-ab-id31660010.html</guid>
+                <category>Wirtschaft</category>
+                <pubDate>Fri, 25 Dec 2026 15:32:28 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31660113/1797594202/Img_4_3/250/2026-12-09T043526Z_994295803_RC2HZOA0THEN_RTRMADP_3_OIL-RESEARCH-GOLDMAN-SACHS.jpg" width="250" height="188" align="left" />Für die Weltwirtschaft ist es eine erfreuliche Entwicklung. Die Schifffahrt im Nahen Osten nimmt wieder zu, mehr Öl gelangt auf den Weltmarkt, auch auf dem Weg durch die Straße von Hormus. Die Ölpreise sinken. Viele Seefahrer zahlen dafür einen hohen Preis, berichtet Gewerkschafter Mohamed Arrachedi.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31660113/1797594202/Img_4_3/250/2026-12-09T043526Z_994295803_RC2HZOA0THEN_RTRMADP_3_OIL-RESEARCH-GOLDMAN-SACHS.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Erstmals seit 14 Jahren: Österreichisches Skisprung-Idol zu schwach für Tournee-Start</title>
+                <description>Stefan Kraft ist einer der erfolgreichsten Skispringer seiner Generation. Doch beim ersten Höhepunkt der laufenden Saison wird der Österreicher zunächst fehlen: Der einstige Gesamtsieger ist schlicht zu formschwach für den Auftakt der Vierschanzentournee.</description>
+                <link>https://www.n-tv.de/sport/Wintersport/Oesterreichisches-Skisprung-Idol-zu-schwach-fuer-Tournee-Start-id31680227.html</link>
+                <guid>https://www.n-tv.de/sport/Wintersport/Oesterreichisches-Skisprung-Idol-zu-schwach-fuer-Tournee-Start-id31680227.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 26 Dec 2026 15:06:28 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/2251471/1736003927/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Stefan Kraft ist einer der erfolgreichsten Skispringer seiner Generation. Doch beim ersten Höhepunkt der laufenden Saison wird der Österreicher zunächst fehlen: Der einstige Gesamtsieger ist schlicht zu formschwach für den Auftakt der Vierschanzentournee.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/2251471/1736003927/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Werder macht Stürmer glücklich: Torjäger Niclas Füllkrug ist total verliebt</title>
+                <description>Niclas Füllkrug spielt in der Premier League und in Italien mit großen Stars. Doch nirgendwo ist er glücklicher als in Bremen. Nichts geht über sein Team und die Wohlfühloase. Zu Weihnachten liefert er eine Liebeserklärung.</description>
+                <link>https://www.n-tv.de/sport/fussball/Torjaeger-Niclas-Fuellkrug-ist-total-verliebt-id31680131.html</link>
+                <guid>https://www.n-tv.de/sport/fussball/Torjaeger-Niclas-Fuellkrug-ist-total-verliebt-id31680131.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 26 Dec 2026 14:53:57 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31680142/1798292402/Img_4_3/250/619138438.jpg" width="250" height="188" align="left" />Niclas Füllkrug spielt in der Premier League und in Italien mit großen Stars. Doch nirgendwo ist er glücklicher als in Bremen. Nichts geht über sein Team und die Wohlfühloase. Zu Weihnachten liefert er eine Liebeserklärung.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31680142/1798292402/Img_4_3/250/619138438.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>NBA-Historie im Duell: LeBron James wird an Weihnachten vom Sohn gestoppt</title>
+                <description>Der nächste Rekord für LeBron James: Der NBA-Superstar und sein Sohn Bronny sind das erste Vater-Sohn-Duo, das gegeneinander spielt. Ausgerechnet an Weihnachten ist es so weit. Aus dem historischen Duell gehen beide als Sieger hervor.</description>
+                <link>https://www.n-tv.de/sport/LeBron-James-wird-an-Weihnachten-vom-Sohn-gestoppt-id31679642.html</link>
+                <guid>https://www.n-tv.de/sport/LeBron-James-wird-an-Weihnachten-vom-Sohn-gestoppt-id31679642.html</guid>
+                <category>Sport</category>
+                <pubDate>Sat, 26 Dec 2026 08:19:19 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31679643/1798270845/Img_4_3/250/image.jpg" width="250" height="188" align="left" />Der nächste Rekord für LeBron James: Der NBA-Superstar und sein Sohn Bronny sind das erste Vater-Sohn-Duo, das gegeneinander spielt. Ausgerechnet an Weihnachten ist es so weit. Aus dem historischen Duell gehen beide als Sieger hervor.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31679643/1798270845/Img_4_3/250/image.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Jack Johnsons Rassismus-K.o.: Als ein Schwarzer im Boxring die &quot;weiße Weihnacht&quot; zerstörte</title>
+                <description>Am zweiten Weihnachtsfeiertag 1908 geht der Rassismus am anderen Ende der Welt k.o.: Jack Johnson krönt sich zum ersten schwarzen Boxweltmeister im Schwergewicht und zertrümmert ein Dogma. Es folgt ein Kreuzzug - mit bitterem Ende für die &quot;weiße Rasse&quot;.</description>
+                <link>https://www.n-tv.de/sport/Als-ein-Schwarzer-im-Boxring-die-weisse-Weihnacht-zerstoerte-id31635923.html</link>
+                <guid>https://www.n-tv.de/sport/Als-ein-Schwarzer-im-Boxring-die-weisse-Weihnacht-zerstoerte-id31635923.html</guid>
+                <category>Sport</category>
+                <pubDate>Fri, 25 Dec 2026 20:05:35 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31635859/1796992248/Img_4_3/250/imago1015258244h.jpg" width="250" height="188" align="left" />Am zweiten Weihnachtsfeiertag 1908 geht der Rassismus am anderen Ende der Welt k.o.: Jack Johnson krönt sich zum ersten schwarzen Boxweltmeister im Schwergewicht und zertrümmert ein Dogma. Es folgt ein Kreuzzug - mit bitterem Ende für die "weiße Rasse".]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31635859/1796992248/Img_4_3/250/imago1015258244h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Poirier leidet nach Karriereende: Ex-MMA-Star offenbart bleibende Gehirnschäden</title>
+                <description>Jahrelang kämpft Dustin Poirier im Käfig. Seine Karriere im Mixed Martial Arts beendet er im vergangenen Juli. Nun macht er öffentlich, dass er bleibende Hirnschäden davongetragen hat.</description>
+                <link>https://www.n-tv.de/sport/mma/Ex-MMA-Star-offenbart-bleibende-Gehirnschaeden-id31679133.html</link>
+                <guid>https://www.n-tv.de/sport/mma/Ex-MMA-Star-offenbart-bleibende-Gehirnschaeden-id31679133.html</guid>
+                <category>Sport</category>
+                <pubDate>Fri, 25 Dec 2026 18:58:22 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31679136/1798213422/Img_4_3/250/536880257.jpg" width="250" height="188" align="left" />Jahrelang kämpft Dustin Poirier im Käfig. Seine Karriere im Mixed Martial Arts beendet er im vergangenen Juli. Nun macht er öffentlich, dass er bleibende Hirnschäden davongetragen hat.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31679136/1798213422/Img_4_3/250/536880257.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Munyai wurde nur 28 Jahre alt: Südafrikas Rekordsprinter stirbt an Heiligabend</title>
+                <description>Einst ärgert er mit einem Fabelsprint die Weltelite, dann gewinnt er mit der Staffel WM-Gold, das ihm wieder aberkannt wird. Zuletzt tritt er bei den Dopingspielen an. Nun ist der südafrikanische Leichtathlet Clarence Munyai im Alter von nur 28 Jahren gestorben.</description>
+                <link>https://www.n-tv.de/sport/Suedafrikas-Rekordsprinter-stirbt-an-Heiligabend-id31679067.html</link>
+                <guid>https://www.n-tv.de/sport/Suedafrikas-Rekordsprinter-stirbt-an-Heiligabend-id31679067.html</guid>
+                <category>Sport</category>
+                <pubDate>Fri, 25 Dec 2026 15:15:33 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31679062/1798208932/Img_4_3/250/250809710.jpg" width="250" height="188" align="left" />Einst ärgert er mit einem Fabelsprint die Weltelite, dann gewinnt er mit der Staffel WM-Gold, das ihm wieder aberkannt wird. Zuletzt tritt er bei den Dopingspielen an. Nun ist der südafrikanische Leichtathlet Clarence Munyai im Alter von nur 28 Jahren gestorben.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31679062/1798208932/Img_4_3/250/250809710.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Kein Nein zum Six Kings Slam: Für Millionenregen fliegen Zverev und Co. ins Risiko</title>
+                <description>Es ist das Jahr der erfüllten Träume für Alexander Zverev: Grand-Slam-Siege, Nummer eins der Welt. Doch 2026 ist noch nicht zu Ende. Statt zu genießen, fliegt er wie andere Tennisprofis ins krisengeschüttelte Saudi-Arabien.</description>
+                <link>https://www.n-tv.de/sport/Fuer-Millionenregen-fliegen-Zverev-und-Co-ins-Risiko-id31678907.html</link>
+                <guid>https://www.n-tv.de/sport/Fuer-Millionenregen-fliegen-Zverev-und-Co-ins-Risiko-id31678907.html</guid>
+                <category>Sport</category>
+                <pubDate>Fri, 25 Dec 2026 14:38:11 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31678909/1798203202/Img_4_3/250/imago1086396156h.jpg" width="250" height="188" align="left" />Es ist das Jahr der erfüllten Träume für Alexander Zverev: Grand-Slam-Siege, Nummer eins der Welt. Doch 2026 ist noch nicht zu Ende. Statt zu genießen, fliegt er wie andere Tennisprofis ins krisengeschüttelte Saudi-Arabien.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31678909/1798203202/Img_4_3/250/imago1086396156h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Bugatti kommt unter den Hammer: Ehemaliger Sportwagen von Michael Schumacher wird versteigert</title>
+                <description>Ein gelber Traum aus Michael Schumachers erstem Titeljahr sucht einen neuen Besitzer. Für den seltenen Bugatti erwartet das Auktionshaus einen zweistelligen Millionenbetrag. In der Vita des Flitzers steht aber auch ein Unfall und ein Wasserschaden.</description>
+                <link>https://www.n-tv.de/sport/Ehemaliger-Sportwagen-von-Michael-Schumacher-wird-versteigert-id31678148.html</link>
+                <guid>https://www.n-tv.de/sport/Ehemaliger-Sportwagen-von-Michael-Schumacher-wird-versteigert-id31678148.html</guid>
+                <category>Sport</category>
+                <pubDate>Thu, 24 Dec 2026 21:22:19 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31678149/1798146237/Img_4_3/250/imago1073577909h.jpg" width="250" height="188" align="left" />Ein gelber Traum aus Michael Schumachers erstem Titeljahr sucht einen neuen Besitzer. Für den seltenen Bugatti erwartet das Auktionshaus einen zweistelligen Millionenbetrag. In der Vita des Flitzers steht aber auch ein Unfall und ein Wasserschaden.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31678149/1798146237/Img_4_3/250/imago1073577909h.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Wer hilft im Katastrophenfall?: Sprecher: Feuerwehr drohen Engpässe bei Großlagen</title>
+                <description>In Bayern könnten nur etwa 60 Prozent der Feuerwehrleute bei Katastrophenlagen zur Verfügung stehen. Grund dafür ist, dass viele in anderen Sparten wie der Bundeswehr arbeiten und bei Notlagen dort gebraucht werden. Ein Verbandssprecher warnt vor Personalengpässen und fordert eine bundesweite Erhebung.</description>
+                <link>https://www.n-tv.de/panorama/Sprecher-Feuerwehr-drohen-Engpaesse-bei-Grosslagen-id31679738.html</link>
+                <guid>https://www.n-tv.de/panorama/Sprecher-Feuerwehr-drohen-Engpaesse-bei-Grosslagen-id31679738.html</guid>
+                <category>Panorama</category>
+                <pubDate>Sat, 26 Dec 2026 10:37:33 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31679748/1798278372/Img_4_3/250/632833450.jpg" width="250" height="188" align="left" />In Bayern könnten nur etwa 60 Prozent der Feuerwehrleute bei Katastrophenlagen zur Verfügung stehen. Grund dafür ist, dass viele in anderen Sparten wie der Bundeswehr arbeiten und bei Notlagen dort gebraucht werden. Ein Verbandssprecher warnt vor Personalengpässen und fordert eine bundesweite Erhebung.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31679748/1798278372/Img_4_3/250/632833450.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Haus wird abgetragen: Landrat hat wenig Hoffnung für verschüttete Person in Jülich</title>
+                <description>An Heiligabend explodiert ein Einfamilienhaus im nordrhein-westfälischen Jülich. Retter finden eine Verletzte vor dem Haus und bringen sie in ein Klinikum. Eine zweite Person befindet sich noch unter den Trümmern. Für sie schwindet aber die Chance auf Rettung.</description>
+                <link>https://www.n-tv.de/panorama/Landrat-hat-wenig-Hoffnung-fuer-verschuettete-Person-in-Juelich-id31679586.html</link>
+                <guid>https://www.n-tv.de/panorama/Landrat-hat-wenig-Hoffnung-fuer-verschuettete-Person-in-Juelich-id31679586.html</guid>
+                <category>Panorama</category>
+                <pubDate>Sat, 26 Dec 2026 08:38:23 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31679598/1798267456/Img_4_3/250/641201341.jpg" width="250" height="188" align="left" />An Heiligabend explodiert ein Einfamilienhaus im nordrhein-westfälischen Jülich. Retter finden eine Verletzte vor dem Haus und bringen sie in ein Klinikum. Eine zweite Person befindet sich noch unter den Trümmern. Für sie schwindet aber die Chance auf Rettung.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31679598/1798267456/Img_4_3/250/641201341.jpg" length="12555" type="image/jpeg" />
+            </item>
+            <item>
+                <title>Abiturientin contra Stripperin: Günther Jauch bringt zum WWM-Fest Rute und Geldsegen</title>
+                <description>Absturz mit fünf Jokern: Eine Abiturientin verrennt sich bei &quot;Wer wird Millionär?&quot; brutal. Ansonsten zelebriert Günther Jauch aber eine rundum schöne Bescherung: mit einer Ex-Stripperin aus dem Baumarkt und einem  &quot;Bauer sucht Frau&quot;-Liebes-Comeback.</description>
+                <link>https://www.n-tv.de/leute/tv/Guenther-Jauch-bringt-zum-WWM-Fest-Rute-und-Geldsegen-id31671702.html</link>
+                <guid>https://www.n-tv.de/leute/tv/Guenther-Jauch-bringt-zum-WWM-Fest-Rute-und-Geldsegen-id31671702.html</guid>
+                <category>Unterhaltung</category>
+                <pubDate>Sat, 26 Dec 2026 00:00:45 +0100</pubDate>
+                <content:encoded><![CDATA[<img src="https://www.n-tv.de/img/31671783/1797942218/Img_4_3/250/3D7C1 (31).jpg" width="250" height="188" align="left" />Absturz mit fünf Jokern: Eine Abiturientin verrennt sich bei "Wer wird Millionär?" brutal. Ansonsten zelebriert Günther Jauch aber eine rundum schöne Bescherung: mit einer Ex-Stripperin aus dem Baumarkt und einem  "Bauer sucht Frau"-Liebes-Comeback.]]></content:encoded>
+                <enclosure url="https://www.n-tv.de/img/31671783/1797942218/Img_4_3/250/3D7C1 (31).jpg" length="12555" type="image/jpeg" />
+            </item>
+    </channel>
+    </rss>
